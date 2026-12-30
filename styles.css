@@ -2165,3 +2165,26 @@ body > footer {
     margin: 0 auto;
   }
 }
+
+/* Stack the hero on small screens. Travel's hero lays its four items out in a
+   row; at phone and tablet widths that row squeezed the intro paragraph into a
+   narrow column past the right edge and pushed the button off screen. */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero > * + * {
+    margin-top: 16px;
+  }
+
+  .hero h1 {
+    font-size: clamp(30px, 9vw, 44px);
+  }
+
+  .hero p,
+  .hero .intro {
+    max-width: 100%;
+  }
+}
