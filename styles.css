@@ -1194,7 +1194,7 @@ body {
       rgba(9, 9, 9, 0.68),
       rgba(9, 9, 9, 0.82)
     ),
-    url("egypt-background.jpg") !important;
+    url("egypt-background.jpg.jpeg") !important;
   background-size: cover !important;
   background-position: center center !important;
   background-repeat: no-repeat !important;
@@ -2054,4 +2054,75 @@ body > footer {
     padding: 45px 20px;
     margin: 45px 15px;
   }
+}
+
+/* ------------------------------------------------------------------
+   Fixes: hero photo, inline SVG icons, contact form status
+   ------------------------------------------------------------------ */
+
+/* Hero photo. The stylesheet pointed at egypt-background.jpg, but the file in
+   the repo is egypt-background.jpg.jpeg, so the request 404'd on Cloudflare
+   Pages and the hero fell back to flat black. The photo is painted on the
+   homepage hero; a body-wide fixed background also scales to the whole
+   document on phones, which turns the photo into mush. */
+body {
+  background-image:
+    linear-gradient(
+      rgba(9, 9, 9, 0.68),
+      rgba(9, 9, 9, 0.82)
+    ) !important;
+}
+
+.hero-photo {
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(9, 9, 9, 0.9) 0%,
+      rgba(9, 9, 9, 0.6) 45%,
+      rgba(9, 9, 9, 0.4) 100%
+    ),
+    url("egypt-background.jpg.jpeg") !important;
+  background-size: cover !important;
+  background-position: center 40% !important;
+  background-repeat: no-repeat !important;
+  background-attachment: scroll !important;
+}
+
+@media (max-width: 700px) {
+  .hero-photo {
+    background-image:
+      linear-gradient(180deg, rgba(9, 9, 9, 0.5) 0%, rgba(9, 9, 9, 0.88) 100%),
+      url("egypt-background.jpg.jpeg") !important;
+    background-position: center 42% !important;
+  }
+}
+
+/* Inline SVG icons - replaces the Font Awesome CDN stylesheet, which left
+   empty circles in the header and a bare green WhatsApp button whenever the
+   CDN could not be reached. Shapes: Font Awesome Free 6.7.2, CC BY 4.0. */
+.icon {
+  width: 1em;
+  height: 1em;
+  display: inline-block;
+  vertical-align: -0.125em;
+  fill: currentColor;
+  flex-shrink: 0;
+}
+
+.contact-card .icon {
+  display: block;
+  margin: 0 auto 14px;
+  font-size: 30px;
+  color: var(--gold);
+}
+
+/* Contact form feedback */
+.form-status {
+  margin-top: 16px;
+  color: var(--gold);
+  font-size: 14px;
+}
+
+.form-status.is-error {
+  color: #e07a5f;
 }
