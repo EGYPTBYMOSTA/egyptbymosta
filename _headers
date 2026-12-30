@@ -1,0 +1,10 @@
+# Cloudflare Pages headers. Photos and icons rarely change, so let a phone
+# keep them for a week instead of downloading them again on every visit.
+/*.jpg
+  Cache-Control: public, max-age=604800
+/*.jpeg
+  Cache-Control: public, max-age=604800
+/*.png
+  Cache-Control: public, max-age=604800
+/*.ico
+  Cache-Control: public, max-age=604800

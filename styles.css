@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap');
+/* Web fonts are loaded from each page's <head> with preconnect. */
 
 :root {
   --bg: #090909;
@@ -1193,8 +1193,7 @@ body {
     linear-gradient(
       rgba(9, 9, 9, 0.68),
       rgba(9, 9, 9, 0.82)
-    ),
-    url("egypt-background.jpg") !important;
+    ) !important;
   background-size: cover !important;
   background-position: center center !important;
   background-repeat: no-repeat !important;
@@ -2184,4 +2183,176 @@ body > footer {
     top: 8px;
     right: 8px;
   }
+}
+
+/* ============================================================
+   Repairs, 30 Dec 2026
+   ------------------------------------------------------------
+   Commit 23cc786 (the Instagram feed) uploaded a stylesheet built
+   from an older copy of this file, which deleted the fix block
+   below. Nothing here changes the design: it restores what that
+   commit removed, plus phone-size tap targets.
+   ============================================================ */
+
+/* The background asset is egypt-background.jpg.jpeg (the sphinx and
+   pyramid photo). A rule above pointed at egypt-background.jpg, which
+   Cloudflare Pages answers with the homepage HTML, so the photo never
+   painted and every page fell back to flat black. It is painted on a
+   fixed layer rather than on body: a body-sized background scales to
+   the whole document on phones, which zooms the photo into mush. */
+.page-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image:
+    linear-gradient(
+      rgba(9, 9, 9, 0.86),
+      rgba(9, 9, 9, 0.93)
+    ),
+    url("egypt-background.jpg.jpeg");
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+}
+
+/* Pages that carry long body text straight on the background (travel,
+   culture, hidden gems, podcast) get a deeper scrim, because the photo's
+   bright sunset sky sits right behind their paragraphs. */
+.page-bg-deep {
+  background-image:
+    linear-gradient(
+      rgba(9, 9, 9, 0.9),
+      rgba(9, 9, 9, 0.96)
+    ),
+    url("egypt-background.jpg.jpeg");
+}
+
+/* Homepage and Travel hero: the same photo, lit more, with a darker left
+   side so the headline keeps its contrast. */
+.hero-photo {
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(9, 9, 9, 0.88) 0%,
+      rgba(9, 9, 9, 0.6) 45%,
+      rgba(9, 9, 9, 0.42) 100%
+    ),
+    url("egypt-background.jpg.jpeg") !important;
+  background-size: cover !important;
+  background-position: center 40% !important;
+  background-repeat: no-repeat !important;
+  background-attachment: scroll !important;
+}
+
+@media (max-width: 700px) {
+  .hero-photo {
+    background-image:
+      linear-gradient(180deg, rgba(9, 9, 9, 0.5) 0%, rgba(9, 9, 9, 0.88) 100%),
+      url("egypt-background.jpg.jpeg") !important;
+    background-position: center 42% !important;
+  }
+}
+
+/* Inline SVG icons replace the Font Awesome CDN stylesheet, which left
+   empty circles in the header and a bare green WhatsApp button whenever
+   the CDN could not be reached. Shapes: Font Awesome Free 6.7.2, CC BY 4.0. */
+.icon {
+  width: 1em;
+  height: 1em;
+  display: inline-block;
+  vertical-align: -0.125em;
+  fill: currentColor;
+  flex-shrink: 0;
+}
+
+.contact-card .icon {
+  display: block;
+  margin: 0 auto 14px;
+  font-size: 30px;
+  color: var(--gold);
+}
+
+/* Contact form feedback */
+.form-status {
+  margin-top: 16px;
+  color: var(--gold);
+  font-size: 14px;
+}
+
+.form-status.is-error {
+  color: #e07a5f;
+}
+
+/* Contact page: seven cards, so centre the odd one out on its own row */
+.contact-methods > .contact-card:last-child:nth-child(3n + 1) {
+  grid-column: 2;
+}
+
+@media (max-width: 700px) and (min-width: 381px) {
+  .contact-methods > .contact-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    width: calc(50% - 6px);
+    margin: 0 auto;
+  }
+}
+
+.contact-card p {
+  overflow-wrap: break-word;
+}
+
+/* Stack the hero on small screens. Travel's hero lays its items out in a
+   row; at phone and tablet widths that row squeezed the intro paragraph
+   into a narrow column past the right edge and pushed the button off
+   screen. */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero > * + * {
+    margin-top: 16px;
+  }
+
+  .hero h1 {
+    font-size: clamp(30px, 9vw, 44px);
+  }
+
+  .hero p,
+  .hero .intro {
+    max-width: 100%;
+  }
+}
+
+/* Phone: give the navigation and the icon links a real tap target.
+   They were 25px tall and 36px round, which is easy to miss with a thumb. */
+@media (max-width: 700px) {
+  .header nav {
+    gap: 4px 14px;
+  }
+
+  .header nav a {
+    padding: 9px 2px;
+    line-height: 1.4;
+  }
+
+  .header-social a,
+  .footer-social a {
+    width: 42px;
+    height: 42px;
+    flex: 0 0 42px;
+  }
+
+  .gold-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+  }
+}
+
+/* An icon inside a button sits tight against its label */
+.gold-button .icon {
+  margin-right: 8px;
 }
