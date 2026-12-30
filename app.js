@@ -17,7 +17,7 @@ if (year) {
    index.html stay in place.
    ============================================================ */
 
-const INSTAGRAM_FEED_URL = "";
+const INSTAGRAM_FEED_URL = "https://feeds.behold.so/1rXG6tYCabKw8oo6oYJo";
 
 const INSTAGRAM_PROFILE = "https://www.instagram.com/egyptbymosta/";
 const INSTAGRAM_MAX_POSTS = 6;
