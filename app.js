@@ -1,55 +1,194 @@
-// Egypt By Mosta - shared site script
+/* ============================================================
+   Egypt By Mosta - site script
+   ============================================================ */
 
-// Footer year
 const year = document.getElementById("year");
 
 if (year) {
   year.textContent = new Date().getFullYear();
 }
 
-// Contact form -> WhatsApp
-// The site is static (Cloudflare Pages, no server), so the message is handed to
-// WhatsApp with the visitor's name, email and text already written out.
-const WHATSAPP_NUMBER = "201004280294";
-const contactForm = document.getElementById("contact-form");
+/* ============================================================
+   Latest from Instagram
+   ------------------------------------------------------------
+   Posts come from a free Behold JSON feed. Paste the feed URL
+   between the quotes below and the section updates itself.
+   While it is empty, the three static photos already in
+   index.html stay in place.
+   ============================================================ */
 
-if (contactForm) {
-  const status = document.getElementById("form-status");
+const INSTAGRAM_FEED_URL = "";
 
-  const setStatus = (text, isError) => {
-    if (!status) return;
-    status.textContent = text;
-    status.classList.toggle("is-error", Boolean(isError));
-  };
+const INSTAGRAM_PROFILE = "https://www.instagram.com/egyptbymosta/";
+const INSTAGRAM_MAX_POSTS = 6;
+const INSTAGRAM_TIMEOUT_MS = 8000;
+const INSTAGRAM_STATUS = "Follow @egyptbymosta for the newest photos.";
 
-  contactForm.addEventListener("submit", function (event) {
-    event.preventDefault();
+const instagramGrid = document.getElementById("instagram-grid");
+const instagramStatus = document.getElementById("instagram-status");
+const instagramFallbackHTML = instagramGrid ? instagramGrid.innerHTML : "";
 
-    const name = document.getElementById("contact-name").value.trim();
-    const email = document.getElementById("contact-email").value.trim();
-    const message = document.getElementById("contact-message").value.trim();
+function setInstagramStatus(message) {
+  if (instagramStatus) {
+    instagramStatus.textContent = message;
+  }
+}
 
-    const text =
-      "Hello Mosta!\n\n" +
-      "Name: " + name + "\n" +
-      "Email: " + email + "\n\n" +
-      "Message:\n" + message;
+function restoreInstagramFallback() {
+  if (!instagramGrid) {
+    return;
+  }
 
-    const whatsappURL =
-      "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(text);
+  instagramGrid.innerHTML = instagramFallbackHTML;
+  setInstagramStatus(INSTAGRAM_STATUS);
+}
 
-    setStatus("Opening WhatsApp with your message...");
+/* The middle image size Behold serves is sharp on a card and still light. */
+function instagramImageUrl(post) {
+  const sizes = post && post.sizes ? post.sizes : {};
+  const order = ["medium", "large", "small", "full"];
 
-    // A blocked popup returns null; fall back to opening WhatsApp in this tab
-    // so a message is never silently lost.
-    const opened = window.open(whatsappURL, "_blank");
+  for (let i = 0; i < order.length; i++) {
+    const size = sizes[order[i]];
+    if (size && size.mediaUrl) {
+      return size.mediaUrl;
+    }
+  }
 
-    if (opened) {
-      opened.opener = null;
-      setStatus("WhatsApp opened in a new tab. Press send there to reach Mosta.");
-      return;
+  return (post && (post.thumbnailUrl || post.mediaUrl)) || "";
+}
+
+function instagramCaptionText(post) {
+  const raw = (post.prunedCaption || post.caption || "").replace(/\s+/g, " ").trim();
+
+  if (!raw) {
+    return "";
+  }
+
+  return raw.length > 110 ? raw.slice(0, 107).trimEnd() + "..." : raw;
+}
+
+function instagramBadgeText(post) {
+  if (post.isReel || post.mediaType === "VIDEO") {
+    return "\u25B6";
+  }
+
+  if (post.mediaType === "CAROUSEL_ALBUM") {
+    return "\u25A4";
+  }
+
+  return "";
+}
+
+function instagramCard(post) {
+  const link = document.createElement("a");
+  link.className = "instagram-card";
+  link.href = post.permalink || INSTAGRAM_PROFILE;
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
+
+  const image = document.createElement("img");
+  image.src = instagramImageUrl(post);
+  image.alt = post.altText || instagramCaptionText(post) || "Egypt By Mosta on Instagram";
+  image.loading = "lazy";
+  image.decoding = "async";
+  link.appendChild(image);
+
+  const badgeText = instagramBadgeText(post);
+  if (badgeText) {
+    const badge = document.createElement("span");
+    badge.className = "instagram-badge";
+    badge.setAttribute("aria-hidden", "true");
+    badge.textContent = badgeText;
+    link.appendChild(badge);
+  }
+
+  const caption = instagramCaptionText(post);
+  if (caption) {
+    const captionEl = document.createElement("span");
+    captionEl.className = "instagram-caption";
+    captionEl.textContent = caption;
+    link.appendChild(captionEl);
+  }
+
+  return link;
+}
+
+function renderInstagramPosts(posts) {
+  if (!instagramGrid) {
+    return false;
+  }
+
+  const usable = posts
+    .filter(function (post) { return instagramImageUrl(post); })
+    .slice(0, INSTAGRAM_MAX_POSTS);
+
+  if (!usable.length) {
+    return false;
+  }
+
+  instagramGrid.innerHTML = "";
+
+  let stillShowing = usable.length;
+
+  usable.forEach(function (post) {
+    const card = instagramCard(post);
+    const image = card.querySelector("img");
+
+    /* A deleted post or a broken image should not leave an empty box. */
+    image.addEventListener("error", function () {
+      card.remove();
+      stillShowing -= 1;
+      if (stillShowing <= 0) {
+        restoreInstagramFallback();
+      }
+    });
+
+    instagramGrid.appendChild(card);
+  });
+
+  return true;
+}
+
+async function loadInstagramFeed() {
+  if (!instagramGrid) {
+    return;
+  }
+
+  if (!INSTAGRAM_FEED_URL) {
+    setInstagramStatus(INSTAGRAM_STATUS);
+    return;
+  }
+
+  const controller = new AbortController();
+  const timer = setTimeout(function () { controller.abort(); }, INSTAGRAM_TIMEOUT_MS);
+
+  try {
+    const response = await fetch(INSTAGRAM_FEED_URL, {
+      signal: controller.signal,
+      headers: { Accept: "application/json" }
+    });
+
+    if (!response.ok) {
+      throw new Error("Feed responded " + response.status);
     }
 
-    window.location.href = whatsappURL;
-  });
+    const data = await response.json();
+    const posts = Array.isArray(data) ? data : (data && data.posts) || [];
+
+    if (!renderInstagramPosts(posts)) {
+      throw new Error("Feed had no usable posts");
+    }
+
+    setInstagramStatus("");
+  } catch (error) {
+    restoreInstagramFallback();
+    if (window.console && console.warn) {
+      console.warn("Instagram feed unavailable:", error.message);
+    }
+  } finally {
+    clearTimeout(timer);
+  }
 }
+
+loadInstagramFeed();

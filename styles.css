@@ -1193,7 +1193,8 @@ body {
     linear-gradient(
       rgba(9, 9, 9, 0.68),
       rgba(9, 9, 9, 0.82)
-    ) !important;
+    ),
+    url("egypt-background.jpg") !important;
   background-size: cover !important;
   background-position: center center !important;
   background-repeat: no-repeat !important;
@@ -2055,136 +2056,132 @@ body > footer {
   }
 }
 
-/* ------------------------------------------------------------------
-   Fixes: background photo, inline SVG icons, contact form status
-   ------------------------------------------------------------------ */
+/* ============================================================
+   Latest from Instagram  (homepage feed)
+   ============================================================ */
 
-/* The background asset is egypt-background.jpg.jpeg (the sphinx and pyramid
-   photo). The stylesheet pointed at egypt-background.jpg, which Cloudflare
-   Pages answers with the homepage HTML, so the photo never painted and the
-   pages fell back to flat black. It is painted on a fixed layer rather than
-   on body: a body-sized background scales to the whole document on phones,
-   which zooms the photo into mush. */
-.page-bg {
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  background-image:
-    linear-gradient(
-      rgba(9, 9, 9, 0.86),
-      rgba(9, 9, 9, 0.93)
-    ),
-    url("egypt-background.jpg.jpeg");
-  background-size: cover;
-  background-position: center top;
-  background-repeat: no-repeat;
+.instagram-feed {
+  background: #0b0b0b;
 }
 
-/* Pages that carry long body text straight on the background (travel, culture,
-   hidden gems, podcast) get a deeper scrim, because the photo's bright sunset
-   sky sits right behind their paragraphs. */
-.page-bg-deep {
-  background-image:
-    linear-gradient(
-      rgba(9, 9, 9, 0.9),
-      rgba(9, 9, 9, 0.96)
-    ),
-    url("egypt-background.jpg.jpeg");
+.instagram-intro {
+  max-width: 620px;
+  margin: 0 auto 10px;
+  color: var(--muted);
+  font-size: 15px;
 }
 
-/* Homepage hero: the same photo, lit more, with a darker left side so the
-   headline keeps its contrast. */
-.hero-photo {
-  background-image:
-    linear-gradient(
-      90deg,
-      rgba(9, 9, 9, 0.88) 0%,
-      rgba(9, 9, 9, 0.6) 45%,
-      rgba(9, 9, 9, 0.42) 100%
-    ),
-    url("egypt-background.jpg.jpeg") !important;
-  background-size: cover !important;
-  background-position: center 40% !important;
-  background-repeat: no-repeat !important;
-  background-attachment: scroll !important;
+.instagram-intro a {
+  color: var(--gold);
+  border-bottom: 1px solid rgba(212, 175, 99, 0.45);
 }
 
-@media (max-width: 700px) {
-  .hero-photo {
-    background-image:
-      linear-gradient(180deg, rgba(9, 9, 9, 0.5) 0%, rgba(9, 9, 9, 0.88) 100%),
-      url("egypt-background.jpg.jpeg") !important;
-    background-position: center 42% !important;
-  }
+.instagram-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  max-width: 1000px;
+  margin: 40px auto 22px;
 }
 
-/* Inline SVG icons - replaces the Font Awesome CDN stylesheet, which left
-   empty circles in the header and a bare green WhatsApp button whenever the
-   CDN could not be reached. Shapes: Font Awesome Free 6.7.2, CC BY 4.0. */
-.icon {
-  width: 1em;
-  height: 1em;
-  display: inline-block;
-  vertical-align: -0.125em;
-  fill: currentColor;
-  flex-shrink: 0;
-}
-
-.contact-card .icon {
+.instagram-card {
+  position: relative;
   display: block;
-  margin: 0 auto 14px;
-  font-size: 30px;
-  color: var(--gold);
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  border-radius: 10px;
+  border: 1px solid rgba(212, 175, 99, 0.28);
+  background: var(--surface);
+  transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
 }
 
-/* Contact form feedback */
-.form-status {
-  margin-top: 16px;
-  color: var(--gold);
-  font-size: 14px;
+.instagram-card:hover,
+.instagram-card:focus-visible {
+  transform: translateY(-5px);
+  border-color: var(--gold);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.45);
 }
 
-.form-status.is-error {
-  color: #e07a5f;
+.instagram-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
 }
 
-/* Contact page: seven cards, so centre the odd one out on its own row */
-.contact-methods > .contact-card:last-child:nth-child(3n + 1) {
-  grid-column: 2;
+.instagram-card:hover img {
+  transform: scale(1.05);
 }
 
-.contact-card p {
-  overflow-wrap: break-word;
+.instagram-caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 34px 14px 13px;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--text);
+  text-align: left;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.55) 45%, transparent);
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
 }
 
-@media (max-width: 700px) and (min-width: 381px) {
-  .contact-methods > .contact-card:last-child:nth-child(odd) {
-    grid-column: 1 / -1;
-    width: calc(50% - 6px);
-    margin: 0 auto;
+.instagram-card:hover .instagram-caption,
+.instagram-card:focus-visible .instagram-caption {
+  opacity: 1;
+  transform: none;
+}
+
+/* play / carousel badge */
+.instagram-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 26px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 11px;
+  color: #090909;
+  background: rgba(212, 175, 99, 0.92);
+}
+
+.instagram-status {
+  min-height: 18px;
+  margin: 0 0 26px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+@media (max-width: 768px) {
+  .instagram-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin: 30px auto 18px;
   }
-}
 
-/* Stack the hero on small screens. Travel's hero lays its four items out in a
-   row; at phone and tablet widths that row squeezed the intro paragraph into a
-   narrow column past the right edge and pushed the button off screen. */
-@media (max-width: 900px) {
-  .hero {
-    flex-direction: column;
-    align-items: flex-start;
+  .instagram-caption {
+    opacity: 1;
+    transform: none;
+    font-size: 11px;
+    line-height: 1.4;
+    padding: 18px 9px 8px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
-  .hero > * + * {
-    margin-top: 16px;
-  }
-
-  .hero h1 {
-    font-size: clamp(30px, 9vw, 44px);
-  }
-
-  .hero p,
-  .hero .intro {
-    max-width: 100%;
+  .instagram-badge {
+    width: 22px;
+    height: 22px;
+    font-size: 9px;
+    top: 8px;
+    right: 8px;
   }
 }
