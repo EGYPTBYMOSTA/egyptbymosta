@@ -15,17 +15,22 @@ jobs:
       - name: Apply payload
         run: |
           set -e
-          missing=0
-          for n in 0 1 2 3 4; do
-            if [ ! -f "qppart$n" ]; then missing=1; fi
-          done
-          if [ "$missing" = "1" ]; then
-            echo "Payload parts not complete yet."
+          count=$(ls -1 | grep -c '^qppart' || true)
+          if [ "$count" -lt 5 ]; then
+            echo "Payload parts not complete yet ($count of 5)."
             exit 0
           fi
-          cat qppart0 qppart1 qppart2 qppart3 qppart4 > payload.tar.gz
+          : > payload.tar.gz
+          for n in 0 1 2 3 4; do
+            f=$(ls -1 | grep "^qppart$n\b" | head -1)
+            if [ -z "$f" ]; then
+              echo "missing part $n"
+              exit 0
+            fi
+            cat "$f" >> payload.tar.gz
+          done
           tar -xzf payload.tar.gz -C .
-          rm -f qppart0 qppart1 qppart2 qppart3 qppart4 payload.tar.gz smalltest.bin
+          rm -f qppart* payload.tar.gz smalltest.bin
           rm -f .github/workflows/apply-payload.yml
           git config user.name "EGYPTBYMOSTA"
           git config user.email "egyptbymosta@users.noreply.github.com"
