@@ -23,7 +23,8 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap"></noscript>
   
   <link rel="stylesheet" href="/styles.css">
   
@@ -34,7 +35,7 @@
   <meta property="og:title" content="Beyond the pyramids: the places most people skip | Egypt By Mosta">
   <meta property="og:description" content="Alexandria, Middle Egypt, the oases and the quieter Red Sea: what to add to a second trip.">
   <meta property="og:url" content="https://egyptbymosta.pages.dev/blog/beyond-the-pyramids">
-  <meta property="og:image" content="https://egyptbymosta.pages.dev/hidden-gems.jpg">
+  <meta property="og:image" content="https://egyptbymosta.pages.dev/og/hidden-gems.jpg">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -43,8 +44,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Beyond the pyramids: the places most people skip | Egypt By Mosta">
   <meta name="twitter:description" content="Alexandria, Middle Egypt, the oases and the quieter Red Sea: what to add to a second trip.">
-  <meta name="twitter:image" content="https://egyptbymosta.pages.dev/hidden-gems.jpg">
+  <meta name="twitter:image" content="https://egyptbymosta.pages.dev/og/hidden-gems.jpg">
   <meta name="twitter:image:alt" content="Egypt By Mosta, Discover Egypt Differently">
+  <link rel="preload" as="image" href="/hidden-gems.webp" fetchpriority="high">
 </head>
 
 <body>
@@ -92,9 +94,9 @@
       <p class="eyebrow">BLOG · 22 DECEMBER 2026</p>
       <h1>Beyond the pyramids: the places most people skip</h1>
       <p class="post-meta">22 December 2026 &middot; 6 min read</p>
-      <p class="intro">The famous sites earn their fame. But the trips people remember are often the ones that were not on the list. These are the places I would add to a second visit.</p>
+      <p class="intro">The famous sites have earned their fame. But the trips people remember are often the ones that were not on the list. These are the places I would add to a second visit.</p>
       <div class="place-photo">
-        <img src="/hidden-gems.jpg" alt="A quiet street in historic Cairo" width="900" height="502" loading="lazy" decoding="async">
+        <img fetchpriority="high" src="/hidden-gems.webp" alt="A quiet street in historic Cairo" width="900" height="502" decoding="async">
       </div>
     </section>
 
@@ -154,7 +156,7 @@
       <h2>Related <span>posts</span></h2>
       <div class="blog-grid">
         <a class="blog-card" href="/blog/siwa-and-the-western-desert">
-          <img src="/images/al-azhar-park.jpeg" alt="Palms and water in an Egyptian oasis" width="600" height="340" loading="lazy" decoding="async">
+          <img src="/images/al-azhar-park.webp" alt="Palms and water in an Egyptian oasis" width="600" height="340" loading="lazy" decoding="async">
           <div class="blog-card-body">
             <p class="post-meta">25 November 2026</p>
             <h3>Siwa and the Western Desert</h3>
@@ -163,7 +165,7 @@
           </div>
         </a>
         <a class="blog-card" href="/blog/alexandria-the-city-most-visitors-skip">
-          <img src="/alexandria.jpeg" alt="The corniche and waterfront in Alexandria" width="600" height="340" loading="lazy" decoding="async">
+          <img src="/alexandria.webp" alt="The corniche and waterfront in Alexandria" width="600" height="340" loading="lazy" decoding="async">
           <div class="blog-card-body">
             <p class="post-meta">6 December 2026</p>
             <h3>Alexandria, the city most visitors skip</h3>
@@ -172,7 +174,7 @@
           </div>
         </a>
         <a class="blog-card" href="/blog/aswan-and-abu-simbel">
-          <img src="/images/esna-temple.jpg" alt="Temple columns at Esna on the Nile" width="600" height="340" loading="lazy" decoding="async">
+          <img src="/images/esna-temple.webp" alt="Temple columns at Esna on the Nile" width="600" height="340" loading="lazy" decoding="async">
           <div class="blog-card-body">
             <p class="post-meta">3 December 2026</p>
             <h3>Aswan and Abu Simbel</h3>

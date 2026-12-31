@@ -25,7 +25,8 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap"></noscript>
   
   <link rel="stylesheet" href="styles.css">
   
@@ -47,6 +48,7 @@
   <meta name="twitter:description" content="Discover the Egypt tourists miss: hidden gems, history, culture and travel experiences.">
   <meta name="twitter:image" content="https://egyptbymosta.pages.dev/social-preview.jpg">
   <meta name="twitter:image:alt" content="Egypt By Mosta, Discover Egypt Differently">
+  <link rel="preload" as="image" href="/egypt-background.webp" fetchpriority="high">
 </head>
 
 <body>
@@ -118,7 +120,7 @@
   <p class="eyebrow">THE STORY BEHIND EGYPT BY MOSTA</p>
 
   <div class="profile-photo">
-    <img src="mosta-profile.jpg" alt="Mostafa Hassan" width="600" height="605" decoding="async">
+    <img src="/mosta-profile.webp" alt="Mostafa Hassan" width="600" height="605" decoding="async">
   </div>
 
   <h2>I'm <span>Mostafa Hassan</span></h2>
@@ -168,7 +170,7 @@
   <div class="pillars-grid">
 
     <a class="pillar-card" href="/travel">
-      <img class="pillar-image" src="travel.jpg" alt="Travel and experiences in Egypt" width="900" height="1200" loading="lazy" decoding="async">
+      <img class="pillar-image" src="/travel.webp" alt="Travel and experiences in Egypt" width="900" height="1200" loading="lazy" decoding="async">
       <div class="pillar-content">
         <h3>Travel & Experiences</h3>
         <p>Discover destinations, unforgettable journeys and authentic Egyptian experiences.</p>
@@ -176,7 +178,7 @@
     </a>
 
     <a class="pillar-card" href="/culture">
-      <img class="pillar-image" src="culture.jpg" alt="Egyptian culture and ancient history" width="900" height="1350" loading="lazy" decoding="async">
+      <img class="pillar-image" src="/culture.webp" alt="Egyptian culture and ancient history" width="900" height="1350" loading="lazy" decoding="async">
       <div class="pillar-content">
         <h3>Culture & History</h3>
         <p>Explore Egypt's civilization, heritage, traditions and fascinating stories.</p>
@@ -184,7 +186,7 @@
     </a>
 
     <a class="pillar-card" href="/hidden-gems">
-      <img class="pillar-image" src="hidden-gems.jpg" alt="Hidden gems and beautiful places in Egypt" width="900" height="1125" loading="lazy" decoding="async">
+      <img class="pillar-image" src="/hidden-gems.webp" alt="Hidden gems and beautiful places in Egypt" width="900" height="1125" loading="lazy" decoding="async">
       <div class="pillar-content">
         <h3>Hidden Gems</h3>
         <p>Find the hidden places and local secrets that make Egypt special.</p>
@@ -192,7 +194,7 @@
     </a>
 
     <a class="pillar-card" href="/podcast">
-      <img class="pillar-image" src="podcast.jpg" alt="EgyptByMosta Podcast" width="900" height="506" loading="lazy" decoding="async">
+      <img class="pillar-image" src="/podcast.webp" alt="EgyptByMosta Podcast" width="900" height="506" loading="lazy" decoding="async">
       <div class="pillar-content">
         <h3>EgyptByMosta Podcast</h3>
         <p>Stories, conversations and ideas about Egypt, its people and its identity.</p>
@@ -212,7 +214,7 @@
 
     <article class="fallback-story">
       <div class="fallback-story-image">
-        <img src="images/esna-temple.jpg"
+        <img src="/images/esna-temple.webp"
              alt="The ancient Temple of Khnum in Esna, Egypt" width="900" height="600" loading="lazy" decoding="async">
       </div>
       <p class="eyebrow">HISTORY & HERITAGE</p>
@@ -222,7 +224,7 @@
 
     <article class="fallback-story">
       <div class="fallback-story-image">
-        <img src="images/khan-el-khalili.jpeg"
+        <img src="/images/khan-el-khalili.webp"
              alt="Traditional market street in Khan El Khalili, Cairo, Egypt" width="900" height="473" loading="lazy" decoding="async">
       </div>
       <p class="eyebrow">CULTURE & EXPERIENCE</p>
@@ -232,7 +234,7 @@
 
     <article class="fallback-story">
       <div class="fallback-story-image">
-        <img src="images/al-azhar-park.jpeg"
+        <img src="/images/al-azhar-park.webp"
              alt="Panoramic view of Al Azhar Park in Cairo, Egypt" width="900" height="600" loading="lazy" decoding="async">
       </div>
       <p class="eyebrow">HIDDEN GEMS</p>
@@ -259,7 +261,7 @@
   <h2>New to Egypt? Read these <span>first</span></h2>
   <div class="blog-grid">
     <a class="blog-card" href="/blog/seven-days-in-egypt">
-      <img src="/Cairo.jpeg" alt="The Pyramids and Sphinx on the Giza plateau at sunrise" width="600" height="340" loading="lazy" decoding="async">
+      <img src="/Cairo.webp" alt="The Pyramids and Sphinx on the Giza plateau at sunrise" width="600" height="340" loading="lazy" decoding="async">
       <div class="blog-card-body">
         <p class="post-meta">31 December 2026 &middot; 6 min read</p>
         <h3>Seven days in Egypt: the route I would give a first-timer</h3>
@@ -268,7 +270,7 @@
       </div>
     </a>
     <a class="blog-card" href="/blog/when-to-come-to-egypt">
-      <img src="/culture.jpg" alt="Warm light on the stone of an Egyptian temple" width="600" height="340" loading="lazy" decoding="async">
+      <img src="/culture.webp" alt="Warm light on the stone of an Egyptian temple" width="600" height="340" loading="lazy" decoding="async">
       <div class="blog-card-body">
         <p class="post-meta">27 December 2026 &middot; 7 min read</p>
         <h3>When to come: Egypt month by month</h3>
@@ -277,7 +279,7 @@
       </div>
     </a>
     <a class="blog-card" href="/blog/what-to-eat-in-egypt">
-      <img src="/images/khan-el-khalili.jpeg" alt="A street in Khan el-Khalili, Cairo" width="600" height="340" loading="lazy" decoding="async">
+      <img src="/images/khan-el-khalili.webp" alt="A street in Khan el-Khalili, Cairo" width="600" height="340" loading="lazy" decoding="async">
       <div class="blog-card-body">
         <p class="post-meta">10 December 2026 &middot; 7 min read</p>
         <h3>What to eat in Egypt, dish by dish</h3>
@@ -303,17 +305,17 @@
 
     <!-- Shown until the live feed loads, and again if it cannot load. -->
     <a class="instagram-card" href="https://www.instagram.com/egyptbymosta/" target="_blank" rel="noopener noreferrer">
-      <img src="Cairo.jpeg" alt="Cairo, Egypt" loading="lazy" decoding="async" width="900" height="502" loading="lazy" decoding="async">
+      <img src="/Cairo.webp" alt="The Giza pyramids at sunrise" width="900" height="502" loading="lazy" decoding="async">
       <span class="instagram-caption">Cairo</span>
     </a>
 
     <a class="instagram-card" href="https://www.instagram.com/egyptbymosta/" target="_blank" rel="noopener noreferrer">
-      <img src="luxor.jpeg" alt="Luxor, Egypt" loading="lazy" decoding="async" width="1000" height="554" loading="lazy" decoding="async">
+      <img src="/luxor.webp" alt="Temple columns along the Nile at Luxor" width="1000" height="554" loading="lazy" decoding="async">
       <span class="instagram-caption">Luxor</span>
     </a>
 
     <a class="instagram-card" href="https://www.instagram.com/egyptbymosta/" target="_blank" rel="noopener noreferrer">
-      <img src="red-sea.jpeg" alt="The Red Sea, Egypt" loading="lazy" decoding="async" width="900" height="600" loading="lazy" decoding="async">
+      <img src="/red-sea.webp" alt="Clear water over coral in the Red Sea" width="900" height="600" loading="lazy" decoding="async">
       <span class="instagram-caption">Red Sea</span>
     </a>
 

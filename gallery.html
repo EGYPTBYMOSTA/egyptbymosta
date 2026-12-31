@@ -23,7 +23,8 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap"></noscript>
   
   <link rel="stylesheet" href="/styles.css">
   
@@ -45,6 +46,7 @@
   <meta name="twitter:description" content="Photographs from across Egypt, and the latest from Instagram.">
   <meta name="twitter:image" content="https://egyptbymosta.pages.dev/social-preview.jpg">
   <meta name="twitter:image:alt" content="Egypt By Mosta, Discover Egypt Differently">
+  <link rel="preload" as="image" href="/egypt-background.webp" fetchpriority="high">
 </head>
 
 <body>
@@ -101,39 +103,39 @@
     <section class="section">
       <div class="gallery-grid">
     <figure class="gallery-tile">
-      <img src="/Cairo.jpeg" alt="The Pyramids and Sphinx on the Giza plateau" width="900" height="600" loading="lazy" decoding="async">
+      <img src="/Cairo.webp" alt="The Pyramids and Sphinx on the Giza plateau" width="900" height="600" loading="lazy" decoding="async">
       <figcaption>Cairo</figcaption>
     </figure>
     <figure class="gallery-tile">
-      <img src="/images/khan-el-khalili.jpeg" alt="A market street in Khan el-Khalili, Cairo" width="900" height="600" loading="lazy" decoding="async">
+      <img src="/images/khan-el-khalili.webp" alt="A market street in Khan el-Khalili, Cairo" width="900" height="600" loading="lazy" decoding="async">
       <figcaption>Khan el-Khalili</figcaption>
     </figure>
     <figure class="gallery-tile">
-      <img src="/images/al-azhar-park.jpeg" alt="Al-Azhar Park overlooking historic Cairo" width="900" height="600" loading="lazy" decoding="async">
+      <img src="/images/al-azhar-park.webp" alt="Al-Azhar Park overlooking historic Cairo" width="900" height="600" loading="lazy" decoding="async">
       <figcaption>Al-Azhar Park</figcaption>
     </figure>
     <figure class="gallery-tile">
-      <img src="/images/esna-temple.jpg" alt="The Temple of Khnum at Esna" width="900" height="600" loading="lazy" decoding="async">
+      <img src="/images/esna-temple.webp" alt="The Temple of Khnum at Esna" width="900" height="600" loading="lazy" decoding="async">
       <figcaption>Esna Temple</figcaption>
     </figure>
     <figure class="gallery-tile">
-      <img src="/luxor.jpeg" alt="Temples along the Nile at Luxor" width="900" height="600" loading="lazy" decoding="async">
+      <img src="/luxor.webp" alt="Temples along the Nile at Luxor" width="900" height="600" loading="lazy" decoding="async">
       <figcaption>Luxor</figcaption>
     </figure>
     <figure class="gallery-tile">
-      <img src="/alexandria.jpeg" alt="The Mediterranean coast at Alexandria" width="900" height="600" loading="lazy" decoding="async">
+      <img src="/alexandria.webp" alt="The Mediterranean coast at Alexandria" width="900" height="600" loading="lazy" decoding="async">
       <figcaption>Alexandria</figcaption>
     </figure>
     <figure class="gallery-tile">
-      <img src="/red-sea.jpeg" alt="The Red Sea coast" width="900" height="600" loading="lazy" decoding="async">
+      <img src="/red-sea.webp" alt="The Red Sea coast" width="900" height="600" loading="lazy" decoding="async">
       <figcaption>The Red Sea</figcaption>
     </figure>
     <figure class="gallery-tile">
-      <img src="/egypt-background.jpg.jpeg" alt="The pyramids and Sphinx at sunset" width="900" height="600" loading="lazy" decoding="async">
+      <img src="/egypt-background.webp" alt="The pyramids and Sphinx at sunset" width="900" height="600" loading="lazy" decoding="async">
       <figcaption>Giza at sunset</figcaption>
     </figure>
     <figure class="gallery-tile">
-      <img src="/travel.jpg" alt="Travel and experiences in Egypt" width="900" height="600" loading="lazy" decoding="async">
+      <img src="/travel.webp" alt="Travel and experiences in Egypt" width="900" height="600" loading="lazy" decoding="async">
       <figcaption>On the road</figcaption>
     </figure>
       </div>
@@ -150,15 +152,15 @@
 
       <div id="instagram-grid" class="instagram-grid">
         <a class="instagram-card" href="https://www.instagram.com/egyptbymosta/" target="_blank" rel="noopener noreferrer">
-          <img src="/Cairo.jpeg" alt="Cairo, Egypt" loading="lazy" decoding="async">
+          <img src="/Cairo.webp" alt="Cairo, Egypt" loading="lazy" decoding="async">
           <span class="instagram-caption">Cairo</span>
         </a>
         <a class="instagram-card" href="https://www.instagram.com/egyptbymosta/" target="_blank" rel="noopener noreferrer">
-          <img src="/luxor.jpeg" alt="Luxor, Egypt" loading="lazy" decoding="async">
+          <img src="/luxor.webp" alt="Luxor, Egypt" loading="lazy" decoding="async">
           <span class="instagram-caption">Luxor</span>
         </a>
         <a class="instagram-card" href="https://www.instagram.com/egyptbymosta/" target="_blank" rel="noopener noreferrer">
-          <img src="/red-sea.jpeg" alt="The Red Sea, Egypt" loading="lazy" decoding="async">
+          <img src="/red-sea.webp" alt="The Red Sea, Egypt" loading="lazy" decoding="async">
           <span class="instagram-caption">The Red Sea</span>
         </a>
       </div>

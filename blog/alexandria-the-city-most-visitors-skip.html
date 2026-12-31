@@ -23,7 +23,8 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap"></noscript>
   
   <link rel="stylesheet" href="/styles.css">
   
@@ -34,7 +35,7 @@
   <meta property="og:title" content="Alexandria, the city most visitors skip | Egypt By Mosta">
   <meta property="og:description" content="Alexandria in a day and a night: the corniche, the library, the seafood and why to stay over.">
   <meta property="og:url" content="https://egyptbymosta.pages.dev/blog/alexandria-the-city-most-visitors-skip">
-  <meta property="og:image" content="https://egyptbymosta.pages.dev/alexandria.jpeg">
+  <meta property="og:image" content="https://egyptbymosta.pages.dev/og/alexandria.jpg">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -43,8 +44,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Alexandria, the city most visitors skip | Egypt By Mosta">
   <meta name="twitter:description" content="Alexandria in a day and a night: the corniche, the library, the seafood and why to stay over.">
-  <meta name="twitter:image" content="https://egyptbymosta.pages.dev/alexandria.jpeg">
+  <meta name="twitter:image" content="https://egyptbymosta.pages.dev/og/alexandria.jpg">
   <meta name="twitter:image:alt" content="Egypt By Mosta, Discover Egypt Differently">
+  <link rel="preload" as="image" href="/alexandria.webp" fetchpriority="high">
 </head>
 
 <body>
@@ -94,7 +96,7 @@
       <p class="post-meta">6 December 2026 &middot; 6 min read</p>
       <p class="intro">Alexandria is two hours from Cairo and almost a different country: Mediterranean, breezy, and more interested in its own life than in yours.</p>
       <div class="place-photo">
-        <img src="/alexandria.jpeg" alt="The corniche and waterfront in Alexandria" width="900" height="502" loading="lazy" decoding="async">
+        <img fetchpriority="high" src="/alexandria.webp" alt="The corniche and waterfront in Alexandria" width="900" height="502" decoding="async">
       </div>
     </section>
 
@@ -118,7 +120,7 @@
 
     <section class="section">
       <h2>How to go</h2>
-      <p>The train from Cairo takes a couple of hours and is comfortable. Driving is easy on the desert road. Most people do it as a day trip, which is a mistake: the city is at its best in the evening and early morning, so stay the night.</p>
+      <p>The train from Cairo takes about two hours and is comfortable. Driving is easy on the desert road. Most people do it as a day trip, which is a mistake: the city is at its best in the evening and early morning, so stay the night.</p>
     </section>
 
     <section class="section">
@@ -144,7 +146,7 @@
       <h2>Related <span>posts</span></h2>
       <div class="blog-grid">
         <a class="blog-card" href="/blog/what-to-eat-in-egypt">
-          <img src="/images/khan-el-khalili.jpeg" alt="A street in Khan el-Khalili, Cairo" width="600" height="340" loading="lazy" decoding="async">
+          <img src="/images/khan-el-khalili.webp" alt="A street in Khan el-Khalili, Cairo" width="600" height="340" loading="lazy" decoding="async">
           <div class="blog-card-body">
             <p class="post-meta">10 December 2026</p>
             <h3>What to eat in Egypt, dish by dish</h3>
@@ -153,7 +155,7 @@
           </div>
         </a>
         <a class="blog-card" href="/blog/beyond-the-pyramids">
-          <img src="/hidden-gems.jpg" alt="A quiet street in historic Cairo" width="600" height="340" loading="lazy" decoding="async">
+          <img src="/hidden-gems.webp" alt="A quiet street in historic Cairo" width="600" height="340" loading="lazy" decoding="async">
           <div class="blog-card-body">
             <p class="post-meta">22 December 2026</p>
             <h3>Beyond the pyramids: the places most people skip</h3>
@@ -162,7 +164,7 @@
           </div>
         </a>
         <a class="blog-card" href="/blog/when-to-come-to-egypt">
-          <img src="/culture.jpg" alt="Warm light on the stone of an Egyptian temple" width="600" height="340" loading="lazy" decoding="async">
+          <img src="/culture.webp" alt="Warm light on the stone of an Egyptian temple" width="600" height="340" loading="lazy" decoding="async">
           <div class="blog-card-body">
             <p class="post-meta">27 December 2026</p>
             <h3>When to come: Egypt month by month</h3>

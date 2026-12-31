@@ -23,7 +23,8 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap"></noscript>
   
   <link rel="stylesheet" href="/styles.css">
   
@@ -34,7 +35,7 @@
   <meta property="og:title" content="Siwa and the Western Desert | Egypt By Mosta">
   <meta property="og:description" content="Siwa and the Western Desert: the oasis, the sand sea, the customs, and when to go.">
   <meta property="og:url" content="https://egyptbymosta.pages.dev/blog/siwa-and-the-western-desert">
-  <meta property="og:image" content="https://egyptbymosta.pages.dev/images/al-azhar-park.jpeg">
+  <meta property="og:image" content="https://egyptbymosta.pages.dev/og/al-azhar-park.jpg">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -43,8 +44,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Siwa and the Western Desert | Egypt By Mosta">
   <meta name="twitter:description" content="Siwa and the Western Desert: the oasis, the sand sea, the customs, and when to go.">
-  <meta name="twitter:image" content="https://egyptbymosta.pages.dev/images/al-azhar-park.jpeg">
+  <meta name="twitter:image" content="https://egyptbymosta.pages.dev/og/al-azhar-park.jpg">
   <meta name="twitter:image:alt" content="Egypt By Mosta, Discover Egypt Differently">
+  <link rel="preload" as="image" href="/images/al-azhar-park.webp" fetchpriority="high">
 </head>
 
 <body>
@@ -94,7 +96,7 @@
       <p class="post-meta">25 November 2026 &middot; 6 min read</p>
       <p class="intro">Siwa is the most separate place in Egypt: an oasis in the Western Desert with its own language, its own calendar and a landscape that does not look like the rest of the country.</p>
       <div class="place-photo">
-        <img src="/images/al-azhar-park.jpeg" alt="Palms and water in an Egyptian oasis" width="900" height="502" loading="lazy" decoding="async">
+        <img fetchpriority="high" src="/images/al-azhar-park.webp" alt="Palms and water in an Egyptian oasis" width="900" height="502" decoding="async">
       </div>
     </section>
 
@@ -143,7 +145,7 @@
       <h2>Related <span>posts</span></h2>
       <div class="blog-grid">
         <a class="blog-card" href="/blog/beyond-the-pyramids">
-          <img src="/hidden-gems.jpg" alt="A quiet street in historic Cairo" width="600" height="340" loading="lazy" decoding="async">
+          <img src="/hidden-gems.webp" alt="A quiet street in historic Cairo" width="600" height="340" loading="lazy" decoding="async">
           <div class="blog-card-body">
             <p class="post-meta">22 December 2026</p>
             <h3>Beyond the pyramids: the places most people skip</h3>
@@ -152,7 +154,7 @@
           </div>
         </a>
         <a class="blog-card" href="/blog/when-to-come-to-egypt">
-          <img src="/culture.jpg" alt="Warm light on the stone of an Egyptian temple" width="600" height="340" loading="lazy" decoding="async">
+          <img src="/culture.webp" alt="Warm light on the stone of an Egyptian temple" width="600" height="340" loading="lazy" decoding="async">
           <div class="blog-card-body">
             <p class="post-meta">27 December 2026</p>
             <h3>When to come: Egypt month by month</h3>
@@ -161,7 +163,7 @@
           </div>
         </a>
         <a class="blog-card" href="/blog/taking-photos-in-egypt">
-          <img src="/Cairo.jpeg" alt="The Pyramids and Sphinx on the Giza plateau at sunrise" width="600" height="340" loading="lazy" decoding="async">
+          <img src="/Cairo.webp" alt="The Pyramids and Sphinx on the Giza plateau at sunrise" width="600" height="340" loading="lazy" decoding="async">
           <div class="blog-card-body">
             <p class="post-meta">17 November 2026</p>
             <h3>Taking photos in Egypt: light, places, and what to ask first</h3>

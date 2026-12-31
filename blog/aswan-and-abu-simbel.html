@@ -23,7 +23,8 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap"></noscript>
   
   <link rel="stylesheet" href="/styles.css">
   
@@ -34,7 +35,7 @@
   <meta property="og:title" content="Aswan and Abu Simbel | Egypt By Mosta">
   <meta property="og:description" content="Aswan and Abu Simbel: the Nubian villages, the temples between, and how long to allow.">
   <meta property="og:url" content="https://egyptbymosta.pages.dev/blog/aswan-and-abu-simbel">
-  <meta property="og:image" content="https://egyptbymosta.pages.dev/images/esna-temple.jpg">
+  <meta property="og:image" content="https://egyptbymosta.pages.dev/og/esna-temple.jpg">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -43,8 +44,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Aswan and Abu Simbel | Egypt By Mosta">
   <meta name="twitter:description" content="Aswan and Abu Simbel: the Nubian villages, the temples between, and how long to allow.">
-  <meta name="twitter:image" content="https://egyptbymosta.pages.dev/images/esna-temple.jpg">
+  <meta name="twitter:image" content="https://egyptbymosta.pages.dev/og/esna-temple.jpg">
   <meta name="twitter:image:alt" content="Egypt By Mosta, Discover Egypt Differently">
+  <link rel="preload" as="image" href="/images/esna-temple.webp" fetchpriority="high">
 </head>
 
 <body>
@@ -94,7 +96,7 @@
       <p class="post-meta">3 December 2026 &middot; 6 min read</p>
       <p class="intro">Aswan is the calm end of the Nile, and Abu Simbel is the reason many people come this far south. Both are worth the extra days.</p>
       <div class="place-photo">
-        <img src="/images/esna-temple.jpg" alt="Temple columns at Esna on the Nile" width="900" height="502" loading="lazy" decoding="async">
+        <img fetchpriority="high" src="/images/esna-temple.webp" alt="Temple columns at Esna on the Nile" width="900" height="502" decoding="async">
       </div>
     </section>
 
@@ -117,7 +119,7 @@
 
     <section class="section">
       <h2>When to go and how long</h2>
-      <p>Two nights is the minimum for Aswan, three if you are going to Abu Simbel. The best months are the cooler ones; in summer the middle of the day is for shade and water.</p>
+      <p>Give Aswan at least two nights, and three if you are going to Abu Simbel. The best months are the cooler ones; in summer the middle of the day is for shade and water.</p>
       <p>If you are flying out, the airport is small and the flights are not frequent, so book ahead in the high season.</p>
     </section>
 
@@ -144,7 +146,7 @@
       <h2>Related <span>posts</span></h2>
       <div class="blog-grid">
         <a class="blog-card" href="/blog/what-a-nile-cruise-is-actually-like">
-          <img src="/luxor.jpeg" alt="The Nile at Luxor with temple columns in the foreground" width="600" height="340" loading="lazy" decoding="async">
+          <img src="/luxor.webp" alt="The Nile at Luxor with temple columns in the foreground" width="600" height="340" loading="lazy" decoding="async">
           <div class="blog-card-body">
             <p class="post-meta">29 November 2026</p>
             <h3>What a Nile cruise is actually like</h3>
@@ -153,7 +155,7 @@
           </div>
         </a>
         <a class="blog-card" href="/blog/luxor-in-two-days">
-          <img src="/luxor.jpeg" alt="The Nile at Luxor with the temple columns in the foreground" width="600" height="340" loading="lazy" decoding="async">
+          <img src="/luxor.webp" alt="The Nile at Luxor with the temple columns in the foreground" width="600" height="340" loading="lazy" decoding="async">
           <div class="blog-card-body">
             <p class="post-meta">18 December 2026</p>
             <h3>Luxor in two days, east bank and west bank</h3>
@@ -162,7 +164,7 @@
           </div>
         </a>
         <a class="blog-card" href="/blog/beyond-the-pyramids">
-          <img src="/hidden-gems.jpg" alt="A quiet street in historic Cairo" width="600" height="340" loading="lazy" decoding="async">
+          <img src="/hidden-gems.webp" alt="A quiet street in historic Cairo" width="600" height="340" loading="lazy" decoding="async">
           <div class="blog-card-body">
             <p class="post-meta">22 December 2026</p>
             <h3>Beyond the pyramids: the places most people skip</h3>

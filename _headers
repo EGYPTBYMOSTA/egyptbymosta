@@ -1,10 +1,24 @@
 # Cloudflare Pages headers. Photos and icons rarely change, so let a phone
-# keep them for a week instead of downloading them again on every visit.
+# keep them for a month instead of downloading them again on every visit.
 /*.jpg
-  Cache-Control: public, max-age=604800
+  Cache-Control: public, max-age=2592000
 /*.jpeg
-  Cache-Control: public, max-age=604800
+  Cache-Control: public, max-age=2592000
+/*.webp
+  Cache-Control: public, max-age=2592000
 /*.png
-  Cache-Control: public, max-age=604800
+  Cache-Control: public, max-age=2592000
 /*.ico
-  Cache-Control: public, max-age=604800
+  Cache-Control: public, max-age=2592000
+
+# The stylesheet and script are not fingerprinted, so keep them to a day.
+/styles.css
+  Cache-Control: public, max-age=86400
+/app.js
+  Cache-Control: public, max-age=86400
+
+# Pages always revalidate so a new post shows up the same day it is published.
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+/
+  Cache-Control: public, max-age=0, must-revalidate

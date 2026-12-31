@@ -23,7 +23,8 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap"></noscript>
   
   <link rel="stylesheet" href="/styles.css">
   
@@ -34,7 +35,7 @@
   <meta property="og:title" content="Blog | Egypt By Mosta">
   <meta property="og:description" content="Notes from Egypt: routes, seasons and the places most people skip, written by Egypt By Mosta.">
   <meta property="og:url" content="https://egyptbymosta.pages.dev/blog">
-  <meta property="og:image" content="https://egyptbymosta.pages.dev/travel.jpg">
+  <meta property="og:image" content="https://egyptbymosta.pages.dev/og/travel.jpg">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -43,8 +44,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Blog | Egypt By Mosta">
   <meta name="twitter:description" content="Notes from Egypt: routes, seasons and the places most people skip, written by Egypt By Mosta.">
-  <meta name="twitter:image" content="https://egyptbymosta.pages.dev/travel.jpg">
+  <meta name="twitter:image" content="https://egyptbymosta.pages.dev/og/travel.jpg">
   <meta name="twitter:image:alt" content="Egypt By Mosta, Discover Egypt Differently">
+  <link rel="preload" as="image" href="/egypt-background.webp" fetchpriority="high">
 </head>
 
 <body>
@@ -100,7 +102,7 @@
     <section class="section">
       <div class="blog-grid">
       <a class="blog-card" href="/blog/seven-days-in-egypt">
-        <img src="/Cairo.jpeg" alt="The Pyramids and Sphinx on the Giza plateau at sunrise" width="600" height="340" loading="lazy" decoding="async">
+        <img src="/Cairo.webp" alt="The Pyramids and Sphinx on the Giza plateau at sunrise" width="600" height="340" loading="lazy" decoding="async">
         <div class="blog-card-body">
           <p class="post-meta">31 December 2026 &middot; 6 min read</p>
           <h3>Seven days in Egypt: the route I would give a first-timer</h3>
@@ -109,7 +111,7 @@
         </div>
       </a>
       <a class="blog-card" href="/blog/when-to-come-to-egypt">
-        <img src="/culture.jpg" alt="Warm light on the stone of an Egyptian temple" width="600" height="340" loading="lazy" decoding="async">
+        <img src="/culture.webp" alt="Warm light on the stone of an Egyptian temple" width="600" height="340" loading="lazy" decoding="async">
         <div class="blog-card-body">
           <p class="post-meta">27 December 2026 &middot; 7 min read</p>
           <h3>When to come: Egypt month by month</h3>
@@ -118,7 +120,7 @@
         </div>
       </a>
       <a class="blog-card" href="/blog/beyond-the-pyramids">
-        <img src="/hidden-gems.jpg" alt="A quiet street in historic Cairo" width="600" height="340" loading="lazy" decoding="async">
+        <img src="/hidden-gems.webp" alt="A quiet street in historic Cairo" width="600" height="340" loading="lazy" decoding="async">
         <div class="blog-card-body">
           <p class="post-meta">22 December 2026 &middot; 6 min read</p>
           <h3>Beyond the pyramids: the places most people skip</h3>
@@ -127,7 +129,7 @@
         </div>
       </a>
       <a class="blog-card" href="/blog/luxor-in-two-days">
-        <img src="/luxor.jpeg" alt="The Nile at Luxor with the temple columns in the foreground" width="600" height="340" loading="lazy" decoding="async">
+        <img src="/luxor.webp" alt="The Nile at Luxor with the temple columns in the foreground" width="600" height="340" loading="lazy" decoding="async">
         <div class="blog-card-body">
           <p class="post-meta">18 December 2026 &middot; 5 min read</p>
           <h3>Luxor in two days, east bank and west bank</h3>
@@ -136,7 +138,7 @@
         </div>
       </a>
       <a class="blog-card" href="/blog/red-sea-without-diving">
-        <img src="/red-sea.jpeg" alt="Turquoise water and reef along the Egyptian Red Sea coast" width="600" height="340" loading="lazy" decoding="async">
+        <img src="/red-sea.webp" alt="Turquoise water and reef along the Egyptian Red Sea coast" width="600" height="340" loading="lazy" decoding="async">
         <div class="blog-card-body">
           <p class="post-meta">14 December 2026 &middot; 5 min read</p>
           <h3>The Red Sea, for people who do not dive</h3>
@@ -145,7 +147,7 @@
         </div>
       </a>
       <a class="blog-card" href="/blog/what-to-eat-in-egypt">
-        <img src="/images/khan-el-khalili.jpeg" alt="A street in Khan el-Khalili, Cairo" width="600" height="340" loading="lazy" decoding="async">
+        <img src="/images/khan-el-khalili.webp" alt="A street in Khan el-Khalili, Cairo" width="600" height="340" loading="lazy" decoding="async">
         <div class="blog-card-body">
           <p class="post-meta">10 December 2026 &middot; 7 min read</p>
           <h3>What to eat in Egypt, dish by dish</h3>
@@ -154,7 +156,7 @@
         </div>
       </a>
       <a class="blog-card" href="/blog/alexandria-the-city-most-visitors-skip">
-        <img src="/alexandria.jpeg" alt="The corniche and waterfront in Alexandria" width="600" height="340" loading="lazy" decoding="async">
+        <img src="/alexandria.webp" alt="The corniche and waterfront in Alexandria" width="600" height="340" loading="lazy" decoding="async">
         <div class="blog-card-body">
           <p class="post-meta">6 December 2026 &middot; 6 min read</p>
           <h3>Alexandria, the city most visitors skip</h3>
@@ -163,7 +165,7 @@
         </div>
       </a>
       <a class="blog-card" href="/blog/aswan-and-abu-simbel">
-        <img src="/images/esna-temple.jpg" alt="Temple columns at Esna on the Nile" width="600" height="340" loading="lazy" decoding="async">
+        <img src="/images/esna-temple.webp" alt="Temple columns at Esna on the Nile" width="600" height="340" loading="lazy" decoding="async">
         <div class="blog-card-body">
           <p class="post-meta">3 December 2026 &middot; 6 min read</p>
           <h3>Aswan and Abu Simbel</h3>
@@ -172,7 +174,7 @@
         </div>
       </a>
       <a class="blog-card" href="/blog/what-a-nile-cruise-is-actually-like">
-        <img src="/luxor.jpeg" alt="The Nile at Luxor with temple columns in the foreground" width="600" height="340" loading="lazy" decoding="async">
+        <img src="/luxor.webp" alt="The Nile at Luxor with temple columns in the foreground" width="600" height="340" loading="lazy" decoding="async">
         <div class="blog-card-body">
           <p class="post-meta">29 November 2026 &middot; 6 min read</p>
           <h3>What a Nile cruise is actually like</h3>
@@ -181,7 +183,7 @@
         </div>
       </a>
       <a class="blog-card" href="/blog/siwa-and-the-western-desert">
-        <img src="/images/al-azhar-park.jpeg" alt="Palms and water in an Egyptian oasis" width="600" height="340" loading="lazy" decoding="async">
+        <img src="/images/al-azhar-park.webp" alt="Palms and water in an Egyptian oasis" width="600" height="340" loading="lazy" decoding="async">
         <div class="blog-card-body">
           <p class="post-meta">25 November 2026 &middot; 6 min read</p>
           <h3>Siwa and the Western Desert</h3>
@@ -190,7 +192,7 @@
         </div>
       </a>
       <a class="blog-card" href="/blog/first-timer-mistakes-in-egypt">
-        <img src="/travel.jpg" alt="A pyramid seen across the desert at golden hour" width="600" height="340" loading="lazy" decoding="async">
+        <img src="/travel.webp" alt="A pyramid seen across the desert at golden hour" width="600" height="340" loading="lazy" decoding="async">
         <div class="blog-card-body">
           <p class="post-meta">21 November 2026 &middot; 6 min read</p>
           <h3>The mistakes first-timers make in Egypt</h3>
@@ -199,7 +201,7 @@
         </div>
       </a>
       <a class="blog-card" href="/blog/taking-photos-in-egypt">
-        <img src="/Cairo.jpeg" alt="The Pyramids and Sphinx on the Giza plateau at sunrise" width="600" height="340" loading="lazy" decoding="async">
+        <img src="/Cairo.webp" alt="The Pyramids and Sphinx on the Giza plateau at sunrise" width="600" height="340" loading="lazy" decoding="async">
         <div class="blog-card-body">
           <p class="post-meta">17 November 2026 &middot; 6 min read</p>
           <h3>Taking photos in Egypt: light, places, and what to ask first</h3>

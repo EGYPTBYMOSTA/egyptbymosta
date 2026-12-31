@@ -23,7 +23,8 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap"></noscript>
   
   <link rel="stylesheet" href="/styles.css">
   
@@ -34,7 +35,7 @@
   <meta property="og:title" content="Luxor in two days, east bank and west bank | Egypt By Mosta">
   <meta property="og:description" content="Two days in Luxor: Karnak and Luxor Temple, then the west bank at first light.">
   <meta property="og:url" content="https://egyptbymosta.pages.dev/blog/luxor-in-two-days">
-  <meta property="og:image" content="https://egyptbymosta.pages.dev/luxor.jpeg">
+  <meta property="og:image" content="https://egyptbymosta.pages.dev/og/luxor.jpg">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -43,8 +44,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Luxor in two days, east bank and west bank | Egypt By Mosta">
   <meta name="twitter:description" content="Two days in Luxor: Karnak and Luxor Temple, then the west bank at first light.">
-  <meta name="twitter:image" content="https://egyptbymosta.pages.dev/luxor.jpeg">
+  <meta name="twitter:image" content="https://egyptbymosta.pages.dev/og/luxor.jpg">
   <meta name="twitter:image:alt" content="Egypt By Mosta, Discover Egypt Differently">
+  <link rel="preload" as="image" href="/luxor.webp" fetchpriority="high">
 </head>
 
 <body>
@@ -94,14 +96,14 @@
       <p class="post-meta">18 December 2026 &middot; 5 min read</p>
       <p class="intro">Luxor is the largest open-air museum in the world and it is easy to leave exhausted. Two days, split by the river, is the right amount.</p>
       <div class="place-photo">
-        <img src="/luxor.jpeg" alt="The Nile at Luxor with the temple columns in the foreground" width="900" height="502" loading="lazy" decoding="async">
+        <img fetchpriority="high" src="/luxor.webp" alt="The Nile at Luxor with the temple columns in the foreground" width="900" height="502" decoding="async">
       </div>
     </section>
 
     <section class="section">
       <h2>Day one: the east bank, and the scale of it</h2>
       <p>Start with Karnak. It is the biggest temple complex in the country, and the hypostyle hall alone takes an hour. Go early or late: at midday it is hot and crowded, and there is very little shade.</p>
-      <p>Walk, or take a short ride, to Luxor Temple in the late afternoon. It sits in the middle of the city, it is smaller than Karnak and it is at its best as the light goes. The avenue of sphinxes connecting the two temples is being opened up again, and walking part of it is worth the time.</p>
+      <p>Walk, or take a short ride, to Luxor Temple in the late afternoon. It sits in the middle of the city, it is smaller than Karnak and it is at its best as the light goes. The avenue of sphinxes that once connected the two temples has been restored, and walking part of it is worth the time.</p>
     </section>
 
     <section class="section">
@@ -140,7 +142,7 @@
       <h2>Related <span>posts</span></h2>
       <div class="blog-grid">
         <a class="blog-card" href="/blog/what-a-nile-cruise-is-actually-like">
-          <img src="/luxor.jpeg" alt="The Nile at Luxor with temple columns in the foreground" width="600" height="340" loading="lazy" decoding="async">
+          <img src="/luxor.webp" alt="The Nile at Luxor with temple columns in the foreground" width="600" height="340" loading="lazy" decoding="async">
           <div class="blog-card-body">
             <p class="post-meta">29 November 2026</p>
             <h3>What a Nile cruise is actually like</h3>
@@ -149,7 +151,7 @@
           </div>
         </a>
         <a class="blog-card" href="/blog/aswan-and-abu-simbel">
-          <img src="/images/esna-temple.jpg" alt="Temple columns at Esna on the Nile" width="600" height="340" loading="lazy" decoding="async">
+          <img src="/images/esna-temple.webp" alt="Temple columns at Esna on the Nile" width="600" height="340" loading="lazy" decoding="async">
           <div class="blog-card-body">
             <p class="post-meta">3 December 2026</p>
             <h3>Aswan and Abu Simbel</h3>
@@ -158,7 +160,7 @@
           </div>
         </a>
         <a class="blog-card" href="/blog/seven-days-in-egypt">
-          <img src="/Cairo.jpeg" alt="The Pyramids and Sphinx on the Giza plateau at sunrise" width="600" height="340" loading="lazy" decoding="async">
+          <img src="/Cairo.webp" alt="The Pyramids and Sphinx on the Giza plateau at sunrise" width="600" height="340" loading="lazy" decoding="async">
           <div class="blog-card-body">
             <p class="post-meta">31 December 2026</p>
             <h3>Seven days in Egypt: the route I would give a first-timer</h3>

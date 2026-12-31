@@ -23,7 +23,8 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap"></noscript>
   
   <link rel="stylesheet" href="/styles.css">
   
@@ -34,7 +35,7 @@
   <meta property="og:title" content="Taking photos in Egypt: light, places, and what to ask first | Egypt By Mosta">
   <meta property="og:description" content="Taking photos in Egypt: the light, the sites, and where cameras are restricted.">
   <meta property="og:url" content="https://egyptbymosta.pages.dev/blog/taking-photos-in-egypt">
-  <meta property="og:image" content="https://egyptbymosta.pages.dev/Cairo.jpeg">
+  <meta property="og:image" content="https://egyptbymosta.pages.dev/og/Cairo.jpg">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -43,8 +44,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Taking photos in Egypt: light, places, and what to ask first | Egypt By Mosta">
   <meta name="twitter:description" content="Taking photos in Egypt: the light, the sites, and where cameras are restricted.">
-  <meta name="twitter:image" content="https://egyptbymosta.pages.dev/Cairo.jpeg">
+  <meta name="twitter:image" content="https://egyptbymosta.pages.dev/og/Cairo.jpg">
   <meta name="twitter:image:alt" content="Egypt By Mosta, Discover Egypt Differently">
+  <link rel="preload" as="image" href="/Cairo.webp" fetchpriority="high">
 </head>
 
 <body>
@@ -94,7 +96,7 @@
       <p class="post-meta">17 November 2026 &middot; 6 min read</p>
       <p class="intro">Egypt is one of the easiest countries to photograph and one of the easiest to get wrong. The light decides most of it, and the rules decide the rest.</p>
       <div class="place-photo">
-        <img src="/Cairo.jpeg" alt="The Pyramids and Sphinx on the Giza plateau at sunrise" width="900" height="502" loading="lazy" decoding="async">
+        <img fetchpriority="high" src="/Cairo.webp" alt="The Pyramids and Sphinx on the Giza plateau at sunrise" width="900" height="502" decoding="async">
       </div>
     </section>
 
@@ -148,7 +150,7 @@
       <h2>Related <span>posts</span></h2>
       <div class="blog-grid">
         <a class="blog-card" href="/blog/luxor-in-two-days">
-          <img src="/luxor.jpeg" alt="The Nile at Luxor with the temple columns in the foreground" width="600" height="340" loading="lazy" decoding="async">
+          <img src="/luxor.webp" alt="The Nile at Luxor with the temple columns in the foreground" width="600" height="340" loading="lazy" decoding="async">
           <div class="blog-card-body">
             <p class="post-meta">18 December 2026</p>
             <h3>Luxor in two days, east bank and west bank</h3>
@@ -157,7 +159,7 @@
           </div>
         </a>
         <a class="blog-card" href="/blog/beyond-the-pyramids">
-          <img src="/hidden-gems.jpg" alt="A quiet street in historic Cairo" width="600" height="340" loading="lazy" decoding="async">
+          <img src="/hidden-gems.webp" alt="A quiet street in historic Cairo" width="600" height="340" loading="lazy" decoding="async">
           <div class="blog-card-body">
             <p class="post-meta">22 December 2026</p>
             <h3>Beyond the pyramids: the places most people skip</h3>
@@ -166,7 +168,7 @@
           </div>
         </a>
         <a class="blog-card" href="/blog/red-sea-without-diving">
-          <img src="/red-sea.jpeg" alt="Turquoise water and reef along the Egyptian Red Sea coast" width="600" height="340" loading="lazy" decoding="async">
+          <img src="/red-sea.webp" alt="Turquoise water and reef along the Egyptian Red Sea coast" width="600" height="340" loading="lazy" decoding="async">
           <div class="blog-card-body">
             <p class="post-meta">14 December 2026</p>
             <h3>The Red Sea, for people who do not dive</h3>
