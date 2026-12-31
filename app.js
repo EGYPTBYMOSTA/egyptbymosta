@@ -89,7 +89,9 @@ function instagramCard(post) {
 
   const image = document.createElement("img");
   image.src = instagramImageUrl(post);
-  image.alt = post.altText || instagramCaptionText(post) || "Egypt By Mosta on Instagram";
+  /* The caption under the photo already names it, so the image itself is
+     decorative and does not repeat the same words to a screen reader. */
+  image.alt = "";
   image.loading = "lazy";
   image.decoding = "async";
   link.appendChild(image);
