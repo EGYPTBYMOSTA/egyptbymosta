@@ -54,10 +54,10 @@ def patch(rel):
         html = html.replace(m.group(1), m.group(1) + "\n" + build.alternates(en_path), 1)
         changed.append("hreflang")
 
-    if 'class="lang-switch' not in html:
+    if 'class="lang-menu' not in html:
         html = html.replace(
             "</header>",
-            "  " + build.lang_switch("en", en_path) + "\n</header>",
+            "  " + build.lang_menu("en", en_path) + "\n</header>",
             1,
         )
         changed.append("header switch")
@@ -67,7 +67,7 @@ def patch(rel):
             raise SystemExit(f"no footer links in {rel}")
         html = html.replace(
             m.group(1),
-            m.group(1) + "\n      " + build.lang_switch("en", en_path, "lang-switch footer-lang"),
+            m.group(1) + "\n      " + build.lang_menu("en", en_path, "lang-menu footer-lang"),
             1,
         )
         changed.append("footer switch")

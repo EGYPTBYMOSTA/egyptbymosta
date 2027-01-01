@@ -382,10 +382,10 @@ main > .section:first-child {
   display: flex;
   flex: 1 1 auto;
   justify-content: center;
-  gap: 22px;
+  gap: 12px;
   font-size: 11.5px;
   font-weight: 600;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.11em;
   text-transform: uppercase;
   color: rgba(245, 240, 231, 0.68);
 }
@@ -1710,8 +1710,10 @@ footer > p:last-of-type {
   }
 }
 
-/* Below this the row cannot hold logo, eight links and four icons. */
-@media (max-width: 1080px) {
+/* Below this the row cannot hold logo, eight links and four icons: the nav
+   takes its own line. The limit is set by the longest nav (Spanish), not by
+   the English one, so all four languages break at the same width. */
+@media (max-width: 1420px) {
   .header {
     padding-top: 12px;
     padding-bottom: 12px;
@@ -2017,64 +2019,153 @@ footer > p:last-of-type {
   margin-bottom: 0;
 }
 
-/* ---------- Language switcher ---------- */
-/* A slim strip above the main header row. The row below it is already full
-   at every width, so the codes get their own line instead of squeezing the
-   nav: EN | AR | ES | FR, the current one in gold. */
+/* ---------- Language menu ---------- */
+/* A globe and the current language, opening the other three. Native <details>:
+   it opens with a tap, Enter or Space, and every choice is a real link to the
+   same page in that language. */
 
-.lang-switch {
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  order: -1;
-  flex: 0 0 100%;
-  direction: ltr;
-  padding: 8px 0 0;
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  line-height: 1;
-}
-
-.lang-switch a {
-  color: rgba(245, 240, 231, 0.5);
-  padding: 3px 8px;
-  transition: color 0.3s var(--ease);
-}
-
-.lang-switch a + a {
-  border-left: 1px solid rgba(212, 175, 99, 0.26);
-}
-
-.lang-switch a:hover,
-.lang-switch a:focus-visible {
-  color: var(--gold);
-}
-
-.lang-switch a[aria-current="true"] {
-  color: var(--gold);
-}
-
-/* In the footer the switcher sits with the logo and the page links. */
-.footer-lang {
-  order: 0;
+.lang-menu {
+  position: relative;
   flex: 0 0 auto;
-  justify-content: center;
-  padding-top: 2px;
 }
 
-.footer-lang a {
-  padding: 4px 7px;
+.lang-menu > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 8px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  color: rgba(245, 240, 231, 0.82);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  line-height: 1;
+  cursor: pointer;
+  list-style: none;
+  transition: color 0.3s var(--ease), border-color 0.3s var(--ease);
+}
+
+.lang-menu > summary::-webkit-details-marker {
+  display: none;
+}
+
+.lang-menu > summary:hover,
+.lang-menu > summary:focus-visible,
+.lang-menu[open] > summary {
+  color: var(--gold);
+  border-color: var(--gold);
+}
+
+.lang-menu-code {
+  display: none;
+}
+
+.lang-menu-globe {
+  font-size: 15px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.lang-menu-list {
+  position: absolute;
+  z-index: 80;
+  inset-inline-end: 0;
+  top: calc(100% + 8px);
+  min-width: 172px;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  background: #0c0b0a;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  box-shadow: 0 18px 40px -22px rgba(0, 0, 0, 0.95);
+}
+
+.lang-menu-list a {
+  display: block;
+  padding: 12px;
+  color: rgba(245, 240, 231, 0.78);
+  font-size: 13px;
+  line-height: 1.2;
+  border-radius: 1px;
+}
+
+.lang-menu-list a:hover,
+.lang-menu-list a:focus-visible {
+  color: var(--gold);
+  background: rgba(212, 175, 99, 0.09);
+}
+
+.lang-menu-list a[aria-current="true"] {
+  color: var(--gold);
+}
+
+/* In the footer the menu opens upward so it never falls off the page. */
+.footer-lang .lang-menu-list {
+  top: auto;
+  bottom: calc(100% + 8px);
+}
+
+.footer-lang > summary {
+  border-color: rgba(212, 175, 99, 0.24);
+  font-size: 10px;
+  min-height: 34px;
+  padding: 6px 10px;
 }
 
 @media (max-width: 700px) {
-  .lang-switch {
-    justify-content: center;
-    padding-top: 6px;
+  .lang-menu > summary {
+    gap: 6px;
+    padding: 6px 8px;
+    min-height: 34px;
   }
 
-  .lang-switch a {
-    padding: 3px 7px;
-    font-size: 9.5px;
+  .lang-menu-current {
+    display: none;
+  }
+
+  .lang-menu-code {
+    display: inline;
+  }
+
+  /* Phone: logo, icons and the language button have to share the top row. */
+  .header-social {
+    gap: 4px;
+  }
+
+  .header-social a {
+    width: 18px;
+    height: 18px;
+    font-size: 14px;
+  }
+
+  .logo {
+    font-size: 15px;
+  }
+
+  .brand-eye {
+    width: 19px;
+    height: 19px;
+    margin-left: 7px;
+    margin-right: 0;
+  }
+
+  html:not([dir="rtl"]) .brand-eye {
+    margin-left: 0;
+    margin-right: 7px;
+  }
+
+  .lang-menu-list {
+    min-width: 184px;
+  }
+
+  .lang-menu-list a {
+    padding: 14px 12px;
+    font-size: 14px;
   }
 }

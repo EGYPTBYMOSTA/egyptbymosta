@@ -15,8 +15,8 @@
       "about": "Sobre mí",
       "contact": "Contacto",
       "blog": "Blog",
-      "work": "Trabaja conmigo",
-      "faq": "Preguntas frecuentes",
+      "work": "Colabora",
+      "faq": "FAQ",
       "plan": "Planifica tu viaje"
     },
     "cta": {
@@ -59,19 +59,71 @@
         "h2": "Descubre Egipto <span>de otra manera</span>",
         "intro": "Más allá de los lugares conocidos hay todo un Egipto esperando ser descubierto.",
         "cards": [
-          {"title": "Viajes y experiencias", "text": "Destinos, viajes inolvidables y experiencias egipcias auténticas.", "img": "/travel.webp", "alt": "Viajes y experiencias en Egipto", "w": 900, "h": 1200},
-          {"title": "Cultura e historia", "text": "Explora la civilización, el patrimonio, las tradiciones y las historias de Egipto.", "img": "/culture.webp", "alt": "Cultura e historia del antiguo Egipto", "w": 900, "h": 1350},
-          {"title": "Lugares escondidos", "text": "Los rincones y secretos locales que hacen especial a Egipto.", "img": "/hidden-gems.webp", "alt": "Lugares bonitos y poco conocidos de Egipto", "w": 900, "h": 1125},
-          {"title": "Pódcast EgyptByMosta", "text": "Historias, conversaciones e ideas sobre Egipto, su gente y su identidad.", "img": "/podcast.webp", "alt": "Pódcast EgyptByMosta", "w": 900, "h": 506}
+          {
+            "title": "Viajes y experiencias",
+            "text": "Destinos, viajes inolvidables y experiencias egipcias auténticas.",
+            "img": "/travel.webp",
+            "alt": "Viajes y experiencias en Egipto",
+            "w": 900,
+            "h": 1200
+          },
+          {
+            "title": "Cultura e historia",
+            "text": "Explora la civilización, el patrimonio, las tradiciones y las historias de Egipto.",
+            "img": "/culture.webp",
+            "alt": "Cultura e historia del antiguo Egipto",
+            "w": 900,
+            "h": 1350
+          },
+          {
+            "title": "Lugares escondidos",
+            "text": "Los rincones y secretos locales que hacen especial a Egipto.",
+            "img": "/hidden-gems.webp",
+            "alt": "Lugares bonitos y poco conocidos de Egipto",
+            "w": 900,
+            "h": 1125
+          },
+          {
+            "title": "Pódcast EgyptByMosta",
+            "text": "Historias, conversaciones e ideas sobre Egipto, su gente y su identidad.",
+            "img": "/podcast.webp",
+            "alt": "Pódcast EgyptByMosta",
+            "w": 900,
+            "h": 506
+          }
         ]
       },
       "stories": {
         "eyebrow": "EXPLORA EGIPTO CON MOSTA",
         "h2": "Últimas <span>historias</span>",
         "cards": [
-          {"eyebrow": "HISTORIA Y PATRIMONIO", "title": "Templo de Khnum en Esna", "text": "La historia y los detalles de este templo egipcio tan especial.", "img": "/images/esna-temple.webp", "alt": "El antiguo templo de Khnum en Esna, Egipto", "w": 900, "h": 600},
-          {"eyebrow": "CULTURA Y EXPERIENCIA", "title": "Khan el-Khalili", "text": "Callejea por el Cairo antiguo: calles históricas, artesanía y ambiente auténtico.", "img": "/images/khan-el-khalili.webp", "alt": "Calle de mercado tradicional en Khan el-Khalili, El Cairo", "w": 900, "h": 473},
-          {"eyebrow": "LUGARES ESCONDIDOS", "title": "Parque Al-Azhar", "text": "Un jardín verde con las mejores vistas del Cairo histórico.", "img": "/images/al-azhar-park.webp", "alt": "Vista panorámica del parque Al-Azhar en El Cairo", "w": 900, "h": 600}
+          {
+            "eyebrow": "HISTORIA Y PATRIMONIO",
+            "title": "Templo de Khnum en Esna",
+            "text": "La historia y los detalles de este templo egipcio tan especial.",
+            "img": "/images/esna-temple.webp",
+            "alt": "El antiguo templo de Khnum en Esna, Egipto",
+            "w": 900,
+            "h": 600
+          },
+          {
+            "eyebrow": "CULTURA Y EXPERIENCIA",
+            "title": "Khan el-Khalili",
+            "text": "Callejea por el Cairo antiguo: calles históricas, artesanía y ambiente auténtico.",
+            "img": "/images/khan-el-khalili.webp",
+            "alt": "Calle de mercado tradicional en Khan el-Khalili, El Cairo",
+            "w": 900,
+            "h": 473
+          },
+          {
+            "eyebrow": "LUGARES ESCONDIDOS",
+            "title": "Parque Al-Azhar",
+            "text": "Un jardín verde con las mejores vistas del Cairo histórico.",
+            "img": "/images/al-azhar-park.webp",
+            "alt": "Vista panorámica del parque Al-Azhar en El Cairo",
+            "w": 900,
+            "h": 600
+          }
         ]
       },
       "instagram_button": "Ver más en Instagram",
@@ -79,9 +131,30 @@
         "eyebrow": "EMPIEZA AQUÍ",
         "h2": "¿Primera vez en Egipto? Lee esto <span>primero</span>",
         "cards": [
-          {"meta": "31 de diciembre de 2026 · 6 min de lectura", "title": "Siete días en Egipto: la ruta que le daría a quien viene por primera vez", "text": "Tu primera semana en Egipto: El Cairo, Luxor y Asuán, y por qué tres lugares ganan a seis.", "href": "/blog/seven-days-in-egypt", "img": "/Cairo.webp", "alt": "Las pirámides y la Esfinge en la meseta de Giza al amanecer"},
-          {"meta": "27 de diciembre de 2026 · 7 min de lectura", "title": "Cuándo venir: Egipto mes a mes", "text": "Egipto mes a mes: la temporada agradable, la calurosa, el desierto y Ramadán.", "href": "/blog/when-to-come-to-egypt", "img": "/culture.webp", "alt": "Luz cálida sobre la piedra de un templo egipcio"},
-          {"meta": "10 de diciembre de 2026 · 7 min de lectura", "title": "Qué comer en Egipto, plato a plato", "text": "Koshari, ful y taameya, molokhia, mahshi, hawawshi, pescado y dulces.", "href": "/blog/what-to-eat-in-egypt", "img": "/images/khan-el-khalili.webp", "alt": "Una calle de Khan el-Khalili, El Cairo"}
+          {
+            "meta": "31 de diciembre de 2026 · 6 min de lectura",
+            "title": "Siete días en Egipto: la ruta que le daría a quien viene por primera vez",
+            "text": "Tu primera semana en Egipto: El Cairo, Luxor y Asuán, y por qué tres lugares ganan a seis.",
+            "href": "/blog/seven-days-in-egypt",
+            "img": "/Cairo.webp",
+            "alt": "Las pirámides y la Esfinge en la meseta de Giza al amanecer"
+          },
+          {
+            "meta": "27 de diciembre de 2026 · 7 min de lectura",
+            "title": "Cuándo venir: Egipto mes a mes",
+            "text": "Egipto mes a mes: la temporada agradable, la calurosa, el desierto y Ramadán.",
+            "href": "/blog/when-to-come-to-egypt",
+            "img": "/culture.webp",
+            "alt": "Luz cálida sobre la piedra de un templo egipcio"
+          },
+          {
+            "meta": "10 de diciembre de 2026 · 7 min de lectura",
+            "title": "Qué comer en Egipto, plato a plato",
+            "text": "Koshari, ful y taameya, molokhia, mahshi, hawawshi, pescado y dulces.",
+            "href": "/blog/what-to-eat-in-egypt",
+            "img": "/images/khan-el-khalili.webp",
+            "alt": "Una calle de Khan el-Khalili, El Cairo"
+          }
         ],
         "line": "¿Dudas sobre tu propio viaje? <a href=\"/contact\">Escríbeme</a> y te respondo bien."
       },
@@ -101,11 +174,36 @@
       "h1": "Destinos",
       "intro": "Egipto es más grande que un solo viaje. Estos son los lugares que mejor conozco y por los que más me preguntan, con lo que hay que ver en cada uno y el tipo de viajero al que le van.",
       "cards": [
-        {"title": "El Cairo y Giza", "text": "La capital, el Nilo y las pirámides en su borde.", "href": "/destinations/cairo", "icon": "𓆣"},
-        {"title": "Luxor", "text": "La antigua Tebas: templos en una orilla, tumbas en la otra.", "href": "/destinations/luxor", "icon": "𓇳"},
-        {"title": "Asuán", "text": "La puerta sur de Egipto, más lenta y más cálida, con cultura nubia.", "href": "/destinations/aswan", "icon": "𓆣"},
-        {"title": "El mar Rojo", "text": "Desierto a un lado, coral al otro.", "href": "/destinations/red-sea", "icon": "𓏏"},
-        {"title": "Siwa", "text": "Un oasis en el desierto Occidental con cultura propia.", "href": "/destinations/siwa", "icon": "𓏏"}
+        {
+          "title": "El Cairo y Giza",
+          "text": "La capital, el Nilo y las pirámides en su borde.",
+          "href": "/destinations/cairo",
+          "icon": "𓆣"
+        },
+        {
+          "title": "Luxor",
+          "text": "La antigua Tebas: templos en una orilla, tumbas en la otra.",
+          "href": "/destinations/luxor",
+          "icon": "𓇳"
+        },
+        {
+          "title": "Asuán",
+          "text": "La puerta sur de Egipto, más lenta y más cálida, con cultura nubia.",
+          "href": "/destinations/aswan",
+          "icon": "𓆣"
+        },
+        {
+          "title": "El mar Rojo",
+          "text": "Desierto a un lado, coral al otro.",
+          "href": "/destinations/red-sea",
+          "icon": "𓏏"
+        },
+        {
+          "title": "Siwa",
+          "text": "Un oasis en el desierto Occidental con cultura propia.",
+          "href": "/destinations/siwa",
+          "icon": "𓏏"
+        }
       ],
       "more": {
         "eyebrow": "MÁS EN CAMINO",
@@ -129,10 +227,26 @@
       "what_eyebrow": "QUÉ VER",
       "what_h2": "Lugares que merecen tu <span>tiempo</span>",
       "cards": [
-        {"icon": "𓆣", "title": "La meseta de Giza", "text": "Las pirámides y la Esfinge, en el borde occidental de la ciudad. Ve temprano, cuando hace menos calor y hay menos gente."},
-        {"icon": "𓏏", "title": "El Gran Museo Egipcio", "text": "El nuevo hogar de la colección antigua de Egipto, en el camino hacia las pirámides."},
-        {"icon": "𓇳", "title": "El Cairo islámico y Khan el-Khalili", "text": "Calles históricas, mezquitas antiguas y un bazar que lleva siglos comerciando."},
-        {"icon": "𓆣", "title": "El parque Al-Azhar y el Cairo copto", "text": "Una colina verde con las mejores vistas del Cairo histórico, y las iglesias antiguas del Cairo copto justo debajo."}
+        {
+          "icon": "𓆣",
+          "title": "La meseta de Giza",
+          "text": "Las pirámides y la Esfinge, en el borde occidental de la ciudad. Ve temprano, cuando hace menos calor y hay menos gente."
+        },
+        {
+          "icon": "𓏏",
+          "title": "El Gran Museo Egipcio",
+          "text": "El nuevo hogar de la colección antigua de Egipto, en el camino hacia las pirámides."
+        },
+        {
+          "icon": "𓇳",
+          "title": "El Cairo islámico y Khan el-Khalili",
+          "text": "Calles históricas, mezquitas antiguas y un bazar que lleva siglos comerciando."
+        },
+        {
+          "icon": "𓆣",
+          "title": "El parque Al-Azhar y el Cairo copto",
+          "text": "Una colina verde con las mejores vistas del Cairo histórico, y las iglesias antiguas del Cairo copto justo debajo."
+        }
       ],
       "suits_eyebrow": "A QUIÉN LE VA",
       "suits_h2": "Una ciudad de capas",
@@ -159,10 +273,26 @@
       "what_eyebrow": "QUÉ VER",
       "what_h2": "Lugares que merecen tu <span>tiempo</span>",
       "cards": [
-        {"icon": "𓆣", "title": "Karnak", "text": "El mayor complejo de templos de Egipto, ampliado por un faraón tras otro durante siglos."},
-        {"icon": "𓇳", "title": "El templo de Luxor", "text": "En pleno centro, y en su mejor momento iluminado después de anochecer."},
-        {"icon": "𓆣", "title": "El Valle de los Reyes", "text": "Tumbas reales excavadas muy adentro de las colinas de la orilla oeste."},
-        {"icon": "𓏏", "title": "Deir el-Bahari", "text": "El templo en terrazas de Hatshepsut, encajado en el acantilado que mira al río."}
+        {
+          "icon": "𓆣",
+          "title": "Karnak",
+          "text": "El mayor complejo de templos de Egipto, ampliado por un faraón tras otro durante siglos."
+        },
+        {
+          "icon": "𓇳",
+          "title": "El templo de Luxor",
+          "text": "En pleno centro, y en su mejor momento iluminado después de anochecer."
+        },
+        {
+          "icon": "𓆣",
+          "title": "El Valle de los Reyes",
+          "text": "Tumbas reales excavadas muy adentro de las colinas de la orilla oeste."
+        },
+        {
+          "icon": "𓏏",
+          "title": "Deir el-Bahari",
+          "text": "El templo en terrazas de Hatshepsut, encajado en el acantilado que mira al río."
+        }
       ],
       "suits_eyebrow": "A QUIÉN LE VA",
       "suits_h2": "Un museo al aire libre",
@@ -189,10 +319,26 @@
       "what_eyebrow": "QUÉ VER",
       "what_h2": "Lugares que merecen tu <span>tiempo</span>",
       "cards": [
-        {"icon": "𓇳", "title": "El templo de Filae", "text": "En su propia isla, al que se llega en una barca corta, y se ilumina por la noche."},
-        {"icon": "𓆣", "title": "Los pueblos nubios", "text": "Casas de colores en la orilla oeste, y una bienvenida que es la razón por la que mucha gente vuelve."},
-        {"icon": "𓆣", "title": "Una faluca al atardecer", "text": "El río está aquí en su punto más ancho y tranquilo. Navegar es todo el sentido de Asuán."},
-        {"icon": "𓏏", "title": "Abu Simbel", "text": "Los templos de Ramsés II, normalmente una excursión de un día hacia el sur por carretera o en avión."}
+        {
+          "icon": "𓇳",
+          "title": "El templo de Filae",
+          "text": "En su propia isla, al que se llega en una barca corta, y se ilumina por la noche."
+        },
+        {
+          "icon": "𓆣",
+          "title": "Los pueblos nubios",
+          "text": "Casas de colores en la orilla oeste, y una bienvenida que es la razón por la que mucha gente vuelve."
+        },
+        {
+          "icon": "𓆣",
+          "title": "Una faluca al atardecer",
+          "text": "El río está aquí en su punto más ancho y tranquilo. Navegar es todo el sentido de Asuán."
+        },
+        {
+          "icon": "𓏏",
+          "title": "Abu Simbel",
+          "text": "Los templos de Ramsés II, normalmente una excursión de un día hacia el sur por carretera o en avión."
+        }
       ],
       "suits_eyebrow": "A QUIÉN LE VA",
       "suits_h2": "El sur lento",
@@ -219,10 +365,26 @@
       "what_eyebrow": "QUÉ VER",
       "what_h2": "Lugares que merecen tu <span>tiempo</span>",
       "cards": [
-        {"icon": "𓇳", "title": "Los arrecifes", "text": "Coral y agua clara cerca de la orilla en muchos sitios, y por eso la gente aprende a bucear aquí."},
-        {"icon": "𓏏", "title": "Hurgada, Sharm el-Sheij y Marsa Alam", "text": "Las tres bases principales, cada una con su carácter: animada, de resorts y tranquila."},
-        {"icon": "𓆣", "title": "Ras Mohammed", "text": "Un parque marino en la punta del Sinaí, conocido por sus paredes de coral."},
-        {"icon": "𓏏", "title": "El desierto Oriental", "text": "Montañas y cañones a una o dos horas tierra adentro, casi siempre con guía."}
+        {
+          "icon": "𓇳",
+          "title": "Los arrecifes",
+          "text": "Coral y agua clara cerca de la orilla en muchos sitios, y por eso la gente aprende a bucear aquí."
+        },
+        {
+          "icon": "𓏏",
+          "title": "Hurgada, Sharm el-Sheij y Marsa Alam",
+          "text": "Las tres bases principales, cada una con su carácter: animada, de resorts y tranquila."
+        },
+        {
+          "icon": "𓆣",
+          "title": "Ras Mohammed",
+          "text": "Un parque marino en la punta del Sinaí, conocido por sus paredes de coral."
+        },
+        {
+          "icon": "𓏏",
+          "title": "El desierto Oriental",
+          "text": "Montañas y cañones a una o dos horas tierra adentro, casi siempre con guía."
+        }
       ],
       "suits_eyebrow": "A QUIÉN LE VA",
       "suits_h2": "Mar y desierto juntos",
@@ -249,10 +411,26 @@
       "what_eyebrow": "QUÉ VER",
       "what_h2": "Lugares que merecen tu <span>tiempo</span>",
       "cards": [
-        {"icon": "𓆣", "title": "Shali", "text": "La ciudad vieja de adobe y sal, medio derretida por la lluvia, todavía en pie en el centro de Siwa."},
-        {"icon": "𓇳", "title": "Los lagos de sal", "text": "Pozas quietas y brillantes donde uno flota en vez de nadar."},
-        {"icon": "𓆣", "title": "El Gran Mar de Arena", "text": "Dunas en el borde del oasis, casi siempre en una excursión en 4x4 con guía local."},
-        {"icon": "𓏏", "title": "Los palmerales", "text": "Siwa es conocida por sus dátiles y sus aceitunas, y las palmeras son la vida del oasis."}
+        {
+          "icon": "𓆣",
+          "title": "Shali",
+          "text": "La ciudad vieja de adobe y sal, medio derretida por la lluvia, todavía en pie en el centro de Siwa."
+        },
+        {
+          "icon": "𓇳",
+          "title": "Los lagos de sal",
+          "text": "Pozas quietas y brillantes donde uno flota en vez de nadar."
+        },
+        {
+          "icon": "𓆣",
+          "title": "El Gran Mar de Arena",
+          "text": "Dunas en el borde del oasis, casi siempre en una excursión en 4x4 con guía local."
+        },
+        {
+          "icon": "𓏏",
+          "title": "Los palmerales",
+          "text": "Siwa es conocida por sus dátiles y sus aceitunas, y las palmeras son la vida del oasis."
+        }
       ],
       "suits_eyebrow": "A QUIÉN LE VA",
       "suits_h2": "El camino largo",

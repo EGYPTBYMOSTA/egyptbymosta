@@ -182,15 +182,6 @@ html[lang="ar"] .floating-whatsapp {
   left: 22px;
 }
 
-/* The strip mirrors with the rest of the header. */
-html[lang="ar"] .lang-switch {
-  justify-content: flex-start;
-}
-
-html[lang="ar"] .footer-lang {
-  justify-content: center;
-}
-
 @media (max-width: 1080px) {
   html[lang="ar"] .header nav {
     justify-content: flex-start;

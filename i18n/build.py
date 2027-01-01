@@ -114,17 +114,30 @@ def alternates(en_path):
     return "\n".join(out)
 
 
-def lang_switch(lang, en_path, cls="lang-switch"):
-    links = []
+def lang_menu(lang, en_path, cls="lang-menu"):
+    """Globe + current language, opening the four. Native <details>: it works
+    without JavaScript, opens with Enter or Space and is tabbable throughout."""
+    names = {"en": "English", "ar": "العربية", "es": "Español", "fr": "Français"}
+    items = []
     for code in LANGS:
-        href = localized_href(code, en_path) if en_path in BUILT else ("/" if code != "en" else "/")
-        if en_path not in BUILT and code != "en":
-            href = f"/{code}/"
+        if en_path in BUILT:
+            href = localized_href(code, en_path)
+        else:
+            href = en_path if code == "en" else f"/{code}/"
         current = ' aria-current="true"' if code == lang else ""
-        links.append(
-            f'<a href="{href}" hreflang="{code}" lang="{code}"{current}>{code.upper()}</a>'
+        items.append(
+            f'      <li><a href="{href}" hreflang="{code}" lang="{code}"{current}>{names[code]}</a></li>'
         )
-    return f'<div class="{cls}" role="group" aria-label="Language">' + "".join(links) + "</div>"
+    return f"""<details class="{cls}">
+  <summary aria-label="{names[lang]}">
+    <svg class="icon lang-menu-globe" viewBox="0 0 24 24" width="1em" height="1em" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.8 3.4 2.8 14.6 0 18"/><path d="M12 3c-2.8 3.4-2.8 14.6 0 18"/></svg>
+    <span class="lang-menu-current">{names[lang]}</span>
+    <span class="lang-menu-code">{lang.upper()}</span>
+  </summary>
+  <ul class="lang-menu-list">
+{chr(10).join(items)}
+  </ul>
+</details>"""
 
 
 def head(lang, data, page_key, en_path, body_class=""):
@@ -256,7 +269,7 @@ def header(lang, data, en_path):
 {socials}
   </div>
 
-  {lang_switch(lang, en_path)}
+  {lang_menu(lang, en_path)}
 </header>"""
 
 
@@ -567,7 +580,7 @@ def footer(lang, data, en_path):
         <a href="{localized_href(lang, "/work-with-me")}">{ui["footer"]["work"]}</a>
         <a href="{localized_href(lang, "/faq")}">{ui["footer"]["faq"]}</a>
       </nav>
-      {lang_switch(lang, en_path, "lang-switch footer-lang")}
+      {lang_menu(lang, en_path, "lang-menu footer-lang")}
     </div>
 
   </footer>"""
