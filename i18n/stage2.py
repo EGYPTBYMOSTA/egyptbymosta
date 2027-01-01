@@ -237,10 +237,15 @@ def drop_untranslated(lang, out):
     return out
 
 
+MENU_BLOCK = re.compile(r'[ \t]*<details class="lang-menu[^"]*">.*?</details>\n?', re.S)
+
+
 def with_menu(lang, out, url_path):
-    """One switcher in the header, one in the footer, same page in both."""
-    if 'class="lang-menu' in out:
-        return out
+    """One switcher in the header, one in the footer, same page in both.
+
+    The English page already carries an English switcher; it is removed first
+    so the copy shows this language as the current one, not English."""
+    out = MENU_BLOCK.sub("", out)
     out = out.replace("</header>", "  " + build.lang_menu(lang, url_path) + "\n</header>", 1)
     m = FOOTER_NAV.search(out)
     if m:
