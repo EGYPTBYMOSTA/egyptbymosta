@@ -1,447 +1,452 @@
 {
- "lang": "nl",
- "dir": "ltr",
- "og_locale": "nl_NL",
- "ui": {
-  "lang_label": "Taal",
-  "menu_label": "Meer pagina's",
-  "whatsapp_aria": "WhatsApp",
-  "explore": "Bekijken",
-  "read_more": "Lees het artikel",
-  "nav": {
-   "home": "Home",
-   "destinations": "Bestemmingen",
-   "gallery": "Galerij",
-   "about": "Over mij",
-   "contact": "Contact",
-   "blog": "Blog",
-   "work": "Samenwerken",
-   "faq": "FAQ",
-   "plan": "Reis plannen"
+  "lang": "nl",
+  "dir": "ltr",
+  "og_locale": "nl_NL",
+  "ui": {
+    "lang_label": "Taal",
+    "menu_label": "Meer pagina's",
+    "whatsapp_aria": "WhatsApp",
+    "explore": "Bekijken",
+    "read_more": "Lees het artikel",
+    "nav": {
+      "home": "Home",
+      "destinations": "Bestemmingen",
+      "gallery": "Galerij",
+      "about": "Over mij",
+      "contact": "Contact",
+      "blog": "Blog",
+      "work": "Samenwerken",
+      "faq": "FAQ",
+      "plan": "Reis plannen"
+    },
+    "cta": {
+      "h2": "Planne je een reis naar Egypte?",
+      "p": "Vertel me wanneer je wilt gaan en wat je wilt zien, dan help ik de route te maken.",
+      "whatsapp": "Stuur me een bericht op WhatsApp",
+      "instagram": "Volg me op Instagram"
+    },
+    "footer": {
+      "blog": "Blog",
+      "work": "Werk met mij",
+      "faq": "Veelgestelde vragen",
+      "line": "© <span id=\"year\">2026</span> Egypt By Mosta. Met liefde gemaakt in Egypte.",
+      "egypt": "EGYPTE 🇪🇬"
+    },
+    "all_stories": "Alle verhalen"
   },
-  "cta": {
-   "h2": "Planne je een reis naar Egypte?",
-   "p": "Vertel me wanneer je wilt gaan en wat je wilt zien, dan help ik de route te maken.",
-   "whatsapp": "Stuur me een bericht op WhatsApp",
-   "instagram": "Volg me op Instagram"
-  },
-  "footer": {
-   "blog": "Blog",
-   "work": "Werk met mij",
-   "faq": "Veelgestelde vragen",
-   "line": "© <span id=\"year\">2026</span> Egypt By Mosta. Met liefde gemaakt in Egypte.",
-   "egypt": "EGYPTE 🇪🇬"
-  },
-  "all_stories": "Alle verhalen"
- },
- "pages": {
-  "home": {
-   "title": "Egypt By Mosta | Ontdek Egypte anders",
-   "desc": "Ontdek het Egypte voorbij de bekende plekken: verborgen hoeken, duizenden jaren beschaving, echte cultuur en onvergetelijke ervaringen.",
-   "og_title": "Egypt By Mosta | Ontdek Egypte anders",
-   "og_desc": "Verborgen plekken, duizenden jaren beschaving, echte cultuur en onvergetelijke ervaringen in Egypte.",
-   "hero": {
-    "eyebrow": "EGYPTE DOOR MIJN OGEN",
-    "h1_pre": "Ontdek Egypte",
-    "h1_span": "anders.",
-    "intro": "Ik ben hier om je het Egypte te laten zien dat reizigers missen: verborgen hoeken, geschiedenis die niet ophoudt, het leven van mensen en echte ervaringen, allemaal door mijn ogen.",
-    "button": "Mijn verhalen"
-   },
-   "about": {
-    "eyebrow": "HET VERHAAL VAN EGYPT BY MOSTA",
-    "h2": "Ik ben <span>Mostafa Hassan</span>",
-    "role": "Reiscreator | Toerismeprofessional | Marketingmanager",
-    "p1": "Egypte is meer dan een bestemming. Het is een verhaal dat wacht om ontdekt te worden. Met EgyptByMosta neem ik je mee voorbij de beroemde plekken: naar verborgen schatten, duizenden jaren geschiedenis, echte cultuur en de mensen die Egypte bijzonder maken.",
-    "p2": "Met een achtergrond in toerisme en digitale marketing is het mijn taak om de schoonheid van Egypte te laten zien, de identiteit te vieren en de verhalen naar de wereld te brengen, één ervaring tegelijk.",
-    "button": "Laten we praten"
-   },
-   "pillars": {
-    "eyebrow": "ONTDEK EGYPTE MET MOSTA",
-    "h2": "Ontdek Egypte <span>anders</span>",
-    "intro": "Achter de bekende plekken ligt een heel Egypte dat ontdekt wil worden.",
-    "cards": [
-     {
-      "title": "Reizen en ervaringen",
-      "text": "Bestemmingen, onvergetelijke reizen en echte Egyptische ervaringen.",
-      "img": "/travel.webp",
-      "alt": "Reizen en ervaringen in Egypte",
-      "w": 900,
-      "h": 1200
-     },
-     {
-      "title": "Cultuur en geschiedenis",
-      "text": "De beschaving, het erfgoed, de tradities en de fascinerende verhalen van Egypte.",
-      "img": "/culture.webp",
-      "alt": "Cultuur en geschiedenis van het oude Egypte",
-      "w": 900,
-      "h": 1350
-     },
-     {
-      "title": "Verborgen schatten",
-      "text": "Mooie en weinig bekende plekken in Egypte.",
-      "img": "/hidden-gems.webp",
-      "alt": "Mooie en weinig bekende plekken in Egypte",
-      "w": 900,
-      "h": 1125
-     },
-     {
-      "title": "Podcast EgyptByMosta",
-      "text": "Verhalen, gesprekken en ideeën over Egypte, zijn mensen en zijn identiteit.",
-      "img": "/podcast.webp",
-      "alt": "Podcast EgyptByMosta",
-      "w": 900,
-      "h": 506
-     }
-    ]
-   },
-   "stories": {
-    "eyebrow": "ONTDEK EGYPTE MET MOSTA",
-    "h2": "Nieuwste <span>verhalen</span>",
-    "cards": [
-     {
-      "eyebrow": "GESCHIEDENIS EN ERFGOED",
-      "title": "De Chnoem-tempel in Esna",
-      "text": "De geschiedenis en details van deze bijzondere Egyptische tempel.",
-      "img": "/images/esna-temple.webp",
-      "alt": "De oude Chnoem-tempel in Esna, Egypte",
-      "w": 900,
-      "h": 600
-     },
-     {
-      "eyebrow": "CULTUUR EN ERVARING",
-      "title": "Khan el-Khalili",
-      "text": "Historische steegjes, ambacht en de sfeer van het oude Caïro.",
-      "img": "/images/khan-el-khalili.webp",
-      "alt": "Een marktstraat in Khan el-Khalili, Caïro",
-      "w": 900,
-      "h": 473
-     },
-     {
-      "eyebrow": "VERBORGEN SCHATTEN",
-      "title": "Het Al-Azhar-park",
-      "text": "Een groene oase met uitzicht op het oude Caïro.",
-      "img": "/images/al-azhar-park.webp",
-      "alt": "Uitzicht over het Al-Azhar-park in Caïro",
-      "w": 900,
-      "h": 600
-     }
-    ]
-   },
-   "instagram_button": "Meer op Instagram",
-   "start": {
-    "eyebrow": "BEGIN HIER",
-    "h2": "Voor het eerst in Egypte? Lees dit <span>eerst</span>",
-    "cards": [
-     {
-      "meta": "31 december 2026 · 6 min lezen",
-      "title": "Zeven dagen in Egypte: de route die ik eerste bezoekers geef",
-      "text": "Je eerste week in Egypte: Caïro, Luxor en Aswan, en waarom drie plekken beter zijn dan zes.",
-      "href": "/blog/seven-days-in-egypt",
+  "pages": {
+    "home": {
+      "title": "Egypt By Mosta | Ontdek Egypte anders",
+      "desc": "Ontdek het Egypte voorbij de bekende plekken: verborgen hoeken, duizenden jaren beschaving, echte cultuur en onvergetelijke ervaringen.",
+      "og_title": "Egypt By Mosta | Ontdek Egypte anders",
+      "og_desc": "Verborgen plekken, duizenden jaren beschaving, echte cultuur en onvergetelijke ervaringen in Egypte.",
+      "hero": {
+        "eyebrow": "EGYPTE DOOR MIJN OGEN",
+        "h1_pre": "Ontdek Egypte",
+        "h1_span": "anders.",
+        "intro": "Ik ben hier om je het Egypte te laten zien dat reizigers missen: verborgen hoeken, geschiedenis die niet ophoudt, het leven van mensen en echte ervaringen, allemaal door mijn ogen.",
+        "button": "Mijn verhalen"
+      },
+      "about": {
+        "eyebrow": "HET VERHAAL VAN EGYPT BY MOSTA",
+        "h2": "Ik ben <span>Mostafa Hassan</span>",
+        "role": "Reiscreator | Toerismeprofessional | Marketingmanager",
+        "p1": "Egypte is meer dan een bestemming. Het is een verhaal dat wacht om ontdekt te worden. Met EgyptByMosta neem ik je mee voorbij de beroemde plekken: naar verborgen schatten, duizenden jaren geschiedenis, echte cultuur en de mensen die Egypte bijzonder maken.",
+        "p2": "Met een achtergrond in toerisme en digitale marketing is het mijn taak om de schoonheid van Egypte te laten zien, de identiteit te vieren en de verhalen naar de wereld te brengen, één ervaring tegelijk.",
+        "button": "Laten we praten"
+      },
+      "pillars": {
+        "eyebrow": "ONTDEK EGYPTE MET MOSTA",
+        "h2": "Ontdek Egypte <span>anders</span>",
+        "intro": "Achter de bekende plekken ligt een heel Egypte dat ontdekt wil worden.",
+        "cards": [
+          {
+            "title": "Reizen en ervaringen",
+            "text": "Bestemmingen, onvergetelijke reizen en echte Egyptische ervaringen.",
+            "img": "/travel.webp",
+            "alt": "Reizen en ervaringen in Egypte",
+            "w": 900,
+            "h": 1200
+          },
+          {
+            "title": "Cultuur en geschiedenis",
+            "text": "De beschaving, het erfgoed, de tradities en de fascinerende verhalen van Egypte.",
+            "img": "/culture.webp",
+            "alt": "Cultuur en geschiedenis van het oude Egypte",
+            "w": 900,
+            "h": 1350
+          },
+          {
+            "title": "Verborgen schatten",
+            "text": "Mooie en weinig bekende plekken in Egypte.",
+            "img": "/hidden-gems.webp",
+            "alt": "Mooie en weinig bekende plekken in Egypte",
+            "w": 900,
+            "h": 1125
+          },
+          {
+            "title": "Podcast EgyptByMosta",
+            "text": "Verhalen, gesprekken en ideeën over Egypte, zijn mensen en zijn identiteit.",
+            "img": "/podcast.webp",
+            "alt": "Podcast EgyptByMosta",
+            "w": 900,
+            "h": 506
+          }
+        ]
+      },
+      "stories": {
+        "eyebrow": "ONTDEK EGYPTE MET MOSTA",
+        "h2": "Nieuwste <span>verhalen</span>",
+        "cards": [
+          {
+            "eyebrow": "GESCHIEDENIS EN ERFGOED",
+            "title": "De Chnoem-tempel in Esna",
+            "text": "De geschiedenis en details van deze bijzondere Egyptische tempel.",
+            "img": "/images/esna-temple.webp",
+            "alt": "De oude Chnoem-tempel in Esna, Egypte",
+            "w": 900,
+            "h": 600
+          },
+          {
+            "eyebrow": "CULTUUR EN ERVARING",
+            "title": "Khan el-Khalili",
+            "text": "Historische steegjes, ambacht en de sfeer van het oude Caïro.",
+            "img": "/images/khan-el-khalili.webp",
+            "alt": "Een marktstraat in Khan el-Khalili, Caïro",
+            "w": 900,
+            "h": 473
+          },
+          {
+            "eyebrow": "VERBORGEN SCHATTEN",
+            "title": "Het Al-Azhar-park",
+            "text": "Een groene oase met uitzicht op het oude Caïro.",
+            "img": "/images/al-azhar-park.webp",
+            "alt": "Uitzicht over het Al-Azhar-park in Caïro",
+            "w": 900,
+            "h": 600
+          }
+        ]
+      },
+      "instagram_button": "Meer op Instagram",
+      "start": {
+        "eyebrow": "BEGIN HIER",
+        "h2": "Voor het eerst in Egypte? Lees dit <span>eerst</span>",
+        "cards": [
+          {
+            "meta": "31 december 2026 · 6 min lezen",
+            "title": "Zeven dagen in Egypte: de route die ik eerste bezoekers geef",
+            "text": "Je eerste week in Egypte: Caïro, Luxor en Aswan, en waarom drie plekken beter zijn dan zes.",
+            "href": "/blog/seven-days-in-egypt",
+            "img": "/Cairo.webp",
+            "alt": "De piramides en de Sfinx op het plateau van Gizeh bij zonsopkomst"
+          },
+          {
+            "meta": "27 december 2026 · 7 min lezen",
+            "title": "Wanneer komen: Egypte maand voor maand",
+            "text": "Egypte maand voor maand: mild seizoen, hitte, woestijn en ramadan.",
+            "href": "/blog/when-to-come-to-egypt",
+            "img": "/culture.webp",
+            "alt": "Warm licht op de steen van een Egyptische tempel"
+          },
+          {
+            "meta": "10 december 2026 · 7 min lezen",
+            "title": "Wat je in Egypte eet, gerecht voor gerecht",
+            "text": "Koshari, ful en taameya, molokhia, mahshi, hawawshi, vis en zoet.",
+            "href": "/blog/what-to-eat-in-egypt",
+            "img": "/images/khan-el-khalili.webp",
+            "alt": "Een steeg in Khan el-Khalili, Caïro"
+          }
+        ],
+        "line": "Vragen over je eigen reis? <a href=\"/contact\">Stuur me een bericht</a>, ik antwoord serieus."
+      },
+      "instagram": {
+        "eyebrow": "NET TERUG VAN REIS",
+        "h2": "Het laatste van <span>Instagram</span>",
+        "intro": "Nieuwe foto's en video's van mijn reizen door Egypte, direct van <a href=\"https://www.instagram.com/egyptbymosta\">@egyptbymosta</a>.",
+        "button": "Volg me op Instagram"
+      },
+      "latest": {
+        "eyebrow": "NIEUWSTE BERICHTEN",
+        "h2": "Nieuw op de <span>blog</span>",
+        "intro": "Mijn laatste stukken over Egypte, het nieuwste eerst."
+      }
+    },
+    "destinations": {
+      "title": "Bestemmingen | Egypt By Mosta",
+      "desc": "Waar je heen gaat in Egypte: Caïro en Gizeh, Luxor, Aswan, de Rode Zee en Siwa, met wat je moet zien en welke reis bij elke plek past.",
+      "og_title": "Bestemmingen in Egypte | Egypt By Mosta",
+      "og_desc": "Caïro, Luxor, Aswan, de Rode Zee en Siwa, en welke reis bij elk past.",
+      "eyebrow": "WAAR BRENGT JE REIS JE HEEN?",
+      "h1": "Bestemmingen",
+      "intro": "Egypte is groter dan één reis. Dit zijn de plekken die ik het beste ken en waar het meest naar gevraagd wordt, met wat je moet zien en voor wie ze zijn.",
+      "cards": [
+        {
+          "title": "Caïro en Gizeh",
+          "text": "De hoofdstad, de Nijl en de piramides aan de rand.",
+          "href": "/destinations/cairo",
+          "icon": "𓆣"
+        },
+        {
+          "title": "Luxor",
+          "text": "Het oude Thebe: tempels aan de ene oever, graven aan de andere.",
+          "href": "/destinations/luxor",
+          "icon": "𓇳"
+        },
+        {
+          "title": "Aswan",
+          "text": "De zuidpoort van Egypte, langzamer en warmer, met Nubische cultuur.",
+          "href": "/destinations/aswan",
+          "icon": "𓆣"
+        },
+        {
+          "title": "De Rode Zee",
+          "text": "Woestijn aan de ene kant, rif aan de andere.",
+          "href": "/destinations/red-sea",
+          "icon": "𓏏"
+        },
+        {
+          "title": "Siwa",
+          "text": "Een oase in de Westelijke Woestijn met een eigen cultuur.",
+          "href": "/destinations/siwa",
+          "icon": "𓏏"
+        }
+      ],
+      "more": {
+        "eyebrow": "MEER ONDERWEG",
+        "h2": "Alexandrië, de Sinaï en de <span>oases</span>",
+        "p": "Ik voeg ze één voor één toe. Plan je rond een plek die hier nog niet staat, vraag het me. Ik ben er waarschijnlijk geweest.",
+        "button": "Vraag me alles"
+      }
+    },
+    "cairo": {
+      "title": "Caïro en Gizeh | Bestemmingen | Egypt By Mosta",
+      "desc": "De hoofdstad, de Nijl en de piramides aan de rand. Wat je ziet in Caïro en Gizeh, en welke reis past.",
+      "og_title": "Caïro en Gizeh | Egypt By Mosta",
+      "og_desc": "De hoofdstad, de Nijl en de piramides aan de rand.",
+      "eyebrow": "BESTEMMINGEN · EGYPTE",
+      "h1": "Caïro en Gizeh",
+      "intro": "Caïro is waar bijna elke reis begint, en het geeft je veel meer dan een tussenstop. De piramides en de Sfinx liggen aan de westrand van de stad, dichtbij genoeg om 's middags op de bazaar te zijn. Daartussen liggen duizend jaar moskeeën, markten en leven aan de rivier.",
       "img": "/Cairo.webp",
-      "alt": "De piramides en de Sfinx op het plateau van Gizeh bij zonsopkomst"
-     },
-     {
-      "meta": "27 december 2026 · 7 min lezen",
-      "title": "Wanneer komen: Egypte maand voor maand",
-      "text": "Egypte maand voor maand: mild seizoen, hitte, woestijn en ramadan.",
-      "href": "/blog/when-to-come-to-egypt",
-      "img": "/culture.webp",
-      "alt": "Warm licht op de steen van een Egyptische tempel"
-     },
-     {
-      "meta": "10 december 2026 · 7 min lezen",
-      "title": "Wat je in Egypte eet, gerecht voor gerecht",
-      "text": "Koshari, ful en taameya, molokhia, mahshi, hawawshi, vis en zoet.",
-      "href": "/blog/what-to-eat-in-egypt",
-      "img": "/images/khan-el-khalili.webp",
-      "alt": "Een steeg in Khan el-Khalili, Caïro"
-     }
-    ],
-    "line": "Vragen over je eigen reis? <a href=\"/contact\">Stuur me een bericht</a>, ik antwoord serieus."
-   },
-   "instagram": {
-    "eyebrow": "NET TERUG VAN REIS",
-    "h2": "Het laatste van <span>Instagram</span>",
-    "intro": "Nieuwe foto's en video's van mijn reizen door Egypte, direct van <a href=\"https://www.instagram.com/egyptbymosta\">@egyptbymosta</a>.",
-    "button": "Volg me op Instagram"
-   }
-  },
-  "destinations": {
-   "title": "Bestemmingen | Egypt By Mosta",
-   "desc": "Waar je heen gaat in Egypte: Caïro en Gizeh, Luxor, Aswan, de Rode Zee en Siwa, met wat je moet zien en welke reis bij elke plek past.",
-   "og_title": "Bestemmingen in Egypte | Egypt By Mosta",
-   "og_desc": "Caïro, Luxor, Aswan, de Rode Zee en Siwa, en welke reis bij elk past.",
-   "eyebrow": "WAAR BRENGT JE REIS JE HEEN?",
-   "h1": "Bestemmingen",
-   "intro": "Egypte is groter dan één reis. Dit zijn de plekken die ik het beste ken en waar het meest naar gevraagd wordt, met wat je moet zien en voor wie ze zijn.",
-   "cards": [
-    {
-     "title": "Caïro en Gizeh",
-     "text": "De hoofdstad, de Nijl en de piramides aan de rand.",
-     "href": "/destinations/cairo",
-     "icon": "𓆣"
+      "alt": "De piramides en de Sfinx op het plateau van Gizeh, Caïro",
+      "w": 900,
+      "h": 502,
+      "what_eyebrow": "WAT TE ZIEN",
+      "what_h2": "Plekken die je <span>tijd</span> waard zijn",
+      "cards": [
+        {
+          "icon": "𓆣",
+          "title": "Het plateau van Gizeh",
+          "text": "Piramides en Sfinx aan de westrand van de stad. Ga vroeg, als het koel is en er minder mensen zijn."
+        },
+        {
+          "icon": "𓇳",
+          "title": "Het Egyptisch Museum",
+          "text": "Begin in het oude gebouw aan het Tahrirplein, ga daarna naar het nieuwe museum in Gizeh."
+        },
+        {
+          "icon": "𓏏",
+          "title": "Khan el-Khalili",
+          "text": "Een bazaar die al eeuwen draait. Ga de zijsteegjes in, daar zit het beste handwerk."
+        },
+        {
+          "icon": "𓉐",
+          "title": "Saqqara en Memphis",
+          "text": "Een uur zuidelijk van de stad: de eerste trappiramide en de oude hoofdstad."
+        }
+      ],
+      "suits_eyebrow": "VOOR WIE",
+      "suits_h2": "Een stad in lagen",
+      "suits_p": "Caïro past bij een eerste reis naar Egypte en bij iedereen die geschiedenis en straatleven op dezelfde dag wil. Het is lawaaiig, het is vol, en het beloont wie tijd overhoudt om te verdwalen. Het is ook de makkelijkste basis voor Gizeh, Saqqara en de oude hoofdstad Memphis.",
+      "tags": "eerste reis · geschiedenis · bazaars en eten · fotografie · stadsenergie",
+      "plan_eyebrow": "REIS PLANNEN",
+      "plan_h2": "Laten we jouw <span>Egypte</span> maken",
+      "plan_p": "Vertel me wanneer je wilt gaan en wat je wilt zien, dan help ik de route te maken.",
+      "plan_button": "Vraag me naar Caïro en Gizeh",
+      "back": "Alle bestemmingen"
     },
-    {
-     "title": "Luxor",
-     "text": "Het oude Thebe: tempels aan de ene oever, graven aan de andere.",
-     "href": "/destinations/luxor",
-     "icon": "𓇳"
+    "luxor": {
+      "title": "Luxor | Bestemmingen | Egypt By Mosta",
+      "desc": "Het oude Thebe: tempels aan de ene oever, graven aan de andere. Wat je ziet in Luxor, en welke reis past.",
+      "og_title": "Luxor | Egypt By Mosta",
+      "og_desc": "Het oude Thebe: tempels aan de ene oever, graven aan de andere.",
+      "eyebrow": "BESTEMMINGEN · EGYPTE",
+      "h1": "Luxor",
+      "intro": "Luxor is het oude Thebe, gebouwd aan beide oevers van de Nijl in Opper-Egypte. Bijna alles wat je voor je ziet bij 'oud Egypte' staat in één stad: Karnak, de Luxortempel, het Dal der Koningen. Het heeft drie dagen nodig, niet één.",
+      "img": "/luxor.webp",
+      "alt": "Oude tempels langs de Nijl in Luxor",
+      "w": 1000,
+      "h": 554,
+      "what_eyebrow": "WAT TE ZIEN",
+      "what_h2": "Plekken die je <span>tijd</span> waard zijn",
+      "cards": [
+        {
+          "icon": "𓆣",
+          "title": "Karnak",
+          "text": "Het grootste tempelcomplex van Egypte, eeuwenlang door de ene na de andere farao uitgebreid."
+        },
+        {
+          "icon": "𓇳",
+          "title": "Het Dal der Koningen",
+          "text": "Graven uit het Nieuwe Rijk in de rots, aan de overkant. Ga 's ochtends."
+        },
+        {
+          "icon": "𓏏",
+          "title": "De tempel van Hatsjepsoet",
+          "text": "Terrassen in de klif, een van de meest herkenbare uitzichten van Egypte."
+        },
+        {
+          "icon": "𓉐",
+          "title": "De Luxortempel",
+          "text": "'s Avonds, met de verlichte sfinxenlaan, indrukwekkender dan overdag."
+        }
+      ],
+      "suits_eyebrow": "VOOR WIE",
+      "suits_h2": "Een openluchtmuseum",
+      "suits_p": "Luxor is voor wie de grote monumenten wil en vroeg opstaan niet erg vindt, want de westoever is 's ochtends het best en de hitte loopt op richting middag. Het is de natuurlijke stop van een Nijlcruise en net zo goed een basis voor drie of vier nachten. Bij zonsopkomst gaan de ballonnen op boven de westoever.",
+      "tags": "geschiedenis · archeologie · vroeg opstaan · fotografie · Nijlcruises",
+      "plan_eyebrow": "REIS PLANNEN",
+      "plan_h2": "Laten we jouw <span>Egypte</span> maken",
+      "plan_p": "Vertel me wanneer je wilt gaan en wat je wilt zien, dan help ik de route te maken.",
+      "plan_button": "Vraag me naar Luxor",
+      "back": "Alle bestemmingen"
     },
-    {
-     "title": "Aswan",
-     "text": "De zuidpoort van Egypte, langzamer en warmer, met Nubische cultuur.",
-     "href": "/destinations/aswan",
-     "icon": "𓆣"
+    "aswan": {
+      "title": "Aswan | Bestemmingen | Egypt By Mosta",
+      "desc": "De zuidpoort van Egypte, langzamer en warmer, met Nubische cultuur. Wat je ziet in Aswan, en welke reis past.",
+      "og_title": "Aswan | Egypt By Mosta",
+      "og_desc": "De zuidpoort van Egypte, langzamer en warmer, met Nubische cultuur.",
+      "eyebrow": "BESTEMMINGEN · EGYPTE",
+      "h1": "Aswan",
+      "intro": "Aswan is de zuidpoort van Egypte en heeft een ander tempo dan het noorden. Hier is de Nijl breed en rustig, de stad kleiner, en de Nubische cultuur hoor je in taal en muziek. Een plek om een paar dagen langzamer te worden.",
+      "img": "/luxor.webp",
+      "alt": "Tempels en de Nijl in het zuiden van Egypte",
+      "w": 1000,
+      "h": 554,
+      "what_eyebrow": "WAT TE ZIEN",
+      "what_h2": "Plekken die je <span>tijd</span> waard zijn",
+      "cards": [
+        {
+          "icon": "𓇳",
+          "title": "De tempel van Philae",
+          "text": "Op zijn eigen eiland, met een kort bootje te bereiken, 's avonds verlicht."
+        },
+        {
+          "icon": "𓆣",
+          "title": "De Nubische dorpen",
+          "text": "Gekleurde huizen op de westoever en thee bij iemand thuis, als je uitgenodigd wordt."
+        },
+        {
+          "icon": "𓏏",
+          "title": "Het eiland Elefantine",
+          "text": "Een rustig eiland met ruïnes en een botanische tuin ernaast."
+        },
+        {
+          "icon": "𓉐",
+          "title": "Abu Simbel",
+          "text": "Een lange rit door de woestijn, maar de twee tempels van Ramses II zijn het waard. Vertrek bij zonsopkomst."
+        }
+      ],
+      "suits_eyebrow": "VOOR WIE",
+      "suits_h2": "Het langzame zuiden",
+      "suits_p": "Aswan is voor de langzame reis: minder monumenten, langere middagen, milde winterdagen. Het is een goede plek om een Nijlcruise te eindigen in plaats van te beginnen, en een goede plek om een paar dagen te blijven staan. Wie Nubische cultuur interessant vindt, moet meer dan één nacht blijven.",
+      "tags": "langzame reis · Nubische cultuur · winterzon · varen · stellen",
+      "plan_eyebrow": "REIS PLANNEN",
+      "plan_h2": "Laten we jouw <span>Egypte</span> maken",
+      "plan_p": "Vertel me wanneer je wilt gaan en wat je wilt zien, dan help ik de route te maken.",
+      "plan_button": "Vraag me naar Aswan",
+      "back": "Alle bestemmingen"
     },
-    {
-     "title": "De Rode Zee",
-     "text": "Woestijn aan de ene kant, rif aan de andere.",
-     "href": "/destinations/red-sea",
-     "icon": "𓏏"
+    "red-sea": {
+      "title": "De Rode Zee | Bestemmingen | Egypt By Mosta",
+      "desc": "Woestijn aan de ene kant, rif aan de andere. Wat je ziet aan de kust van de Rode Zee, en welke reis past.",
+      "og_title": "De Rode Zee | Egypt By Mosta",
+      "og_desc": "Woestijn aan de ene kant, rif aan de andere.",
+      "eyebrow": "BESTEMMINGEN · EGYPTE",
+      "h1": "De Rode Zee",
+      "intro": "De kust van de Rode Zee is waar Egypte langzamer wordt. De woestijn valt direct in het water en het rif begint een paar meter van de kust. Hurghada, Safaga en Marsa Alam zijn drie verschillende reizen, ook al gaan ze allemaal over water.",
+      "img": "/red-sea.webp",
+      "alt": "Turquoise water en rif aan de kust van de Rode Zee",
+      "w": 900,
+      "h": 600,
+      "what_eyebrow": "WAT TE ZIEN",
+      "what_h2": "Plekken die je <span>tijd</span> waard zijn",
+      "cards": [
+        {
+          "icon": "𓇳",
+          "title": "De riffen",
+          "text": "Koraal en helder water dicht bij de kust op veel plekken, daarom leren mensen hier duiken."
+        },
+        {
+          "icon": "𓆣",
+          "title": "De eilanden",
+          "text": "Dagboten naar eilanden met wit zand en ondiep water, ook goed met kinderen."
+        },
+        {
+          "icon": "𓏏",
+          "title": "De woestijn naast de zee",
+          "text": "Tochten naar bedoeïenendorpen en 's middags met de jeep over de duinen."
+        },
+        {
+          "icon": "𓉐",
+          "title": "De wrakken",
+          "text": "Enkele bekende wrakken in het noorden, voor duikers met een brevet."
+        }
+      ],
+      "suits_eyebrow": "VOOR WIE",
+      "suits_h2": "Zee en woestijn samen",
+      "suits_p": "De Rode Zee is eerst voor duikers en snorkelaars, dan voor gezinnen die een resortweek willen, en dan voor iedereen die midden in de winter warm water nodig heeft. Het water blijft bijna het hele jaar warm, en daarom werkt dit deel van Egypte in de zomer net als in de winter.",
+      "tags": "duiken · snorkelen · gezinnen · strandvakantie · winterzon",
+      "plan_eyebrow": "REIS PLANNEN",
+      "plan_h2": "Laten we jouw <span>Egypte</span> maken",
+      "plan_p": "Vertel me wanneer je wilt gaan en wat je wilt zien, dan help ik de route te maken.",
+      "plan_button": "Vraag me naar de Rode Zee",
+      "back": "Alle bestemmingen"
     },
-    {
-     "title": "Siwa",
-     "text": "Een oase in de Westelijke Woestijn met een eigen cultuur.",
-     "href": "/destinations/siwa",
-     "icon": "𓏏"
+    "siwa": {
+      "title": "Siwa | Bestemmingen | Egypt By Mosta",
+      "desc": "Een oase in de Westelijke Woestijn met een eigen cultuur. Wat je ziet in Siwa, en welke reis past.",
+      "og_title": "Siwa | Egypt By Mosta",
+      "og_desc": "Een oase in de Westelijke Woestijn met een eigen cultuur.",
+      "eyebrow": "BESTEMMINGEN · EGYPTE",
+      "h1": "Siwa",
+      "intro": "Siwa ligt in de Westelijke Woestijn, vlak bij de Libische grens, en voelt verder van Egypte dan het is. De oase heeft een eigen taal, eigen feesten en een eigen kalender, en het landschap is palmen, zoutmeren en rots.",
+      "img": "",
+      "alt": "",
+      "w": 0,
+      "h": 0,
+      "what_eyebrow": "WAT TE ZIEN",
+      "what_h2": "Plekken die je <span>tijd</span> waard zijn",
+      "cards": [
+        {
+          "icon": "𓆣",
+          "title": "Shali",
+          "text": "De oude stad van klei en zout, deels weggespoeld door regen, staat nog in het midden van de oase."
+        },
+        {
+          "icon": "𓇳",
+          "title": "De Orakeltempel",
+          "text": "Ruïnes waar Alexander de Grote kwam vragen naar zijn afkomst."
+        },
+        {
+          "icon": "𓏏",
+          "title": "De zoutmeren",
+          "text": "Een bad waarin je niet kunt zinken, en de zonsondergang boven het water."
+        },
+        {
+          "icon": "𓉐",
+          "title": "De Grote Zandzee",
+          "text": "De duinen ten westen van de oase, voor een dag met de jeep."
+        }
+      ],
+      "suits_eyebrow": "VOOR WIE",
+      "suits_h2": "De lange weg",
+      "suits_p": "Siwa is voor wie de Nijl al heeft gezien en iets heel anders wil, en het beloont de rit. Het is ver: meestal een lange autorit vanaf Caïro of een stop op de kustweg in Marsa Matruh. Lente en herfst zijn de prettige seizoenen, de winterdagen zijn mild.",
+      "tags": "buiten de route · woestijn · Amazigh-cultuur · langzaam tempo · fotografie",
+      "plan_eyebrow": "REIS PLANNEN",
+      "plan_h2": "Laten we jouw <span>Egypte</span> maken",
+      "plan_p": "Vertel me wanneer je wilt gaan en wat je wilt zien, dan help ik de route te maken.",
+      "plan_button": "Vraag me naar Siwa",
+      "back": "Alle bestemmingen"
     }
-   ],
-   "more": {
-    "eyebrow": "MEER ONDERWEG",
-    "h2": "Alexandrië, de Sinaï en de <span>oases</span>",
-    "p": "Ik voeg ze één voor één toe. Plan je rond een plek die hier nog niet staat, vraag het me. Ik ben er waarschijnlijk geweest.",
-    "button": "Vraag me alles"
-   }
-  },
-  "cairo": {
-   "title": "Caïro en Gizeh | Bestemmingen | Egypt By Mosta",
-   "desc": "De hoofdstad, de Nijl en de piramides aan de rand. Wat je ziet in Caïro en Gizeh, en welke reis past.",
-   "og_title": "Caïro en Gizeh | Egypt By Mosta",
-   "og_desc": "De hoofdstad, de Nijl en de piramides aan de rand.",
-   "eyebrow": "BESTEMMINGEN · EGYPTE",
-   "h1": "Caïro en Gizeh",
-   "intro": "Caïro is waar bijna elke reis begint, en het geeft je veel meer dan een tussenstop. De piramides en de Sfinx liggen aan de westrand van de stad, dichtbij genoeg om 's middags op de bazaar te zijn. Daartussen liggen duizend jaar moskeeën, markten en leven aan de rivier.",
-   "img": "/Cairo.webp",
-   "alt": "De piramides en de Sfinx op het plateau van Gizeh, Caïro",
-   "w": 900,
-   "h": 502,
-   "what_eyebrow": "WAT TE ZIEN",
-   "what_h2": "Plekken die je <span>tijd</span> waard zijn",
-   "cards": [
-    {
-     "icon": "𓆣",
-     "title": "Het plateau van Gizeh",
-     "text": "Piramides en Sfinx aan de westrand van de stad. Ga vroeg, als het koel is en er minder mensen zijn."
-    },
-    {
-     "icon": "𓇳",
-     "title": "Het Egyptisch Museum",
-     "text": "Begin in het oude gebouw aan het Tahrirplein, ga daarna naar het nieuwe museum in Gizeh."
-    },
-    {
-     "icon": "𓏏",
-     "title": "Khan el-Khalili",
-     "text": "Een bazaar die al eeuwen draait. Ga de zijsteegjes in, daar zit het beste handwerk."
-    },
-    {
-     "icon": "𓉐",
-     "title": "Saqqara en Memphis",
-     "text": "Een uur zuidelijk van de stad: de eerste trappiramide en de oude hoofdstad."
-    }
-   ],
-   "suits_eyebrow": "VOOR WIE",
-   "suits_h2": "Een stad in lagen",
-   "suits_p": "Caïro past bij een eerste reis naar Egypte en bij iedereen die geschiedenis en straatleven op dezelfde dag wil. Het is lawaaiig, het is vol, en het beloont wie tijd overhoudt om te verdwalen. Het is ook de makkelijkste basis voor Gizeh, Saqqara en de oude hoofdstad Memphis.",
-   "tags": "eerste reis · geschiedenis · bazaars en eten · fotografie · stadsenergie",
-   "plan_eyebrow": "REIS PLANNEN",
-   "plan_h2": "Laten we jouw <span>Egypte</span> maken",
-   "plan_p": "Vertel me wanneer je wilt gaan en wat je wilt zien, dan help ik de route te maken.",
-   "plan_button": "Vraag me naar Caïro en Gizeh",
-   "back": "Alle bestemmingen"
-  },
-  "luxor": {
-   "title": "Luxor | Bestemmingen | Egypt By Mosta",
-   "desc": "Het oude Thebe: tempels aan de ene oever, graven aan de andere. Wat je ziet in Luxor, en welke reis past.",
-   "og_title": "Luxor | Egypt By Mosta",
-   "og_desc": "Het oude Thebe: tempels aan de ene oever, graven aan de andere.",
-   "eyebrow": "BESTEMMINGEN · EGYPTE",
-   "h1": "Luxor",
-   "intro": "Luxor is het oude Thebe, gebouwd aan beide oevers van de Nijl in Opper-Egypte. Bijna alles wat je voor je ziet bij 'oud Egypte' staat in één stad: Karnak, de Luxortempel, het Dal der Koningen. Het heeft drie dagen nodig, niet één.",
-   "img": "/luxor.webp",
-   "alt": "Oude tempels langs de Nijl in Luxor",
-   "w": 1000,
-   "h": 554,
-   "what_eyebrow": "WAT TE ZIEN",
-   "what_h2": "Plekken die je <span>tijd</span> waard zijn",
-   "cards": [
-    {
-     "icon": "𓆣",
-     "title": "Karnak",
-     "text": "Het grootste tempelcomplex van Egypte, eeuwenlang door de ene na de andere farao uitgebreid."
-    },
-    {
-     "icon": "𓇳",
-     "title": "Het Dal der Koningen",
-     "text": "Graven uit het Nieuwe Rijk in de rots, aan de overkant. Ga 's ochtends."
-    },
-    {
-     "icon": "𓏏",
-     "title": "De tempel van Hatsjepsoet",
-     "text": "Terrassen in de klif, een van de meest herkenbare uitzichten van Egypte."
-    },
-    {
-     "icon": "𓉐",
-     "title": "De Luxortempel",
-     "text": "'s Avonds, met de verlichte sfinxenlaan, indrukwekkender dan overdag."
-    }
-   ],
-   "suits_eyebrow": "VOOR WIE",
-   "suits_h2": "Een openluchtmuseum",
-   "suits_p": "Luxor is voor wie de grote monumenten wil en vroeg opstaan niet erg vindt, want de westoever is 's ochtends het best en de hitte loopt op richting middag. Het is de natuurlijke stop van een Nijlcruise en net zo goed een basis voor drie of vier nachten. Bij zonsopkomst gaan de ballonnen op boven de westoever.",
-   "tags": "geschiedenis · archeologie · vroeg opstaan · fotografie · Nijlcruises",
-   "plan_eyebrow": "REIS PLANNEN",
-   "plan_h2": "Laten we jouw <span>Egypte</span> maken",
-   "plan_p": "Vertel me wanneer je wilt gaan en wat je wilt zien, dan help ik de route te maken.",
-   "plan_button": "Vraag me naar Luxor",
-   "back": "Alle bestemmingen"
-  },
-  "aswan": {
-   "title": "Aswan | Bestemmingen | Egypt By Mosta",
-   "desc": "De zuidpoort van Egypte, langzamer en warmer, met Nubische cultuur. Wat je ziet in Aswan, en welke reis past.",
-   "og_title": "Aswan | Egypt By Mosta",
-   "og_desc": "De zuidpoort van Egypte, langzamer en warmer, met Nubische cultuur.",
-   "eyebrow": "BESTEMMINGEN · EGYPTE",
-   "h1": "Aswan",
-   "intro": "Aswan is de zuidpoort van Egypte en heeft een ander tempo dan het noorden. Hier is de Nijl breed en rustig, de stad kleiner, en de Nubische cultuur hoor je in taal en muziek. Een plek om een paar dagen langzamer te worden.",
-   "img": "/luxor.webp",
-   "alt": "Tempels en de Nijl in het zuiden van Egypte",
-   "w": 1000,
-   "h": 554,
-   "what_eyebrow": "WAT TE ZIEN",
-   "what_h2": "Plekken die je <span>tijd</span> waard zijn",
-   "cards": [
-    {
-     "icon": "𓇳",
-     "title": "De tempel van Philae",
-     "text": "Op zijn eigen eiland, met een kort bootje te bereiken, 's avonds verlicht."
-    },
-    {
-     "icon": "𓆣",
-     "title": "De Nubische dorpen",
-     "text": "Gekleurde huizen op de westoever en thee bij iemand thuis, als je uitgenodigd wordt."
-    },
-    {
-     "icon": "𓏏",
-     "title": "Het eiland Elefantine",
-     "text": "Een rustig eiland met ruïnes en een botanische tuin ernaast."
-    },
-    {
-     "icon": "𓉐",
-     "title": "Abu Simbel",
-     "text": "Een lange rit door de woestijn, maar de twee tempels van Ramses II zijn het waard. Vertrek bij zonsopkomst."
-    }
-   ],
-   "suits_eyebrow": "VOOR WIE",
-   "suits_h2": "Het langzame zuiden",
-   "suits_p": "Aswan is voor de langzame reis: minder monumenten, langere middagen, milde winterdagen. Het is een goede plek om een Nijlcruise te eindigen in plaats van te beginnen, en een goede plek om een paar dagen te blijven staan. Wie Nubische cultuur interessant vindt, moet meer dan één nacht blijven.",
-   "tags": "langzame reis · Nubische cultuur · winterzon · varen · stellen",
-   "plan_eyebrow": "REIS PLANNEN",
-   "plan_h2": "Laten we jouw <span>Egypte</span> maken",
-   "plan_p": "Vertel me wanneer je wilt gaan en wat je wilt zien, dan help ik de route te maken.",
-   "plan_button": "Vraag me naar Aswan",
-   "back": "Alle bestemmingen"
-  },
-  "red-sea": {
-   "title": "De Rode Zee | Bestemmingen | Egypt By Mosta",
-   "desc": "Woestijn aan de ene kant, rif aan de andere. Wat je ziet aan de kust van de Rode Zee, en welke reis past.",
-   "og_title": "De Rode Zee | Egypt By Mosta",
-   "og_desc": "Woestijn aan de ene kant, rif aan de andere.",
-   "eyebrow": "BESTEMMINGEN · EGYPTE",
-   "h1": "De Rode Zee",
-   "intro": "De kust van de Rode Zee is waar Egypte langzamer wordt. De woestijn valt direct in het water en het rif begint een paar meter van de kust. Hurghada, Safaga en Marsa Alam zijn drie verschillende reizen, ook al gaan ze allemaal over water.",
-   "img": "/red-sea.webp",
-   "alt": "Turquoise water en rif aan de kust van de Rode Zee",
-   "w": 900,
-   "h": 600,
-   "what_eyebrow": "WAT TE ZIEN",
-   "what_h2": "Plekken die je <span>tijd</span> waard zijn",
-   "cards": [
-    {
-     "icon": "𓇳",
-     "title": "De riffen",
-     "text": "Koraal en helder water dicht bij de kust op veel plekken, daarom leren mensen hier duiken."
-    },
-    {
-     "icon": "𓆣",
-     "title": "De eilanden",
-     "text": "Dagboten naar eilanden met wit zand en ondiep water, ook goed met kinderen."
-    },
-    {
-     "icon": "𓏏",
-     "title": "De woestijn naast de zee",
-     "text": "Tochten naar bedoeïenendorpen en 's middags met de jeep over de duinen."
-    },
-    {
-     "icon": "𓉐",
-     "title": "De wrakken",
-     "text": "Enkele bekende wrakken in het noorden, voor duikers met een brevet."
-    }
-   ],
-   "suits_eyebrow": "VOOR WIE",
-   "suits_h2": "Zee en woestijn samen",
-   "suits_p": "De Rode Zee is eerst voor duikers en snorkelaars, dan voor gezinnen die een resortweek willen, en dan voor iedereen die midden in de winter warm water nodig heeft. Het water blijft bijna het hele jaar warm, en daarom werkt dit deel van Egypte in de zomer net als in de winter.",
-   "tags": "duiken · snorkelen · gezinnen · strandvakantie · winterzon",
-   "plan_eyebrow": "REIS PLANNEN",
-   "plan_h2": "Laten we jouw <span>Egypte</span> maken",
-   "plan_p": "Vertel me wanneer je wilt gaan en wat je wilt zien, dan help ik de route te maken.",
-   "plan_button": "Vraag me naar de Rode Zee",
-   "back": "Alle bestemmingen"
-  },
-  "siwa": {
-   "title": "Siwa | Bestemmingen | Egypt By Mosta",
-   "desc": "Een oase in de Westelijke Woestijn met een eigen cultuur. Wat je ziet in Siwa, en welke reis past.",
-   "og_title": "Siwa | Egypt By Mosta",
-   "og_desc": "Een oase in de Westelijke Woestijn met een eigen cultuur.",
-   "eyebrow": "BESTEMMINGEN · EGYPTE",
-   "h1": "Siwa",
-   "intro": "Siwa ligt in de Westelijke Woestijn, vlak bij de Libische grens, en voelt verder van Egypte dan het is. De oase heeft een eigen taal, eigen feesten en een eigen kalender, en het landschap is palmen, zoutmeren en rots.",
-   "img": "",
-   "alt": "",
-   "w": 0,
-   "h": 0,
-   "what_eyebrow": "WAT TE ZIEN",
-   "what_h2": "Plekken die je <span>tijd</span> waard zijn",
-   "cards": [
-    {
-     "icon": "𓆣",
-     "title": "Shali",
-     "text": "De oude stad van klei en zout, deels weggespoeld door regen, staat nog in het midden van de oase."
-    },
-    {
-     "icon": "𓇳",
-     "title": "De Orakeltempel",
-     "text": "Ruïnes waar Alexander de Grote kwam vragen naar zijn afkomst."
-    },
-    {
-     "icon": "𓏏",
-     "title": "De zoutmeren",
-     "text": "Een bad waarin je niet kunt zinken, en de zonsondergang boven het water."
-    },
-    {
-     "icon": "𓉐",
-     "title": "De Grote Zandzee",
-     "text": "De duinen ten westen van de oase, voor een dag met de jeep."
-    }
-   ],
-   "suits_eyebrow": "VOOR WIE",
-   "suits_h2": "De lange weg",
-   "suits_p": "Siwa is voor wie de Nijl al heeft gezien en iets heel anders wil, en het beloont de rit. Het is ver: meestal een lange autorit vanaf Caïro of een stop op de kustweg in Marsa Matruh. Lente en herfst zijn de prettige seizoenen, de winterdagen zijn mild.",
-   "tags": "buiten de route · woestijn · Amazigh-cultuur · langzaam tempo · fotografie",
-   "plan_eyebrow": "REIS PLANNEN",
-   "plan_h2": "Laten we jouw <span>Egypte</span> maken",
-   "plan_p": "Vertel me wanneer je wilt gaan en wat je wilt zien, dan help ik de route te maken.",
-   "plan_button": "Vraag me naar Siwa",
-   "back": "Alle bestemmingen"
   }
- }
 }

@@ -395,6 +395,7 @@ def home_main(lang, data):
     p = data["pages"]["home"]
     hero, about, pillars = p["hero"], p["about"], p["pillars"]
     stories, start, insta = p["stories"], p["start"], p["instagram"]
+    latest = p.get("latest", {"eyebrow": "LATEST STORIES", "h2": "Newest from the <span>blog</span>", "intro": "The newest pieces about Egypt, most recent first."})
 
     pillar_cards = "\n".join(
         f"""    <a class="pillar-card" href="{localized_href(lang, href)}">
@@ -530,6 +531,15 @@ def home_main(lang, data):
       <p class="start-here-line">{start["line"].replace('href="/contact"', f'href="{contact_href(lang)}"')}</p>
     </section>
 
+    <section class="section latest-stories" id="latest">
+      <p class="eyebrow">{latest["eyebrow"]}</p>
+      <h2>{latest["h2"]}</h2>
+      <p class="section-intro">{latest["intro"]}</p>
+      <div class="blog-grid">
+{latest_cards(lang)}
+      </div>
+    </section>
+
     <section class="section instagram-feed" id="instagram">
       <p class="eyebrow">{insta["eyebrow"]}</p>
       <h2>{insta["h2"]}</h2>
@@ -550,6 +560,47 @@ def home_main(lang, data):
         {insta["button"]}
       </a>
     </section>"""
+
+
+LATEST_POSTS = [
+    ("how-egypt-eats", "How Egypt eats: the street, the Friday lunch and the regions",
+     "What the street sells at seven in the morning and at midnight, the Friday table at home, and the food of each region.",
+     "1 January 2027 · 7 min read", "/images/ig"),
+    ("what-a-trip-costs", "What a trip to Egypt costs, and when to come",
+     "Hotels, transport, guides, tickets and three weekly budgets, and the months that move them.",
+     "30 December 2026 · 7 min read", ""),
+    ("valley-of-the-whales", "The Valley of the Whales: forty million years in the sand",
+     "Fossil whales with hind legs in the desert west of Fayoum, and how to walk the trail.",
+     "29 December 2026 · 5 min read", ""),
+]
+
+
+def latest_cards(lang):
+    """The three newest posts, in the reader's language, straight from the blog index."""
+    import json as _json
+    import pathlib as _path
+    blog = _json.loads((_path.Path(__file__).resolve().parent / "stage2" / lang / "blog.json").read_text(encoding="utf-8"))
+    out = []
+    for slug, en_title, en_desc, en_meta, _ in LATEST_POSTS:
+        title = blog.get(en_title, en_title)
+        desc = blog.get(en_desc, en_desc)
+        meta = blog.get(en_meta, en_meta)
+        out.append(f"""    <a class="blog-card" href="{localized_href(lang, "/blog/" + slug)}">
+      <div class="blog-card-body">
+        <p class="post-meta">{meta}</p>
+        <h3>{title}</h3>
+        <p>{desc}</p>
+        <span class="blog-more">{data_read_more(lang)}</span>
+      </div>
+    </a>""")
+    return "\n".join(out)
+
+
+def data_read_more(lang):
+    return {"ar": "اقرأ المقال", "es": "Leer el post", "fr": "Lire l'article", "it": "Leggi l'articolo",
+            "pt": "Ler o post", "pl": "Czytaj artykuł", "de": "Beitrag lesen", "zh": "阅读文章",
+            "ja": "記事を読む", "ru": "Читать запись", "ko": "글 읽기", "nl": "Lees het bericht",
+            "he": "קראו את הפוסט"}.get(lang, "Read the post")
 
 
 def destinations_main(lang, data):

@@ -1,447 +1,452 @@
 {
- "lang": "pl",
- "dir": "ltr",
- "og_locale": "pl_PL",
- "ui": {
-  "lang_label": "Język",
-  "menu_label": "Więcej stron",
-  "whatsapp_aria": "WhatsApp",
-  "explore": "Zobacz",
-  "read_more": "Czytaj artykuł",
-  "nav": {
-   "home": "Start",
-   "destinations": "Kierunki",
-   "gallery": "Galeria",
-   "about": "O mnie",
-   "contact": "Kontakt",
-   "blog": "Blog",
-   "work": "Współpraca",
-   "faq": "FAQ",
-   "plan": "Zaplanuj podróż"
+  "lang": "pl",
+  "dir": "ltr",
+  "og_locale": "pl_PL",
+  "ui": {
+    "lang_label": "Język",
+    "menu_label": "Więcej stron",
+    "whatsapp_aria": "WhatsApp",
+    "explore": "Zobacz",
+    "read_more": "Czytaj artykuł",
+    "nav": {
+      "home": "Start",
+      "destinations": "Kierunki",
+      "gallery": "Galeria",
+      "about": "O mnie",
+      "contact": "Kontakt",
+      "blog": "Blog",
+      "work": "Współpraca",
+      "faq": "FAQ",
+      "plan": "Zaplanuj podróż"
+    },
+    "cta": {
+      "h2": "Planujesz podróż do Egiptu?",
+      "p": "Powiedz mi, kiedy chcesz jechać i co chcesz zobaczyć, a pomogę ułożyć trasę.",
+      "whatsapp": "Napisz na WhatsApp",
+      "instagram": "Obserwuj mnie na Instagramie"
+    },
+    "footer": {
+      "blog": "Blog",
+      "work": "Współpraca",
+      "faq": "Częste pytania",
+      "line": "© <span id=\"year\">2026</span> Egypt By Mosta. Zrobione z sercem w Egipcie.",
+      "egypt": "EGIPT 🇪🇬"
+    },
+    "all_stories": "Wszystkie historie"
   },
-  "cta": {
-   "h2": "Planujesz podróż do Egiptu?",
-   "p": "Powiedz mi, kiedy chcesz jechać i co chcesz zobaczyć, a pomogę ułożyć trasę.",
-   "whatsapp": "Napisz na WhatsApp",
-   "instagram": "Obserwuj mnie na Instagramie"
-  },
-  "footer": {
-   "blog": "Blog",
-   "work": "Współpraca",
-   "faq": "Częste pytania",
-   "line": "© <span id=\"year\">2026</span> Egypt By Mosta. Zrobione z sercem w Egipcie.",
-   "egypt": "EGIPT 🇪🇬"
-  },
-  "all_stories": "Wszystkie historie"
- },
- "pages": {
-  "home": {
-   "title": "Egypt By Mosta | Odkryj Egipt inaczej",
-   "desc": "Poznaj Egipt, który jest dalej niż najpopularniejsze miejsca: ukryte zakątki, tysiącletnia cywilizacja, prawdziwa kultura i doświadczenia, których się nie zapomina.",
-   "og_title": "Egypt By Mosta | Odkryj Egipt inaczej",
-   "og_desc": "Ukryte miejsca, tysiącletnia cywilizacja, prawdziwa kultura i niezapomniane doświadczenia w Egipcie.",
-   "hero": {
-    "eyebrow": "EGIPT MOIMI OCZAMI",
-    "h1_pre": "Odkryj Egipt",
-    "h1_span": "inaczej.",
-    "intro": "Jestem tu po to, żeby pokazać Ci Egipt, który turyści mijają: ukryte zakątki, historię, która się nie kończy, życie zwykłych ludzi i prawdziwe doświadczenia, wszystko moimi oczami.",
-    "button": "Zobacz moje historie"
-   },
-   "about": {
-    "eyebrow": "HISTORIA EGYPT BY MOSTA",
-    "h2": "Jestem <span>Mostafa Hassan</span>",
-    "role": "Twórca podróży | Profesjonalista turystyczny | Menedżer marketingu",
-    "p1": "Egipt to więcej niż kierunek. To historia, która czeka, żeby ją odkryć. Z EgyptByMosta zabieram Cię dalej niż najsłynniejsze miejsca: do ukrytych skarbów, tysiącletniej historii, prawdziwej kultury i ludzi, którzy czynią Egipt wyjątkowym.",
-    "p2": "Mam wykształcenie i doświadczenie w turystyce i marketingu cyfrowym, a moim celem jest pokazywać piękno Egiptu, celebrować jego tożsamość i opowiadać jego historie światu, jedno doświadczenie na raz.",
-    "button": "Napisz do mnie"
-   },
-   "pillars": {
-    "eyebrow": "ODKRYWAJ EGIPT Z MOSTĄ",
-    "h2": "Odkryj Egipt <span>inaczej</span>",
-    "intro": "Za znanymi miejscami jest cały Egipt, który czeka na odkrycie.",
-    "cards": [
-     {
-      "title": "Podróże i doświadczenia",
-      "text": "Kierunki, podróże, których się nie zapomina, i autentyczne egipskie doświadczenia.",
-      "img": "/travel.webp",
-      "alt": "Podróże i doświadczenia w Egipcie",
-      "w": 900,
-      "h": 1200
-     },
-     {
-      "title": "Kultura i historia",
-      "text": "Poznaj cywilizację, dziedzictwo, tradycje i fascynujące historie Egiptu.",
-      "img": "/culture.webp",
-      "alt": "Kultura i historia starożytnego Egiptu",
-      "w": 900,
-      "h": 1350
-     },
-     {
-      "title": "Ukryte skarby",
-      "text": "Piękne i mało znane miejsca w Egipcie.",
-      "img": "/hidden-gems.webp",
-      "alt": "Piękne i mało znane miejsca w Egipcie",
-      "w": 900,
-      "h": 1125
-     },
-     {
-      "title": "Podcast EgyptByMosta",
-      "text": "Rozmowy, historie i pomysły o Egipcie, jego ludziach i tożsamości.",
-      "img": "/podcast.webp",
-      "alt": "Podcast EgyptByMosta",
-      "w": 900,
-      "h": 506
-     }
-    ]
-   },
-   "stories": {
-    "eyebrow": "ODKRYWAJ EGIPT Z MOSTĄ",
-    "h2": "Najnowsze <span>historie</span>",
-    "cards": [
-     {
-      "eyebrow": "HISTORIA I DZIEDZICTWO",
-      "title": "Świątynia Chnuma w Esnie",
-      "text": "Historia i szczegóły tej niezwykłej świątyni egipskiej.",
-      "img": "/images/esna-temple.webp",
-      "alt": "Starożytna świątynia Chnuma w Esnie, Egipt",
-      "w": 900,
-      "h": 600
-     },
-     {
-      "eyebrow": "KULTURA I DOŚWIADCZENIE",
-      "title": "Khan el-Chalili",
-      "text": "Historyczne uliczki, rzemiosło i atmosfera starego Kairu.",
-      "img": "/images/khan-el-khalili.webp",
-      "alt": "Uliczka targowa w Khan el-Chalili, Kair",
-      "w": 900,
-      "h": 473
-     },
-     {
-      "eyebrow": "UKRYTE SKARBY",
-      "title": "Park Al-Azhar",
-      "text": "Zielona oaza z widokiem na historyczny Kair.",
-      "img": "/images/al-azhar-park.webp",
-      "alt": "Panorama parku Al-Azhar w Kairze",
-      "w": 900,
-      "h": 600
-     }
-    ]
-   },
-   "instagram_button": "Zobacz więcej na Instagramie",
-   "start": {
-    "eyebrow": "ZACZNIJ TUTAJ",
-    "h2": "Pierwszy raz w Egipcie? Przeczytaj to <span>najpierw</span>",
-    "cards": [
-     {
-      "meta": "31 grudnia 2026 · 6 min czytania",
-      "title": "Siedem dni w Egipcie: trasa, którą dałbym komuś, kto jedzie pierwszy raz",
-      "text": "Pierwszy tydzień w Egipcie: Kair, Luksor i Asuan, i dlaczego trzy miejsca biją sześć.",
-      "href": "/blog/seven-days-in-egypt",
+  "pages": {
+    "home": {
+      "title": "Egypt By Mosta | Odkryj Egipt inaczej",
+      "desc": "Poznaj Egipt, który jest dalej niż najpopularniejsze miejsca: ukryte zakątki, tysiącletnia cywilizacja, prawdziwa kultura i doświadczenia, których się nie zapomina.",
+      "og_title": "Egypt By Mosta | Odkryj Egipt inaczej",
+      "og_desc": "Ukryte miejsca, tysiącletnia cywilizacja, prawdziwa kultura i niezapomniane doświadczenia w Egipcie.",
+      "hero": {
+        "eyebrow": "EGIPT MOIMI OCZAMI",
+        "h1_pre": "Odkryj Egipt",
+        "h1_span": "inaczej.",
+        "intro": "Jestem tu po to, żeby pokazać Ci Egipt, który turyści mijają: ukryte zakątki, historię, która się nie kończy, życie zwykłych ludzi i prawdziwe doświadczenia, wszystko moimi oczami.",
+        "button": "Zobacz moje historie"
+      },
+      "about": {
+        "eyebrow": "HISTORIA EGYPT BY MOSTA",
+        "h2": "Jestem <span>Mostafa Hassan</span>",
+        "role": "Twórca podróży | Profesjonalista turystyczny | Menedżer marketingu",
+        "p1": "Egipt to więcej niż kierunek. To historia, która czeka, żeby ją odkryć. Z EgyptByMosta zabieram Cię dalej niż najsłynniejsze miejsca: do ukrytych skarbów, tysiącletniej historii, prawdziwej kultury i ludzi, którzy czynią Egipt wyjątkowym.",
+        "p2": "Mam wykształcenie i doświadczenie w turystyce i marketingu cyfrowym, a moim celem jest pokazywać piękno Egiptu, celebrować jego tożsamość i opowiadać jego historie światu, jedno doświadczenie na raz.",
+        "button": "Napisz do mnie"
+      },
+      "pillars": {
+        "eyebrow": "ODKRYWAJ EGIPT Z MOSTĄ",
+        "h2": "Odkryj Egipt <span>inaczej</span>",
+        "intro": "Za znanymi miejscami jest cały Egipt, który czeka na odkrycie.",
+        "cards": [
+          {
+            "title": "Podróże i doświadczenia",
+            "text": "Kierunki, podróże, których się nie zapomina, i autentyczne egipskie doświadczenia.",
+            "img": "/travel.webp",
+            "alt": "Podróże i doświadczenia w Egipcie",
+            "w": 900,
+            "h": 1200
+          },
+          {
+            "title": "Kultura i historia",
+            "text": "Poznaj cywilizację, dziedzictwo, tradycje i fascynujące historie Egiptu.",
+            "img": "/culture.webp",
+            "alt": "Kultura i historia starożytnego Egiptu",
+            "w": 900,
+            "h": 1350
+          },
+          {
+            "title": "Ukryte skarby",
+            "text": "Piękne i mało znane miejsca w Egipcie.",
+            "img": "/hidden-gems.webp",
+            "alt": "Piękne i mało znane miejsca w Egipcie",
+            "w": 900,
+            "h": 1125
+          },
+          {
+            "title": "Podcast EgyptByMosta",
+            "text": "Rozmowy, historie i pomysły o Egipcie, jego ludziach i tożsamości.",
+            "img": "/podcast.webp",
+            "alt": "Podcast EgyptByMosta",
+            "w": 900,
+            "h": 506
+          }
+        ]
+      },
+      "stories": {
+        "eyebrow": "ODKRYWAJ EGIPT Z MOSTĄ",
+        "h2": "Najnowsze <span>historie</span>",
+        "cards": [
+          {
+            "eyebrow": "HISTORIA I DZIEDZICTWO",
+            "title": "Świątynia Chnuma w Esnie",
+            "text": "Historia i szczegóły tej niezwykłej świątyni egipskiej.",
+            "img": "/images/esna-temple.webp",
+            "alt": "Starożytna świątynia Chnuma w Esnie, Egipt",
+            "w": 900,
+            "h": 600
+          },
+          {
+            "eyebrow": "KULTURA I DOŚWIADCZENIE",
+            "title": "Khan el-Chalili",
+            "text": "Historyczne uliczki, rzemiosło i atmosfera starego Kairu.",
+            "img": "/images/khan-el-khalili.webp",
+            "alt": "Uliczka targowa w Khan el-Chalili, Kair",
+            "w": 900,
+            "h": 473
+          },
+          {
+            "eyebrow": "UKRYTE SKARBY",
+            "title": "Park Al-Azhar",
+            "text": "Zielona oaza z widokiem na historyczny Kair.",
+            "img": "/images/al-azhar-park.webp",
+            "alt": "Panorama parku Al-Azhar w Kairze",
+            "w": 900,
+            "h": 600
+          }
+        ]
+      },
+      "instagram_button": "Zobacz więcej na Instagramie",
+      "start": {
+        "eyebrow": "ZACZNIJ TUTAJ",
+        "h2": "Pierwszy raz w Egipcie? Przeczytaj to <span>najpierw</span>",
+        "cards": [
+          {
+            "meta": "31 grudnia 2026 · 6 min czytania",
+            "title": "Siedem dni w Egipcie: trasa, którą dałbym komuś, kto jedzie pierwszy raz",
+            "text": "Pierwszy tydzień w Egipcie: Kair, Luksor i Asuan, i dlaczego trzy miejsca biją sześć.",
+            "href": "/blog/seven-days-in-egypt",
+            "img": "/Cairo.webp",
+            "alt": "Piramidy i Sfinks na płaskowyżu w Gizie o wschodzie słońca"
+          },
+          {
+            "meta": "27 grudnia 2026 · 7 min czytania",
+            "title": "Kiedy przyjechać: Egipt miesiąc po miesiącu",
+            "text": "Egipt miesiąc po miesiącu: sezon przyjemny, upał, pustynia i ramadan.",
+            "href": "/blog/when-to-come-to-egypt",
+            "img": "/culture.webp",
+            "alt": "Ciepłe światło na kamieniu egipskiej świątyni"
+          },
+          {
+            "meta": "10 grudnia 2026 · 7 min czytania",
+            "title": "Co jeść w Egipcie, danie po daniu",
+            "text": "Koszari, ful i taameja, molochija, mahshi, hawawshi, ryby i słodycze.",
+            "href": "/blog/what-to-eat-in-egypt",
+            "img": "/images/khan-el-khalili.webp",
+            "alt": "Uliczka w Khan el-Chalili, Kair"
+          }
+        ],
+        "line": "Masz pytania o swoją podróż? <a href=\"/contact\">Napisz do mnie</a>, odpowiem porządnie."
+      },
+      "instagram": {
+        "eyebrow": "ŚWIEŻO Z DROGI",
+        "h2": "Najnowsze z <span>Instagrama</span>",
+        "intro": "Nowe zdjęcia i filmy z moich podróży po Egipcie, prosto od <a href=\"https://www.instagram.com/egyptbymosta\">@egyptbymosta</a>.",
+        "button": "Obserwuj mnie na Instagramie"
+      },
+      "latest": {
+        "eyebrow": "NAJNOWSZE WPISY",
+        "h2": "Nowe na <span>blogu</span>",
+        "intro": "Najnowsze teksty o Egipcie, od najświeższego."
+      }
+    },
+    "destinations": {
+      "title": "Kierunki | Egypt By Mosta",
+      "desc": "Dokąd pojechać w Egipcie: Kair i Giza, Luksor, Asuan, Morze Czerwone i Siwa, z tym, co warto zobaczyć i jaki wyjazd pasuje do każdego miejsca.",
+      "og_title": "Kierunki w Egipcie | Egypt By Mosta",
+      "og_desc": "Kair, Luksor, Asuan, Morze Czerwone i Siwa, i rodzaj podróży, do którego pasuje każde z nich.",
+      "eyebrow": "DOKĄD ZABIERZE CIĘ TWOJA PODRÓŻ?",
+      "h1": "Kierunki",
+      "intro": "Egipt jest większy niż jedna podróż. To miejsca, które znam najlepiej i o które pytają najczęściej, z tym, co warto zobaczyć i dla kogo są.",
+      "cards": [
+        {
+          "title": "Kair i Giza",
+          "text": "Stolica, Nil i piramidy na jej skraju.",
+          "href": "/destinations/cairo",
+          "icon": "𓆣"
+        },
+        {
+          "title": "Luksor",
+          "text": "Starożytne Teby: świątynie na jednym brzegu, grobowce na drugim.",
+          "href": "/destinations/luxor",
+          "icon": "𓇳"
+        },
+        {
+          "title": "Asuan",
+          "text": "Południowa brama Egiptu, spokojniejsza i cieplejsza, z kulturą nubijską.",
+          "href": "/destinations/aswan",
+          "icon": "𓆣"
+        },
+        {
+          "title": "Morze Czerwone",
+          "text": "Pustynia z jednej strony, rafa z drugiej.",
+          "href": "/destinations/red-sea",
+          "icon": "𓏏"
+        },
+        {
+          "title": "Siwa",
+          "text": "Oaza na Pustyni Zachodniej z własną kulturą.",
+          "href": "/destinations/siwa",
+          "icon": "𓏏"
+        }
+      ],
+      "more": {
+        "eyebrow": "WIĘCEJ W DRODZE",
+        "h2": "Aleksandria, Synaj i <span>oazy</span>",
+        "p": "Dodaję je po kolei. Jeśli planujesz miejsce, którego jeszcze tu nie ma, zapytaj mnie wprost. Pewnie tam byłem.",
+        "button": "Zapytaj o cokolwiek"
+      }
+    },
+    "cairo": {
+      "title": "Kair i Giza | Kierunki | Egypt By Mosta",
+      "desc": "Stolica, Nil i piramidy na jej skraju. Co zobaczyć w Kairze i Gizie i jaki wyjazd do nich pasuje.",
+      "og_title": "Kair i Giza | Egypt By Mosta",
+      "og_desc": "Stolica, Nil i piramidy na jej skraju.",
+      "eyebrow": "KIERUNKI · EGIPT",
+      "h1": "Kair i Giza",
+      "intro": "Od Kairu zaczyna się prawie każda podróż, a miasto daje dużo więcej niż przesiadkę. Piramidy i Sfinks są na zachodnim skraju miasta, na tyle blisko, że po południu zdążysz jeszcze na bazar. Pomiędzy jest tysiąc lat meczetów, targów i życia nad rzeką.",
       "img": "/Cairo.webp",
-      "alt": "Piramidy i Sfinks na płaskowyżu w Gizie o wschodzie słońca"
-     },
-     {
-      "meta": "27 grudnia 2026 · 7 min czytania",
-      "title": "Kiedy przyjechać: Egipt miesiąc po miesiącu",
-      "text": "Egipt miesiąc po miesiącu: sezon przyjemny, upał, pustynia i ramadan.",
-      "href": "/blog/when-to-come-to-egypt",
-      "img": "/culture.webp",
-      "alt": "Ciepłe światło na kamieniu egipskiej świątyni"
-     },
-     {
-      "meta": "10 grudnia 2026 · 7 min czytania",
-      "title": "Co jeść w Egipcie, danie po daniu",
-      "text": "Koszari, ful i taameja, molochija, mahshi, hawawshi, ryby i słodycze.",
-      "href": "/blog/what-to-eat-in-egypt",
-      "img": "/images/khan-el-khalili.webp",
-      "alt": "Uliczka w Khan el-Chalili, Kair"
-     }
-    ],
-    "line": "Masz pytania o swoją podróż? <a href=\"/contact\">Napisz do mnie</a>, odpowiem porządnie."
-   },
-   "instagram": {
-    "eyebrow": "ŚWIEŻO Z DROGI",
-    "h2": "Najnowsze z <span>Instagrama</span>",
-    "intro": "Nowe zdjęcia i filmy z moich podróży po Egipcie, prosto od <a href=\"https://www.instagram.com/egyptbymosta\">@egyptbymosta</a>.",
-    "button": "Obserwuj mnie na Instagramie"
-   }
-  },
-  "destinations": {
-   "title": "Kierunki | Egypt By Mosta",
-   "desc": "Dokąd pojechać w Egipcie: Kair i Giza, Luksor, Asuan, Morze Czerwone i Siwa, z tym, co warto zobaczyć i jaki wyjazd pasuje do każdego miejsca.",
-   "og_title": "Kierunki w Egipcie | Egypt By Mosta",
-   "og_desc": "Kair, Luksor, Asuan, Morze Czerwone i Siwa, i rodzaj podróży, do którego pasuje każde z nich.",
-   "eyebrow": "DOKĄD ZABIERZE CIĘ TWOJA PODRÓŻ?",
-   "h1": "Kierunki",
-   "intro": "Egipt jest większy niż jedna podróż. To miejsca, które znam najlepiej i o które pytają najczęściej, z tym, co warto zobaczyć i dla kogo są.",
-   "cards": [
-    {
-     "title": "Kair i Giza",
-     "text": "Stolica, Nil i piramidy na jej skraju.",
-     "href": "/destinations/cairo",
-     "icon": "𓆣"
+      "alt": "Piramidy i Sfinks na płaskowyżu w Gizie, Kair",
+      "w": 900,
+      "h": 502,
+      "what_eyebrow": "CO ZOBACZYĆ",
+      "what_h2": "Miejsca, które są warte <span>czasu</span>",
+      "cards": [
+        {
+          "icon": "𓆣",
+          "title": "Płaskowyż w Gizie",
+          "text": "Piramidy i Sfinks na zachodnim skraju miasta. Jedź wcześnie, kiedy jest chłodno i mniej ludzi."
+        },
+        {
+          "icon": "𓇳",
+          "title": "Muzeum Egipskie",
+          "text": "Zacznij od starego budynku na placu Tahrir, potem zobacz nowe muzeum w Gizie."
+        },
+        {
+          "icon": "𓏏",
+          "title": "Khan el-Chalili",
+          "text": "Targ, który działa od wieków. Wejdź w boczne uliczki, tam jest najlepsze rzemiosło."
+        },
+        {
+          "icon": "𓉐",
+          "title": "Sakkara i Memfis",
+          "text": "Godzinę na południe od miasta: pierwsza piramida schodkowa i dawna stolica."
+        }
+      ],
+      "suits_eyebrow": "DLA KOGO",
+      "suits_h2": "Miasto z warstw",
+      "suits_p": "Kair sprawdzi się na pierwszy wyjazd do Egiptu i dla każdego, kto chce historii i ulicznego życia w jednym dniu. Jest głośny, zatłoczony i nagradza tych, którzy zostawiają sobie czas na zgubienie się. To też najłatwiejsza baza na wycieczki do Gizy, Sakkary i starożytnej stolicy Memfis.",
+      "tags": "pierwszy wyjazd · historia · targi i jedzenie · fotografia · energia miasta",
+      "plan_eyebrow": "ZAPLANUJ PODRÓŻ",
+      "plan_h2": "Zbudujmy Twój <span>Egipt</span>",
+      "plan_p": "Powiedz mi, kiedy chcesz jechać i co chcesz zobaczyć, a pomogę ułożyć trasę.",
+      "plan_button": "Zapytaj mnie o Kair i Gizę",
+      "back": "Wszystkie kierunki"
     },
-    {
-     "title": "Luksor",
-     "text": "Starożytne Teby: świątynie na jednym brzegu, grobowce na drugim.",
-     "href": "/destinations/luxor",
-     "icon": "𓇳"
+    "luxor": {
+      "title": "Luksor | Kierunki | Egypt By Mosta",
+      "desc": "Starożytne Teby: świątynie na jednym brzegu, grobowce na drugim. Co zobaczyć w Luksorze i jaki wyjazd do niego pasuje.",
+      "og_title": "Luksor | Egypt By Mosta",
+      "og_desc": "Starożytne Teby: świątynie na jednym brzegu, grobowce na drugim.",
+      "eyebrow": "KIERUNKI · EGIPT",
+      "h1": "Luksor",
+      "intro": "Luksor to starożytne Teby, zbudowane po obu brzegach Nilu w Górnym Egipcie. Prawie wszystko, co przychodzi na myśl, gdy myślisz o starożytnym Egipcie, stoi w jednym mieście: Karnak, świątynia w Luksorze, Dolina Królów. Potrzebuje trzech dni, nie jednego.",
+      "img": "/luxor.webp",
+      "alt": "Starożytne świątynie nad Nilem w Luksorze",
+      "w": 1000,
+      "h": 554,
+      "what_eyebrow": "CO ZOBACZYĆ",
+      "what_h2": "Miejsca, które są warte <span>czasu</span>",
+      "cards": [
+        {
+          "icon": "𓆣",
+          "title": "Karnak",
+          "text": "Największy zespół świątyń w Egipcie, rozbudowywany przez faraonów przez stulecia."
+        },
+        {
+          "icon": "𓇳",
+          "title": "Dolina Królów",
+          "text": "Grobowce Nowego Państwa w skale, po drugiej stronie rzeki. Jedź rano."
+        },
+        {
+          "icon": "𓏏",
+          "title": "Świątynia Hatszepsut",
+          "text": "Tarasy wykute w klifie, jeden z najbardziej rozpoznawalnych widoków w Egipcie."
+        },
+        {
+          "icon": "𓉐",
+          "title": "Świątynia w Luksorze",
+          "text": "Wieczorem, z oświetloną aleją sfinksów, robi większe wrażenie niż w dzień."
+        }
+      ],
+      "suits_eyebrow": "DLA KOGO",
+      "suits_h2": "Muzeum pod gołym niebem",
+      "suits_p": "Luksor jest dla tych, którzy chcą wielkich zabytków i nie boją się wczesnej godziny, bo zachodni brzeg jest najlepszy rano, a upał rośnie w stronę południa. To naturalny przystanek rejsu po Nilu i równie dobra baza na trzy, cztery noce. O świcie nad zachodnim brzegiem wznoszą się balony.",
+      "tags": "historia · archeologia · wczesne wstawanie · fotografia · rejsy po Nilu",
+      "plan_eyebrow": "ZAPLANUJ PODRÓŻ",
+      "plan_h2": "Zbudujmy Twój <span>Egipt</span>",
+      "plan_p": "Powiedz mi, kiedy chcesz jechać i co chcesz zobaczyć, a pomogę ułożyć trasę.",
+      "plan_button": "Zapytaj mnie o Luksor",
+      "back": "Wszystkie kierunki"
     },
-    {
-     "title": "Asuan",
-     "text": "Południowa brama Egiptu, spokojniejsza i cieplejsza, z kulturą nubijską.",
-     "href": "/destinations/aswan",
-     "icon": "𓆣"
+    "aswan": {
+      "title": "Asuan | Kierunki | Egypt By Mosta",
+      "desc": "Południowa brama Egiptu, spokojniejsza i cieplejsza, z kulturą nubijską. Co zobaczyć w Asuanie i jaki wyjazd do niego pasuje.",
+      "og_title": "Asuan | Egypt By Mosta",
+      "og_desc": "Południowa brama Egiptu, spokojniejsza i cieplejsza, z kulturą nubijską.",
+      "eyebrow": "KIERUNKI · EGIPT",
+      "h1": "Asuan",
+      "intro": "Asuan to południowa brama Egiptu i inne tempo niż na północy. Nil jest tu szeroki i spokojny, miasto mniejsze, a kultura nubijska słychać w języku i muzyce. To miejsce, w którym zwalnia się na kilka dni.",
+      "img": "/luxor.webp",
+      "alt": "Świątynie i Nil w południowym Egipcie",
+      "w": 1000,
+      "h": 554,
+      "what_eyebrow": "CO ZOBACZYĆ",
+      "what_h2": "Miejsca, które są warte <span>czasu</span>",
+      "cards": [
+        {
+          "icon": "𓇳",
+          "title": "Świątynia File",
+          "text": "Na własnej wyspie, do której płynie się krótką łodzią, a wieczorem jest podświetlona."
+        },
+        {
+          "icon": "𓆣",
+          "title": "Wioski nubijskie",
+          "text": "Kolorowe domy na zachodnim brzegu i herbatka u kogoś w domu, jeśli zaprosi."
+        },
+        {
+          "icon": "𓏏",
+          "title": "Wyspa Elefantyna",
+          "text": "Spokojna wyspa z ruinami i ogrodem botanicznym obok."
+        },
+        {
+          "icon": "𓉐",
+          "title": "Abu Simbel",
+          "text": "Długa droga przez pustynię, ale dwie świątynie Ramzesa II są tego warte. Jedź o świcie."
+        }
+      ],
+      "suits_eyebrow": "DLA KOGO",
+      "suits_h2": "Wolne południe",
+      "suits_p": "Asuan jest dla wolnej podróży: mniej zabytków, dłuższe popołudnia, łagodne zimowe dni. Dobrze jest tu kończyć rejs po Nilu, a nie zaczynać, i dobrze zostać w miejscu na kilka dni. Kto interesuje się kulturą nubijską, powinien dać mu więcej niż jedną noc.",
+      "tags": "wolna podróż · kultura nubijska · zimowe słońce · rejs po Nilu · dla par",
+      "plan_eyebrow": "ZAPLANUJ PODRÓŻ",
+      "plan_h2": "Zbudujmy Twój <span>Egipt</span>",
+      "plan_p": "Powiedz mi, kiedy chcesz jechać i co chcesz zobaczyć, a pomogę ułożyć trasę.",
+      "plan_button": "Zapytaj mnie o Asuan",
+      "back": "Wszystkie kierunki"
     },
-    {
-     "title": "Morze Czerwone",
-     "text": "Pustynia z jednej strony, rafa z drugiej.",
-     "href": "/destinations/red-sea",
-     "icon": "𓏏"
+    "red-sea": {
+      "title": "Morze Czerwone | Kierunki | Egypt By Mosta",
+      "desc": "Pustynia z jednej strony, rafa z drugiej. Co zobaczyć na wybrzeżu Morza Czerwonego i jaki wyjazd tam pasuje.",
+      "og_title": "Morze Czerwone | Egypt By Mosta",
+      "og_desc": "Pustynia z jednej strony, rafa z drugiej.",
+      "eyebrow": "KIERUNKI · EGIPT",
+      "h1": "Morze Czerwone",
+      "intro": "Wybrzeże Morza Czerwonego to miejsce, w którym Egipt zwalnia. Pustynia schodzi prosto do wody, a rafa zaczyna się kilka metrów od brzegu. Hurgada, Safaga i Marsa Alam to trzy różne wyjazdy, choć wszystkie mówią o wodzie.",
+      "img": "/red-sea.webp",
+      "alt": "Turkusowa woda i rafa na wybrzeżu Morza Czerwonego",
+      "w": 900,
+      "h": 600,
+      "what_eyebrow": "CO ZOBACZYĆ",
+      "what_h2": "Miejsca, które są warte <span>czasu</span>",
+      "cards": [
+        {
+          "icon": "𓇳",
+          "title": "Rafy",
+          "text": "Koralowce i czysta woda blisko brzegu w wielu miejscach, dlatego ludzie uczą się tu nurkować."
+        },
+        {
+          "icon": "𓆣",
+          "title": "Wyspy",
+          "text": "Jednodniowe rejsy na wyspy z białym piaskiem i płytką wodą, dobre także z dziećmi."
+        },
+        {
+          "icon": "𓏏",
+          "title": "Pustynia przy morzu",
+          "text": "Wycieczki do beduińskich wiosek i jazda po wydmach po południu."
+        },
+        {
+          "icon": "𓉐",
+          "title": "Wraki",
+          "text": "Kilka znanych wraków na północy, dla nurków z licencją."
+        }
+      ],
+      "suits_eyebrow": "DLA KOGO",
+      "suits_h2": "Morze i pustynia razem",
+      "suits_p": "Morze Czerwone jest przede wszystkim dla nurków i osób ze snorkelem, potem dla rodzin, które chcą tygodnia w resorcie, a potem dla każdego, kto potrzebuje ciepłej wody w środku zimy. Woda pozostaje ciepła niemal przez cały rok i dlatego ta część Egiptu działa latem tak samo jak zimą.",
+      "tags": "nurkowanie · snorkel · rodziny · urlop na plaży · zimowe słońce",
+      "plan_eyebrow": "ZAPLANUJ PODRÓŻ",
+      "plan_h2": "Zbudujmy Twój <span>Egipt</span>",
+      "plan_p": "Powiedz mi, kiedy chcesz jechać i co chcesz zobaczyć, a pomogę ułożyć trasę.",
+      "plan_button": "Zapytaj mnie o Morze Czerwone",
+      "back": "Wszystkie kierunki"
     },
-    {
-     "title": "Siwa",
-     "text": "Oaza na Pustyni Zachodniej z własną kulturą.",
-     "href": "/destinations/siwa",
-     "icon": "𓏏"
+    "siwa": {
+      "title": "Siwa | Kierunki | Egypt By Mosta",
+      "desc": "Oaza na Pustyni Zachodniej z własną kulturą. Co zobaczyć w Siwie i jaki wyjazd do niej pasuje.",
+      "og_title": "Siwa | Egypt By Mosta",
+      "og_desc": "Oaza na Pustyni Zachodniej z własną kulturą.",
+      "eyebrow": "KIERUNKI · EGIPT",
+      "h1": "Siwa",
+      "intro": "Siwa leży na Pustyni Zachodniej, blisko granicy libijskiej, i wydaje się dalej od Egiptu, niż jest. Oaza ma własny język, własne święta i własny kalendarz, a krajobraz to palmy, słone jeziora i skały.",
+      "img": "",
+      "alt": "",
+      "w": 0,
+      "h": 0,
+      "what_eyebrow": "CO ZOBACZYĆ",
+      "what_h2": "Miejsca, które są warte <span>czasu</span>",
+      "cards": [
+        {
+          "icon": "𓆣",
+          "title": "Shali",
+          "text": "Stare miasto z błota i soli, częściowo rozmyte przez deszcz, wciąż stoi w centrum oazy."
+        },
+        {
+          "icon": "𓇳",
+          "title": "Świątynia Wyroczni",
+          "text": "Ruiny, do których Aleksander Wielki przyjechał zapytać o swoje pochodzenie."
+        },
+        {
+          "icon": "𓏏",
+          "title": "Jeziora słone",
+          "text": "Kąpiel, w której nie da się utonąć, i zachód słońca nad wodą."
+        },
+        {
+          "icon": "𓉐",
+          "title": "Wielki Sand Sea",
+          "text": "Wydmy na zachód od oazy, na jednodniową wyprawę jeepem."
+        }
+      ],
+      "suits_eyebrow": "DLA KOGO",
+      "suits_h2": "Długa droga",
+      "suits_p": "Siwa jest dla kogoś, kto widział już Nil i chce czegoś zupełnie innego, i nagradza drogę. Jest daleko: zwykle to długa jazda z Kairu albo przystanek na nadmorskiej drodze w Marsa Matruh. Wygodne są wiosna i jesień, a zimowe dni łagodne.",
+      "tags": "poza trasą · pustynia · kultura amazigh · wolne tempo · fotografia",
+      "plan_eyebrow": "ZAPLANUJ PODRÓŻ",
+      "plan_h2": "Zbudujmy Twój <span>Egipt</span>",
+      "plan_p": "Powiedz mi, kiedy chcesz jechać i co chcesz zobaczyć, a pomogę ułożyć trasę.",
+      "plan_button": "Zapytaj mnie o Siwę",
+      "back": "Wszystkie kierunki"
     }
-   ],
-   "more": {
-    "eyebrow": "WIĘCEJ W DRODZE",
-    "h2": "Aleksandria, Synaj i <span>oazy</span>",
-    "p": "Dodaję je po kolei. Jeśli planujesz miejsce, którego jeszcze tu nie ma, zapytaj mnie wprost. Pewnie tam byłem.",
-    "button": "Zapytaj o cokolwiek"
-   }
-  },
-  "cairo": {
-   "title": "Kair i Giza | Kierunki | Egypt By Mosta",
-   "desc": "Stolica, Nil i piramidy na jej skraju. Co zobaczyć w Kairze i Gizie i jaki wyjazd do nich pasuje.",
-   "og_title": "Kair i Giza | Egypt By Mosta",
-   "og_desc": "Stolica, Nil i piramidy na jej skraju.",
-   "eyebrow": "KIERUNKI · EGIPT",
-   "h1": "Kair i Giza",
-   "intro": "Od Kairu zaczyna się prawie każda podróż, a miasto daje dużo więcej niż przesiadkę. Piramidy i Sfinks są na zachodnim skraju miasta, na tyle blisko, że po południu zdążysz jeszcze na bazar. Pomiędzy jest tysiąc lat meczetów, targów i życia nad rzeką.",
-   "img": "/Cairo.webp",
-   "alt": "Piramidy i Sfinks na płaskowyżu w Gizie, Kair",
-   "w": 900,
-   "h": 502,
-   "what_eyebrow": "CO ZOBACZYĆ",
-   "what_h2": "Miejsca, które są warte <span>czasu</span>",
-   "cards": [
-    {
-     "icon": "𓆣",
-     "title": "Płaskowyż w Gizie",
-     "text": "Piramidy i Sfinks na zachodnim skraju miasta. Jedź wcześnie, kiedy jest chłodno i mniej ludzi."
-    },
-    {
-     "icon": "𓇳",
-     "title": "Muzeum Egipskie",
-     "text": "Zacznij od starego budynku na placu Tahrir, potem zobacz nowe muzeum w Gizie."
-    },
-    {
-     "icon": "𓏏",
-     "title": "Khan el-Chalili",
-     "text": "Targ, który działa od wieków. Wejdź w boczne uliczki, tam jest najlepsze rzemiosło."
-    },
-    {
-     "icon": "𓉐",
-     "title": "Sakkara i Memfis",
-     "text": "Godzinę na południe od miasta: pierwsza piramida schodkowa i dawna stolica."
-    }
-   ],
-   "suits_eyebrow": "DLA KOGO",
-   "suits_h2": "Miasto z warstw",
-   "suits_p": "Kair sprawdzi się na pierwszy wyjazd do Egiptu i dla każdego, kto chce historii i ulicznego życia w jednym dniu. Jest głośny, zatłoczony i nagradza tych, którzy zostawiają sobie czas na zgubienie się. To też najłatwiejsza baza na wycieczki do Gizy, Sakkary i starożytnej stolicy Memfis.",
-   "tags": "pierwszy wyjazd · historia · targi i jedzenie · fotografia · energia miasta",
-   "plan_eyebrow": "ZAPLANUJ PODRÓŻ",
-   "plan_h2": "Zbudujmy Twój <span>Egipt</span>",
-   "plan_p": "Powiedz mi, kiedy chcesz jechać i co chcesz zobaczyć, a pomogę ułożyć trasę.",
-   "plan_button": "Zapytaj mnie o Kair i Gizę",
-   "back": "Wszystkie kierunki"
-  },
-  "luxor": {
-   "title": "Luksor | Kierunki | Egypt By Mosta",
-   "desc": "Starożytne Teby: świątynie na jednym brzegu, grobowce na drugim. Co zobaczyć w Luksorze i jaki wyjazd do niego pasuje.",
-   "og_title": "Luksor | Egypt By Mosta",
-   "og_desc": "Starożytne Teby: świątynie na jednym brzegu, grobowce na drugim.",
-   "eyebrow": "KIERUNKI · EGIPT",
-   "h1": "Luksor",
-   "intro": "Luksor to starożytne Teby, zbudowane po obu brzegach Nilu w Górnym Egipcie. Prawie wszystko, co przychodzi na myśl, gdy myślisz o starożytnym Egipcie, stoi w jednym mieście: Karnak, świątynia w Luksorze, Dolina Królów. Potrzebuje trzech dni, nie jednego.",
-   "img": "/luxor.webp",
-   "alt": "Starożytne świątynie nad Nilem w Luksorze",
-   "w": 1000,
-   "h": 554,
-   "what_eyebrow": "CO ZOBACZYĆ",
-   "what_h2": "Miejsca, które są warte <span>czasu</span>",
-   "cards": [
-    {
-     "icon": "𓆣",
-     "title": "Karnak",
-     "text": "Największy zespół świątyń w Egipcie, rozbudowywany przez faraonów przez stulecia."
-    },
-    {
-     "icon": "𓇳",
-     "title": "Dolina Królów",
-     "text": "Grobowce Nowego Państwa w skale, po drugiej stronie rzeki. Jedź rano."
-    },
-    {
-     "icon": "𓏏",
-     "title": "Świątynia Hatszepsut",
-     "text": "Tarasy wykute w klifie, jeden z najbardziej rozpoznawalnych widoków w Egipcie."
-    },
-    {
-     "icon": "𓉐",
-     "title": "Świątynia w Luksorze",
-     "text": "Wieczorem, z oświetloną aleją sfinksów, robi większe wrażenie niż w dzień."
-    }
-   ],
-   "suits_eyebrow": "DLA KOGO",
-   "suits_h2": "Muzeum pod gołym niebem",
-   "suits_p": "Luksor jest dla tych, którzy chcą wielkich zabytków i nie boją się wczesnej godziny, bo zachodni brzeg jest najlepszy rano, a upał rośnie w stronę południa. To naturalny przystanek rejsu po Nilu i równie dobra baza na trzy, cztery noce. O świcie nad zachodnim brzegiem wznoszą się balony.",
-   "tags": "historia · archeologia · wczesne wstawanie · fotografia · rejsy po Nilu",
-   "plan_eyebrow": "ZAPLANUJ PODRÓŻ",
-   "plan_h2": "Zbudujmy Twój <span>Egipt</span>",
-   "plan_p": "Powiedz mi, kiedy chcesz jechać i co chcesz zobaczyć, a pomogę ułożyć trasę.",
-   "plan_button": "Zapytaj mnie o Luksor",
-   "back": "Wszystkie kierunki"
-  },
-  "aswan": {
-   "title": "Asuan | Kierunki | Egypt By Mosta",
-   "desc": "Południowa brama Egiptu, spokojniejsza i cieplejsza, z kulturą nubijską. Co zobaczyć w Asuanie i jaki wyjazd do niego pasuje.",
-   "og_title": "Asuan | Egypt By Mosta",
-   "og_desc": "Południowa brama Egiptu, spokojniejsza i cieplejsza, z kulturą nubijską.",
-   "eyebrow": "KIERUNKI · EGIPT",
-   "h1": "Asuan",
-   "intro": "Asuan to południowa brama Egiptu i inne tempo niż na północy. Nil jest tu szeroki i spokojny, miasto mniejsze, a kultura nubijska słychać w języku i muzyce. To miejsce, w którym zwalnia się na kilka dni.",
-   "img": "/luxor.webp",
-   "alt": "Świątynie i Nil w południowym Egipcie",
-   "w": 1000,
-   "h": 554,
-   "what_eyebrow": "CO ZOBACZYĆ",
-   "what_h2": "Miejsca, które są warte <span>czasu</span>",
-   "cards": [
-    {
-     "icon": "𓇳",
-     "title": "Świątynia File",
-     "text": "Na własnej wyspie, do której płynie się krótką łodzią, a wieczorem jest podświetlona."
-    },
-    {
-     "icon": "𓆣",
-     "title": "Wioski nubijskie",
-     "text": "Kolorowe domy na zachodnim brzegu i herbatka u kogoś w domu, jeśli zaprosi."
-    },
-    {
-     "icon": "𓏏",
-     "title": "Wyspa Elefantyna",
-     "text": "Spokojna wyspa z ruinami i ogrodem botanicznym obok."
-    },
-    {
-     "icon": "𓉐",
-     "title": "Abu Simbel",
-     "text": "Długa droga przez pustynię, ale dwie świątynie Ramzesa II są tego warte. Jedź o świcie."
-    }
-   ],
-   "suits_eyebrow": "DLA KOGO",
-   "suits_h2": "Wolne południe",
-   "suits_p": "Asuan jest dla wolnej podróży: mniej zabytków, dłuższe popołudnia, łagodne zimowe dni. Dobrze jest tu kończyć rejs po Nilu, a nie zaczynać, i dobrze zostać w miejscu na kilka dni. Kto interesuje się kulturą nubijską, powinien dać mu więcej niż jedną noc.",
-   "tags": "wolna podróż · kultura nubijska · zimowe słońce · rejs po Nilu · dla par",
-   "plan_eyebrow": "ZAPLANUJ PODRÓŻ",
-   "plan_h2": "Zbudujmy Twój <span>Egipt</span>",
-   "plan_p": "Powiedz mi, kiedy chcesz jechać i co chcesz zobaczyć, a pomogę ułożyć trasę.",
-   "plan_button": "Zapytaj mnie o Asuan",
-   "back": "Wszystkie kierunki"
-  },
-  "red-sea": {
-   "title": "Morze Czerwone | Kierunki | Egypt By Mosta",
-   "desc": "Pustynia z jednej strony, rafa z drugiej. Co zobaczyć na wybrzeżu Morza Czerwonego i jaki wyjazd tam pasuje.",
-   "og_title": "Morze Czerwone | Egypt By Mosta",
-   "og_desc": "Pustynia z jednej strony, rafa z drugiej.",
-   "eyebrow": "KIERUNKI · EGIPT",
-   "h1": "Morze Czerwone",
-   "intro": "Wybrzeże Morza Czerwonego to miejsce, w którym Egipt zwalnia. Pustynia schodzi prosto do wody, a rafa zaczyna się kilka metrów od brzegu. Hurgada, Safaga i Marsa Alam to trzy różne wyjazdy, choć wszystkie mówią o wodzie.",
-   "img": "/red-sea.webp",
-   "alt": "Turkusowa woda i rafa na wybrzeżu Morza Czerwonego",
-   "w": 900,
-   "h": 600,
-   "what_eyebrow": "CO ZOBACZYĆ",
-   "what_h2": "Miejsca, które są warte <span>czasu</span>",
-   "cards": [
-    {
-     "icon": "𓇳",
-     "title": "Rafy",
-     "text": "Koralowce i czysta woda blisko brzegu w wielu miejscach, dlatego ludzie uczą się tu nurkować."
-    },
-    {
-     "icon": "𓆣",
-     "title": "Wyspy",
-     "text": "Jednodniowe rejsy na wyspy z białym piaskiem i płytką wodą, dobre także z dziećmi."
-    },
-    {
-     "icon": "𓏏",
-     "title": "Pustynia przy morzu",
-     "text": "Wycieczki do beduińskich wiosek i jazda po wydmach po południu."
-    },
-    {
-     "icon": "𓉐",
-     "title": "Wraki",
-     "text": "Kilka znanych wraków na północy, dla nurków z licencją."
-    }
-   ],
-   "suits_eyebrow": "DLA KOGO",
-   "suits_h2": "Morze i pustynia razem",
-   "suits_p": "Morze Czerwone jest przede wszystkim dla nurków i osób ze snorkelem, potem dla rodzin, które chcą tygodnia w resorcie, a potem dla każdego, kto potrzebuje ciepłej wody w środku zimy. Woda pozostaje ciepła niemal przez cały rok i dlatego ta część Egiptu działa latem tak samo jak zimą.",
-   "tags": "nurkowanie · snorkel · rodziny · urlop na plaży · zimowe słońce",
-   "plan_eyebrow": "ZAPLANUJ PODRÓŻ",
-   "plan_h2": "Zbudujmy Twój <span>Egipt</span>",
-   "plan_p": "Powiedz mi, kiedy chcesz jechać i co chcesz zobaczyć, a pomogę ułożyć trasę.",
-   "plan_button": "Zapytaj mnie o Morze Czerwone",
-   "back": "Wszystkie kierunki"
-  },
-  "siwa": {
-   "title": "Siwa | Kierunki | Egypt By Mosta",
-   "desc": "Oaza na Pustyni Zachodniej z własną kulturą. Co zobaczyć w Siwie i jaki wyjazd do niej pasuje.",
-   "og_title": "Siwa | Egypt By Mosta",
-   "og_desc": "Oaza na Pustyni Zachodniej z własną kulturą.",
-   "eyebrow": "KIERUNKI · EGIPT",
-   "h1": "Siwa",
-   "intro": "Siwa leży na Pustyni Zachodniej, blisko granicy libijskiej, i wydaje się dalej od Egiptu, niż jest. Oaza ma własny język, własne święta i własny kalendarz, a krajobraz to palmy, słone jeziora i skały.",
-   "img": "",
-   "alt": "",
-   "w": 0,
-   "h": 0,
-   "what_eyebrow": "CO ZOBACZYĆ",
-   "what_h2": "Miejsca, które są warte <span>czasu</span>",
-   "cards": [
-    {
-     "icon": "𓆣",
-     "title": "Shali",
-     "text": "Stare miasto z błota i soli, częściowo rozmyte przez deszcz, wciąż stoi w centrum oazy."
-    },
-    {
-     "icon": "𓇳",
-     "title": "Świątynia Wyroczni",
-     "text": "Ruiny, do których Aleksander Wielki przyjechał zapytać o swoje pochodzenie."
-    },
-    {
-     "icon": "𓏏",
-     "title": "Jeziora słone",
-     "text": "Kąpiel, w której nie da się utonąć, i zachód słońca nad wodą."
-    },
-    {
-     "icon": "𓉐",
-     "title": "Wielki Sand Sea",
-     "text": "Wydmy na zachód od oazy, na jednodniową wyprawę jeepem."
-    }
-   ],
-   "suits_eyebrow": "DLA KOGO",
-   "suits_h2": "Długa droga",
-   "suits_p": "Siwa jest dla kogoś, kto widział już Nil i chce czegoś zupełnie innego, i nagradza drogę. Jest daleko: zwykle to długa jazda z Kairu albo przystanek na nadmorskiej drodze w Marsa Matruh. Wygodne są wiosna i jesień, a zimowe dni łagodne.",
-   "tags": "poza trasą · pustynia · kultura amazigh · wolne tempo · fotografia",
-   "plan_eyebrow": "ZAPLANUJ PODRÓŻ",
-   "plan_h2": "Zbudujmy Twój <span>Egipt</span>",
-   "plan_p": "Powiedz mi, kiedy chcesz jechać i co chcesz zobaczyć, a pomogę ułożyć trasę.",
-   "plan_button": "Zapytaj mnie o Siwę",
-   "back": "Wszystkie kierunki"
   }
- }
 }
