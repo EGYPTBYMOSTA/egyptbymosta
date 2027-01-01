@@ -321,7 +321,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://egyptbymosta.pages.dev/blog</loc>
+    <loc>https://egyptbymosta.pages.dev/blog/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/blog"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/blog/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/blog/"/>

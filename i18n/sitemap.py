@@ -49,12 +49,12 @@ def main():
     blocks = []
     english = [(key, en, "1.0" if en == "/" else "0.8") for key, en, _ in build.PAGES]
     for key, en_path, priority in english:
-        blocks.append(entry(SITE + en_path + ("/" if en_path in ("/destinations", "/blog") else ""), en_path, priority))
+        blocks.append(entry(SITE + en_path + ("/" if en_path == "/destinations" else ""), en_path, priority))
 
     for key, rel, url in stage2.PAGES:
         blocks.append(
             "  <url>\n"
-            f"    <loc>{SITE + url}</loc>\n"
+            f"    <loc>{SITE + url + ('/' if url == '/blog' else '')}</loc>\n"
             f"{alternates(url)}\n"
             "    <changefreq>monthly</changefreq>\n"
             "    <priority>0.7</priority>\n"

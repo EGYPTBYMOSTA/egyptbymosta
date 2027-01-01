@@ -134,7 +134,8 @@ def head_for(lang, en_html, url_path, tr):
     # fonts and the language-only stylesheets
     fonts = {"ar": build.FONTS_ARABIC, "zh": build.FONTS_ZH, "ja": build.FONTS_JA,
              "ru": build.FONTS_RU, "ko": build.FONTS_KO, "he": build.FONTS_HE}.get(lang, build.FONTS_LATIN)
-    out = re.sub(r'(fonts\.googleapis\.com/css2\?family=)[^"&\']*', r"\g<1>" + fonts, out)
+    out = re.sub(r'fonts\.googleapis\.com/css2\?[^"\']*',
+                 "fonts.googleapis.com/css2?" + fonts + "&display=swap", out)
     for css in {"ar": ["/ar.css"], "he": ["/ar.css", "/he.css"],
                 "zh": ["/cjk.css"], "ja": ["/cjk.css"], "ko": ["/cjk.css"],
                 "ru": ["/ru.css"]}.get(lang, []):
