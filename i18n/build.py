@@ -598,7 +598,8 @@ DEST_CARD_HREF = {
     "cairo": ["/blog/seven-days-in-egypt", "/blog/seven-days-in-egypt",
               "/blog/khan-el-khalili", "/blog/al-azhar-park"],
     "luxor": ["/blog/luxor-in-two-days"] * 4,
-    "aswan": ["/blog/aswan-and-abu-simbel"] * 4,
+    "aswan": ["/blog/aswan-and-abu-simbel", "/blog/nubian-villages",
+              "/blog/aswan-and-abu-simbel", "/blog/aswan-and-abu-simbel"],
     "red-sea": ["/blog/red-sea-without-diving"] * 4,
     "siwa": ["/blog/siwa-place-by-place"] * 4,
 }

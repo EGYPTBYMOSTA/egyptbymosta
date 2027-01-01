@@ -2273,3 +2273,12 @@ article.pillar-card:focus-visible {
 [dir="rtl"] .gems-filter {
   letter-spacing: 0;
 }
+
+/* Photo credit under a picture used with a free licence. */
+.photo-credit {
+  margin: 10px 0 0;
+  font-size: var(--fs-100, 0.78rem);
+  line-height: 1.5;
+  color: var(--muted);
+  text-align: center;
+}
