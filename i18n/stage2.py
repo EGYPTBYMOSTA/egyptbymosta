@@ -188,6 +188,8 @@ def apply(lang, en_html, url_path, tr):
         (r'<meta name="description" content="([^"]*)"', '<meta name="description" content="{}"'),
         (r'<meta property="og:title" content="([^"]*)"', '<meta property="og:title" content="{}"'),
         (r'<meta property="og:description" content="([^"]*)"', '<meta property="og:description" content="{}"'),
+        (r'<meta name="twitter:title" content="([^"]*)"', '<meta name="twitter:title" content="{}"'),
+        (r'<meta name="twitter:description" content="([^"]*)"', '<meta name="twitter:description" content="{}"'),
     ):
         m = re.search(pat, out, re.S)
         if not m:
