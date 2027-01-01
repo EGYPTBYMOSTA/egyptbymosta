@@ -386,9 +386,16 @@ def home_main(lang, data):
     </a>""" for c, href in zip(pillars["cards"], ["/travel", "/culture", "/hidden-gems", "/podcast"])
     )
 
+    all_stories = ""
+    if has_page(lang, "/blog"):
+        all_stories = (
+            '    <div class="stories-more"><a class="gold-button" '
+            f'href="{localized_href(lang, "/blog")}">{data["ui"].get("all_stories", "All stories")}</a></div>'
+        )
+
     story_cards = "\n".join(
         story_card(lang, c, target)
-        for c, target in zip(stories["cards"], ["/culture", "/culture", "/hidden-gems"])
+        for c, target in zip(stories["cards"], ["/blog/esna-temple", "/blog/khan-el-khalili", "/blog/al-azhar-park"])
     )
 
     blog_cards = "\n".join(
@@ -483,7 +490,7 @@ def home_main(lang, data):
 
       <div id="photos" class="photo-grid">
 
-{story_cards}
+{story_cards}\n{all_stories}
 
       </div>
 

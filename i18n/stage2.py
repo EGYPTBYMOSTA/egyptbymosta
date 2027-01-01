@@ -44,6 +44,9 @@ POSTS = [
     "alexandria-the-city-most-visitors-skip",
     "what-a-nile-cruise-is-actually-like",
     "taking-photos-in-egypt",
+    "khan-el-khalili",
+    "esna-temple",
+    "al-azhar-park",
 ]
 
 # key, English file, URL path
@@ -174,7 +177,7 @@ def apply(lang, en_html, url_path, tr):
     out = re.sub(r"\x00(\d+)\x00", lambda m: parked[int(m.group(1))], out)
 
     if lang:
-        out = drop_untranslated(lang, out)
+        out = drop_untranslated(lang, out, tr)
         out = with_menu(lang, out, url_path)
 
     for pat, wrap in (
@@ -218,7 +221,10 @@ FOOTER_LINKS = re.compile(r'<nav class="footer-links"[^>]*>.*?</nav>', re.S)
 SITE_LINK = re.compile(r'\s*<a\b[^>]*href="(/[^"]*)"[^>]*>.*?</a>', re.S)
 
 
-def drop_untranslated(lang, out):
+NEEDS_TRANSLATION = re.compile(r'\n?[ \t]*<section[^>]*data-en="([^"]*)"[^>]*>.*?</section>', re.S)
+
+
+def drop_untranslated(lang, out, tr):
     """A translated page must not send the reader to an English page from its
     own menu: an item appears only once that page exists in this language."""
     if lang == "":
@@ -234,7 +240,12 @@ def drop_untranslated(lang, out):
 
     out = HEADER_BLOCK.sub(lambda m: clean(m.group(0)), out, count=1)
     out = FOOTER_LINKS.sub(lambda m: clean(m.group(0)), out, count=1)
-    return out
+
+    # A section that is not translated yet is left out, not shown in English.
+    def keep(m):
+        return m.group(0) if m.group(1) in tr else ""
+
+    return NEEDS_TRANSLATION.sub(keep, out)
 
 
 MENU_BLOCK = re.compile(r'[ \t]*<details class="lang-menu[^"]*">.*?</details>\n?', re.S)

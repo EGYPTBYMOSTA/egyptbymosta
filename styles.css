@@ -2211,3 +2211,10 @@ article.pillar-card:focus-visible {
     letter-spacing: 0.085em;
   }
 }
+
+/* The Latest Stories section ends with a way into the rest of them. */
+.stories-more {
+  display: flex;
+  justify-content: center;
+  margin-top: 28px;
+}
