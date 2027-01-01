@@ -263,16 +263,16 @@
   <url>
     <loc>https://egyptbymosta.pages.dev/hidden-gems</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/hidden-gems"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/hidden-gems"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/hidden-gems"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/fr/hidden-gems"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/hidden-gems"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/hidden-gems"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/pt/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/it/hidden-gems"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/hidden-gems"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/hidden-gems"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/hidden-gems"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/de/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/ru/hidden-gems"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://egyptbymosta.pages.dev/hidden-gems"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/hidden-gems"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/hidden-gems"/>
@@ -761,6 +761,26 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://egyptbymosta.pages.dev/ar/hidden-gems</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/fr/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/pt/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/it/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/de/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/ru/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://egyptbymosta.pages.dev/es/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/"/>
@@ -941,6 +961,26 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://egyptbymosta.pages.dev/es/hidden-gems</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/fr/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/pt/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/it/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/de/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/ru/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://egyptbymosta.pages.dev/fr/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/"/>
@@ -1117,6 +1157,26 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/nl/culture"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/he/culture"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/culture"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://egyptbymosta.pages.dev/fr/hidden-gems</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/fr/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/pt/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/it/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/de/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/ru/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/hidden-gems"/>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1481,6 +1541,26 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://egyptbymosta.pages.dev/pt/hidden-gems</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/fr/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/pt/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/it/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/de/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/ru/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://egyptbymosta.pages.dev/it/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/"/>
@@ -1657,6 +1737,26 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/nl/culture"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/he/culture"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/culture"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://egyptbymosta.pages.dev/it/hidden-gems</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/fr/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/pt/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/it/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/de/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/ru/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/hidden-gems"/>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2201,6 +2301,26 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://egyptbymosta.pages.dev/de/hidden-gems</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/fr/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/pt/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/it/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/de/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/ru/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://egyptbymosta.pages.dev/ru/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/"/>
@@ -2377,6 +2497,26 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/nl/culture"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/he/culture"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/culture"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://egyptbymosta.pages.dev/ru/hidden-gems</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/fr/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/pt/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/it/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/de/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/ru/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/hidden-gems"/>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
