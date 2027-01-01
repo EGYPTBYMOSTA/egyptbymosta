@@ -130,37 +130,37 @@
 
   <div class="pillars-grid">
 
-    <article class="pillar-card">
+    <a class="pillar-card" id="gems-historic" href="#gems-historic">
       <span class="pillar-icon">𓉐</span>
       <h3>隠れた歴史の場所</h3>
       <p>
         忘れられた通り、古い地区、あまり知られていない場所を歩いてください。エジプトの過去の物語が詰まっています。
       </p>
-    </article>
+    </a>
 
-    <article class="pillar-card">
+    <a class="pillar-card" id="gems-natural" href="#gems-natural">
       <span class="pillar-icon">𓇳</span>
       <h3>自然の中へ</h3>
       <p>
         人混みを離れて、静かなオアシス、美しい湖、砂漠の風景、息をのむ自然を見つけてください。
       </p>
-    </article>
+    </a>
 
-    <article class="pillar-card">
+    <a class="pillar-card" id="gems-local" href="#gems-local">
       <span class="pillar-icon">𓆣</span>
       <h3>土地の体験</h3>
       <p>
         そこに住む人に近づき、本物のエジプトの味を試し、普通の道の外の伝統を体験してください。
       </p>
-    </article>
+    </a>
 
-    <article class="pillar-card">
+    <a class="pillar-card" id="gems-story" href="#gems-story">
       <span class="pillar-icon">𓂀</span>
       <h3>思いがけない物語</h3>
       <p>
         驚くような事実、忘れられた出来事、そして見慣れた場所の別の顔を見せる物語を紹介します。
       </p>
-    </article>
+    </a>
 
   </div>
 </section>
@@ -184,50 +184,55 @@
 
   
 <!-- HIDDEN PLACES -->
-<section class="section" data-en="HIDDEN PLACES ACROSS EGYPT">
+<section class="section" id="gems" data-en="HIDDEN PLACES ACROSS EGYPT">
   <p class="eyebrow">エジプト各地の知られざる場所</p>
 
   <h2>バスが <span>通り過ぎる場所</span></h2>
 
   <p class="pillars-intro">まずは八か所。どれも一つずつページがあります。帰るたびに、この一覧は増えていきます。</p>
 
+  <p class="gems-filter" hidden>
+    <span class="gems-filter-name"></span>
+    <a class="gems-filter-all" href="#gems">すべて表示</a>
+  </p>
+
   <div class="pillars-grid gems-grid">
-      <a class="pillar-card" href="/ja/blog/esna-temple">
+      <a class="pillar-card" data-cat="historic story" href="/ja/blog/esna-temple">
         <span class="pillar-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20V8h16v12"/><path d="M9 20v-7h6v7"/></svg></span>
         <h3>エスナ神殿</h3>
         <p>町の下にある列柱室。二十四本の柱に文字がびっしり刻まれています。</p>
       </a>
-      <a class="pillar-card" href="/ja/blog/khan-el-khalili">
+      <a class="pillar-card" data-cat="historic local" href="/ja/blog/khan-el-khalili">
         <span class="pillar-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20V10a8 8 0 0 1 16 0v10"/><path d="M9 20v-9a3 3 0 0 1 6 0v9"/></svg></span>
         <h3>ハーン・エル・ハリーリ</h3>
         <p>観光客通りの裏の路地と、その路地で作られているもの。</p>
       </a>
-      <a class="pillar-card" href="/ja/blog/al-azhar-park">
+      <a class="pillar-card" data-cat="historic natural" href="/ja/blog/al-azhar-park">
         <span class="pillar-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21v-6"/><path d="M12 15a5 5 0 1 0 0-10 5 5 0 0 0 0 10z"/></svg></span>
         <h3>アズハル公園</h3>
         <p>古い城壁の中にある唯一の丘と、そこから下りていく道。</p>
       </a>
-      <a class="pillar-card" href="/ja/destinations/siwa">
+      <a class="pillar-card" data-cat="historic story" href="/ja/destinations/siwa">
         <span class="pillar-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 9c3-3 6 3 9 0s6 3 9 0"/><path d="M3 15c3-3 6 3 9 0s6 3 9 0"/></svg></span>
         <h3>シーワのシャリ</h3>
         <p>塩と泥でできた旧市街。雨で半分ほど溶けています。</p>
       </a>
-      <a class="pillar-card" href="/ja/destinations/aswan">
+      <a class="pillar-card" data-cat="local" href="/ja/destinations/aswan">
         <span class="pillar-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 11 12 4l8 7"/><path d="M6 11v9h12v-9"/></svg></span>
         <h3>ヌビアの村々</h3>
         <p>西岸の色。アスワンから船で渡ります。</p>
       </a>
-      <a class="pillar-card" href="/ja/blog/alexandria-the-city-most-visitors-skip">
+      <a class="pillar-card" data-cat="historic story" href="/ja/blog/alexandria-the-city-most-visitors-skip">
         <span class="pillar-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 5h12"/><path d="M9 5v13"/><path d="M15 5v13"/><path d="M6 18h12"/></svg></span>
         <h3>アレクサンドリアの旧市街</h3>
         <p>ほとんどの人が飛ばしてしまう街。わざわざ歩く価値のある通り。</p>
       </a>
-      <a class="pillar-card" href="/ja/destinations/red-sea">
+      <a class="pillar-card" data-cat="natural" href="/ja/destinations/red-sea">
         <span class="pillar-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12c4-5 10-5 14 0-4 5-10 5-14 0z"/><path d="M17 12l4-3v6l-4-3z"/></svg></span>
         <h3>リゾートの外の紅海</h3>
         <p>砂漠がそのままリーフまで続いています。</p>
       </a>
-      <a class="pillar-card" href="/ja/blog/luxor-in-two-days">
+      <a class="pillar-card" data-cat="local historic" href="/ja/blog/luxor-in-two-days">
         <span class="pillar-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4 21 20H3z"/><path d="M12 4v16"/></svg></span>
         <h3>ルクソール西岸</h3>
         <p>墓のあいだに人が住んでいる場所。見に来るだけの場所ではありません。</p>
@@ -302,6 +307,46 @@
 
 <script>
   document.getElementById("year").textContent = new Date().getFullYear();
+
+  /* Category cards filter the hidden places grid below.
+     Each card links to #gems-<category>; the grid cards carry data-cat. */
+  (function () {
+    var CATS = {
+      "gems-historic": "historic",
+      "gems-natural": "natural",
+      "gems-local": "local",
+      "gems-story": "story"
+    };
+    var grid = document.querySelector(".gems-grid");
+    if (!grid) return;
+    var bar = document.querySelector(".gems-filter");
+    var nameEl = bar ? bar.querySelector(".gems-filter-name") : null;
+    var cards = Array.prototype.slice.call(grid.querySelectorAll("[data-cat]"));
+
+    function apply() {
+      var key = (window.location.hash || "").replace("#", "");
+      var cat = CATS[key];
+      cards.forEach(function (card) {
+        var tags = (card.getAttribute("data-cat") || "").split(" ");
+        card.hidden = Boolean(cat) && tags.indexOf(cat) === -1;
+      });
+      if (!bar) return;
+      if (!cat) {
+        bar.hidden = true;
+        return;
+      }
+      var label = document.querySelector('a.pillar-card[href="#' + key + '"] h3');
+      if (nameEl && label) nameEl.textContent = label.textContent;
+      bar.hidden = false;
+      var section = document.getElementById("gems");
+      if (section && section.scrollIntoView) {
+        section.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    }
+
+    window.addEventListener("hashchange", apply);
+    apply();
+  })();
 </script>
 
 </body>

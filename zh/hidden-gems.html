@@ -130,37 +130,37 @@
 
   <div class="pillars-grid">
 
-    <article class="pillar-card">
+    <a class="pillar-card" id="gems-historic" href="#gems-historic">
       <span class="pillar-icon">𓉐</span>
       <h3>隐藏的历史之地</h3>
       <p>
         走过被遗忘的街道、老城区和那些少有人知的地方，那里都是埃及过去的故事。
       </p>
-    </article>
+    </a>
 
-    <article class="pillar-card">
+    <a class="pillar-card" id="gems-natural" href="#gems-natural">
       <span class="pillar-icon">𓇳</span>
       <h3>自然的出口</h3>
       <p>
         离开人群，发现安静的绿洲、美丽的湖泊、沙漠的风景，还有让人屏住呼吸的自然。
       </p>
-    </article>
+    </a>
 
-    <article class="pillar-card">
+    <a class="pillar-card" id="gems-local" href="#gems-local">
       <span class="pillar-icon">𓆣</span>
       <h3>当地的体验</h3>
       <p>
         走近当地人，尝真正的埃及食物，体验常规路线之外的习俗。
       </p>
-    </article>
+    </a>
 
-    <article class="pillar-card">
+    <a class="pillar-card" id="gems-story" href="#gems-story">
       <span class="pillar-icon">𓂀</span>
       <h3>意外的故事</h3>
       <p>
         发现让人意外的事实、被遗忘的事件，还有让熟悉的地方露出另一面的故事。
       </p>
-    </article>
+    </a>
 
   </div>
 </section>
@@ -184,50 +184,55 @@
 
   
 <!-- HIDDEN PLACES -->
-<section class="section" data-en="HIDDEN PLACES ACROSS EGYPT">
+<section class="section" id="gems" data-en="HIDDEN PLACES ACROSS EGYPT">
   <p class="eyebrow">埃及各地的隐秘之地</p>
 
   <h2>大巴径直开过 <span>的那些地方</span></h2>
 
   <p class="pillars-intro">先写八个，每个都有自己的页面。每回去一次，这份名单就长一点。</p>
 
+  <p class="gems-filter" hidden>
+    <span class="gems-filter-name"></span>
+    <a class="gems-filter-all" href="#gems">显示全部</a>
+  </p>
+
   <div class="pillars-grid gems-grid">
-      <a class="pillar-card" href="/zh/blog/esna-temple">
+      <a class="pillar-card" data-cat="historic story" href="/zh/blog/esna-temple">
         <span class="pillar-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20V8h16v12"/><path d="M9 20v-7h6v7"/></svg></span>
         <h3>伊斯纳神庙</h3>
         <p>镇子底下的柱厅，二十四根柱子上刻满了字。</p>
       </a>
-      <a class="pillar-card" href="/zh/blog/khan-el-khalili">
+      <a class="pillar-card" data-cat="historic local" href="/zh/blog/khan-el-khalili">
         <span class="pillar-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20V10a8 8 0 0 1 16 0v10"/><path d="M9 20v-9a3 3 0 0 1 6 0v9"/></svg></span>
         <h3>汗·哈利利</h3>
         <p>游客街背后的巷子，还有巷子里做出来的东西。</p>
       </a>
-      <a class="pillar-card" href="/zh/blog/al-azhar-park">
+      <a class="pillar-card" data-cat="historic natural" href="/zh/blog/al-azhar-park">
         <span class="pillar-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21v-6"/><path d="M12 15a5 5 0 1 0 0-10 5 5 0 0 0 0 10z"/></svg></span>
         <h3>爱资哈尔公园</h3>
         <p>老城墙里唯一的一座山，还有从山上走下来的路。</p>
       </a>
-      <a class="pillar-card" href="/zh/destinations/siwa">
+      <a class="pillar-card" data-cat="historic story" href="/zh/destinations/siwa">
         <span class="pillar-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 9c3-3 6 3 9 0s6 3 9 0"/><path d="M3 15c3-3 6 3 9 0s6 3 9 0"/></svg></span>
         <h3>锡瓦的沙利</h3>
         <p>盐和泥砌起来的老城，一半已经被雨化掉了。</p>
       </a>
-      <a class="pillar-card" href="/zh/destinations/aswan">
+      <a class="pillar-card" data-cat="local" href="/zh/destinations/aswan">
         <span class="pillar-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 11 12 4l8 7"/><path d="M6 11v9h12v-9"/></svg></span>
         <h3>努比亚人的村子</h3>
         <p>西岸的颜色，从阿斯旺坐船过去。</p>
       </a>
-      <a class="pillar-card" href="/zh/blog/alexandria-the-city-most-visitors-skip">
+      <a class="pillar-card" data-cat="historic story" href="/zh/blog/alexandria-the-city-most-visitors-skip">
         <span class="pillar-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 5h12"/><path d="M9 5v13"/><path d="M15 5v13"/><path d="M6 18h12"/></svg></span>
         <h3>亚历山大的老城</h3>
         <p>大多数游客会跳过的城市，值得绕一段路去走的街道。</p>
       </a>
-      <a class="pillar-card" href="/zh/destinations/red-sea">
+      <a class="pillar-card" data-cat="natural" href="/zh/destinations/red-sea">
         <span class="pillar-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 12c4-5 10-5 14 0-4 5-10 5-14 0z"/><path d="M17 12l4-3v6l-4-3z"/></svg></span>
         <h3>度假村之外的红海</h3>
         <p>一直铺到礁石边的沙漠。</p>
       </a>
-      <a class="pillar-card" href="/zh/blog/luxor-in-two-days">
+      <a class="pillar-card" data-cat="local historic" href="/zh/blog/luxor-in-two-days">
         <span class="pillar-icon"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4 21 20H3z"/><path d="M12 4v16"/></svg></span>
         <h3>卢克索西岸</h3>
         <p>人们就住在陵墓之间，不只是来参观。</p>
@@ -302,6 +307,46 @@
 
 <script>
   document.getElementById("year").textContent = new Date().getFullYear();
+
+  /* Category cards filter the hidden places grid below.
+     Each card links to #gems-<category>; the grid cards carry data-cat. */
+  (function () {
+    var CATS = {
+      "gems-historic": "historic",
+      "gems-natural": "natural",
+      "gems-local": "local",
+      "gems-story": "story"
+    };
+    var grid = document.querySelector(".gems-grid");
+    if (!grid) return;
+    var bar = document.querySelector(".gems-filter");
+    var nameEl = bar ? bar.querySelector(".gems-filter-name") : null;
+    var cards = Array.prototype.slice.call(grid.querySelectorAll("[data-cat]"));
+
+    function apply() {
+      var key = (window.location.hash || "").replace("#", "");
+      var cat = CATS[key];
+      cards.forEach(function (card) {
+        var tags = (card.getAttribute("data-cat") || "").split(" ");
+        card.hidden = Boolean(cat) && tags.indexOf(cat) === -1;
+      });
+      if (!bar) return;
+      if (!cat) {
+        bar.hidden = true;
+        return;
+      }
+      var label = document.querySelector('a.pillar-card[href="#' + key + '"] h3');
+      if (nameEl && label) nameEl.textContent = label.textContent;
+      bar.hidden = false;
+      var section = document.getElementById("gems");
+      if (section && section.scrollIntoView) {
+        section.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    }
+
+    window.addEventListener("hashchange", apply);
+    apply();
+  })();
 </script>
 
 </body>

@@ -2230,3 +2230,41 @@ article.pillar-card:focus-visible {
 .gems-grid .pillar-icon svg {
   display: block;
 }
+
+/* Hidden gems: the filter line that appears when a category card is chosen. */
+#gems {
+  scroll-margin-top: 92px;
+}
+
+.gems-filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin: 4px 0 6px;
+  font-size: var(--fs-200);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold, #d4af63);
+}
+
+.gems-filter[hidden] {
+  display: none;
+}
+
+.gems-filter-all {
+  color: var(--cream);
+  text-decoration: none;
+  border-bottom: 1px solid var(--line-strong);
+  padding-bottom: 2px;
+}
+
+.gems-filter-all:hover,
+.gems-filter-all:focus-visible {
+  color: var(--gold, #d4af63);
+}
+
+[dir="rtl"] .gems-filter {
+  letter-spacing: 0;
+}
