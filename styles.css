@@ -2199,3 +2199,15 @@ article.pillar-card:focus-visible {
   display: block;
   height: 100%;
 }
+
+/* Between 1200 and 1500 the row is tight once the language button is in it:
+   tighten the nav rather than let the button drop to a second line. */
+@media (min-width: 1201px) and (max-width: 1500px) {
+  .header nav {
+    gap: 9px;
+  }
+
+  .header nav a {
+    letter-spacing: 0.085em;
+  }
+}
