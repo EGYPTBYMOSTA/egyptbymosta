@@ -729,6 +729,7 @@ def footer_links(lang, ui):
         ("/blog", ui["footer"]["blog"]),
         ("/work-with-me", ui["footer"]["work"]),
         ("/faq", ui["footer"]["faq"]),
+        ("/privacy", ui["footer"].get("privacy", "Privacy")),
     ]
     return "\n".join(
         f'        <a href="{localized_href(lang, en)}">{label}</a>'

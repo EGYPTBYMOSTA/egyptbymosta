@@ -61,6 +61,14 @@ def main():
             "  </url>"
         )
 
+    blocks.append(
+        "  <url>\n"
+        f"    <loc>{SITE}/privacy</loc>\n"
+        "    <changefreq>yearly</changefreq>\n"
+        "    <priority>0.3</priority>\n"
+        "  </url>"
+    )
+
     for code in build.TRANSLATED:
         for key, en_path, _ in build.PAGES:
             blocks.append(entry(build.canonical(code, en_path), en_path, "0.9" if key == "home" else "0.7"))
