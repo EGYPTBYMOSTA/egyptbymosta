@@ -149,6 +149,12 @@ def localized_href(lang, en_path):
     return en_path
 
 
+def contact_href(lang):
+    """A "write to me" button keeps the visitor in their language: the contact
+    page when it exists, WhatsApp until then."""
+    return localized_href(lang, "/contact") if has_page(lang, "/contact") else WHATSAPP
+
+
 def canonical(lang, en_path):
     return SITE + localized_href(lang, en_path)
 
@@ -488,7 +494,7 @@ def home_main(lang, data):
       <div class="blog-grid">
 {blog_cards}
       </div>
-      <p class="start-here-line">{start["line"]}</p>
+      <p class="start-here-line">{start["line"].replace('href="/contact"', f'href="{contact_href(lang)}"')}</p>
     </section>
 
     <section class="section instagram-feed" id="instagram">
@@ -547,7 +553,7 @@ def destinations_main(lang, data):
         {more["p"]}
       </p>
 
-      <a class="gold-button" href="{localized_href(lang, "/contact")}">{more["button"]}</a>
+      <a class="gold-button" href="{contact_href(lang)}">{more["button"]}</a>
     </section>"""
 
 
@@ -605,7 +611,7 @@ def destination_main(lang, data, key):
         {p["plan_p"]}
       </p>
 
-      <a class="gold-button" href="{localized_href(lang, "/contact")}">{p["plan_button"]}</a>
+      <a class="gold-button" href="{contact_href(lang)}">{p["plan_button"]}</a>
       <p class="place-back"><a href="{localized_href(lang, "/destinations")}">{p["back"]}</a></p>
     </section>"""
 
