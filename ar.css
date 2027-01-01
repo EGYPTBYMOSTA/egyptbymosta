@@ -124,14 +124,17 @@ html[dir="rtl"] .fallback-story .eyebrow {
   justify-content: flex-start;
 }
 
+/* The lockup itself reads left to right (see the .logo rule above), so the eye
+   keeps the gap on its right in every direction; mirroring the margin here
+   pulled the mark into the E. */
 html[dir="rtl"] .brand-eye {
-  margin-right: 0;
-  margin-left: 10px;
+  margin-right: 10px;
+  margin-left: 0;
 }
 
 html[dir="rtl"] .footer-logo .brand-eye {
-  margin-right: 0;
-  margin-left: 8px;
+  margin-right: 8px;
+  margin-left: 0;
 }
 
 /* The underline grows out of the start of the word. */
@@ -195,7 +198,8 @@ html[dir="rtl"] .floating-whatsapp {
   }
 
   html[dir="rtl"] .brand-eye {
-    margin-left: 8px;
+    margin-right: 7px;
+    margin-left: 0;
   }
 
   html[dir="rtl"] .floating-whatsapp {
