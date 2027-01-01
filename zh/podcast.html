@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  
+  <title>EgyptByMosta 播客 | Egypt By Mosta</title>
+  
+  <meta name="description" content="EgyptByMosta 播客：聊埃及人的身份、文化、旅行，还有正在塑造今天埃及的人。新节目即将上线。">
+  <meta name="author" content="Mostafa Hassan">
+  <meta name="robots" content="index, follow">
+  
+  <link rel="canonical" href="https://egyptbymosta.pages.dev/zh/podcast">
+  <link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/podcast">
+  <link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/podcast">
+  <link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/podcast">
+  <link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/fr/podcast">
+  <link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/pl/podcast">
+  <link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/pt/podcast">
+  <link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/it/podcast">
+  <link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/zh/podcast">
+  <link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/ja/podcast">
+  <link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/de/podcast">
+  <link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/podcast">
+  <link rel="alternate" hreflang="ko" href="https://egyptbymosta.pages.dev/podcast">
+  <link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/podcast">
+  <link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/podcast">
+  <link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/podcast">
+  
+  <!-- Icons -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23D4AF63' stroke-width='1.55' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 6.6C8.4 3.1 15.6 3.1 20 6.1'/%3E%3Cpath d='M2.7 11.7C7.3 7.8 16.7 7.8 21.3 11.3'/%3E%3Cpath d='M2.7 11.7c4.6 3.8 14 3.7 18.6-.4'/%3E%3Ccircle cx='12' cy='11.5' r='2.5' fill='%23D4AF63' stroke='none'/%3E%3Cpath d='M8.9 15.2C7.7 16.6 6.7 18.1 6.2 19.5c.9.35 1.9.1 2.5-.6'/%3E%3Cpath d='M12.4 14.7V21.2'/%3E%3C/svg%3E">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@500;600;700&family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&family=Playfair+Display:wght@500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@500;600;700&family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&family=Playfair+Display:wght@500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"></noscript>
+  
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/cjk.css">
+  
+  <!-- Facebook, WhatsApp and X link previews -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Egypt By Mosta">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="EgyptByMosta 播客 | Egypt By Mosta">
+  <meta property="og:description" content="聊埃及人的身份、文化，还有正在塑造今天埃及的人。">
+  <meta property="og:url" content="https://egyptbymosta.pages.dev/zh/podcast">
+  <meta property="og:image" content="https://egyptbymosta.pages.dev/social-preview.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Egypt By Mosta, Discover Egypt Differently">
+  
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="EgyptByMosta Podcast | Egypt By Mosta">
+  <meta name="twitter:description" content="Conversations about Egyptian identity, culture and the people shaping modern Egypt.">
+  <meta name="twitter:image" content="https://egyptbymosta.pages.dev/social-preview.jpg">
+  <meta name="twitter:image:alt" content="Egypt By Mosta, Discover Egypt Differently">
+  <link rel="preload" as="image" href="/egypt-background-1400.webp" media="(min-width: 701px)" fetchpriority="high">
+  <link rel="preload" as="image" href="/egypt-background-900.webp" media="(max-width: 700px)" fetchpriority="high">
+</head>
+<body>
+  <div class="page-bg page-bg-deep" aria-hidden="true"></div>
+
+<header class="header">
+  <a class="logo" href="/zh/">
+    <span class="brand-eye">𓂀</span> EGYPT <span>BY MOSTA</span>
+  </a>
+    <nav>
+  <a href="/zh/">首页</a>
+  <a href="/zh/destinations/">目的地</a>
+  <a href="/zh/gallery">相册</a>
+  <a href="/zh/about">关于我</a>
+  <a href="/zh/contact">联系</a>
+  <a href="/zh/work-with-me">合作</a>
+  <a href="/zh/faq">常见问题</a>
+  <a href="https://wa.me/201004280294?text=Hello%20Mostafa%2C%20I%20am%20interested%20in%20Egypt%20travel%20experiences." target="_blank" rel="noopener noreferrer">规划行程</a>
+</nav>
+  <details class="lang-menu">
+  <summary aria-label="中文">
+    <svg class="icon lang-menu-globe" viewBox="0 0 24 24" width="1em" height="1em" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.8 3.4 2.8 14.6 0 18"/><path d="M12 3c-2.8 3.4-2.8 14.6 0 18"/></svg>
+    <span class="lang-menu-current">中文</span>
+    <span class="lang-menu-code">ZH</span>
+  </summary>
+  <ul class="lang-menu-list">
+      <li><a href="/podcast" hreflang="en" lang="en">English</a></li>
+      <li><a href="/ar/podcast" hreflang="ar" lang="ar">العربية</a></li>
+      <li><a href="/es/podcast" hreflang="es" lang="es">Español</a></li>
+      <li><a href="/fr/podcast" hreflang="fr" lang="fr">Français</a></li>
+      <li><a href="/pl/podcast" hreflang="pl" lang="pl">Polski</a></li>
+      <li><a href="/pt/podcast" hreflang="pt-BR" lang="pt-BR">Português</a></li>
+      <li><a href="/it/podcast" hreflang="it" lang="it">Italiano</a></li>
+      <li><a href="/zh/podcast" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">中文</a></li>
+      <li><a href="/ja/podcast" hreflang="ja" lang="ja">日本語</a></li>
+      <li><a href="/de/podcast" hreflang="de" lang="de">Deutsch</a></li>
+      <li><a href="/podcast" hreflang="ru" lang="ru">Русский</a></li>
+      <li><a href="/podcast" hreflang="ko" lang="ko">한국어</a></li>
+      <li><a href="/podcast" hreflang="nl" lang="nl">Nederlands</a></li>
+      <li><a href="/podcast" hreflang="he" lang="he">עברית</a></li>
+  </ul>
+</details>
+</header>
+
+<main>
+
+  
+<section class="section" id="about-podcast">
+  <p class="eyebrow">不只是一场对话</p>
+
+  <h2>每个声音都有 <span>故事</span></h2>
+
+  <p>
+    埃及是一个充满非凡故事、打动人心的人和不同看法的国家。通过真实的对话、采访和坦诚的讨论，EgyptByMosta 播客把这些声音聚在一起，聊我们的身份、文化、历史，还有塑造我们的经历。
+  </p>
+</section>
+
+
+  
+<!-- PODCAST TOPICS -->
+<section class="section">
+  <p class="eyebrow">我们聊什么</p>
+  <h2>值得听的对话 <span></span></h2>
+
+  <div class="pillars-grid">
+
+    <article class="pillar-card">
+      <span class="pillar-icon">𓂀</span>
+      <h3>埃及人的身份</h3>
+      <p>
+        聊埃及人的身份、我们的根、遗产，以及埃及在历史和今天的世界里扮演的角色。
+      </p>
+    </article>
+
+    <article class="pillar-card">
+      <span class="pillar-icon">𓏏</span>
+      <h3>人与经历</h3>
+      <p>
+        和有意思的人聊打动人的故事，讲他们自己的路、遇到的难处和做到的事。
+      </p>
+    </article>
+
+    <article class="pillar-card">
+      <span class="pillar-icon">𓉐</span>
+      <h3>文化与社会</h3>
+      <p>
+        聊埃及的传统、社会的变化、日常生活，还有塑造我们社区的想法。
+      </p>
+    </article>
+
+    <article class="pillar-card">
+      <span class="pillar-icon">𓇳</span>
+      <h3>旅行与发现</h3>
+      <p>
+        发现藏起来的地方、真实的经历，还有让埃及每个角落都特别的故事。
+      </p>
+    </article>
+
+  </div>
+</section>
+
+
+  
+<!-- PODCAST EPISODES -->
+<section class="section podcast-episodes">
+  <p class="eyebrow">路才刚开始</p>
+
+  <h2>值得一听的故事 <span></span></h2>
+
+  <p>
+    新的对话、打动人的嘉宾和还没讲过的故事就要来了。留意 EgyptByMosta 播客的第一批节目。
+  </p>
+
+  <a
+    class="gold-button"
+    href="https://www.youtube.com/@EgyptByMosta/videos"
+    target="_blank"
+    rel="noopener noreferrer">
+    <svg class="icon" viewBox="0 0 576 512" width="1em" height="1em" aria-hidden="true" focusable="false"><path d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"/></svg> 在 YouTube 上看
+  </a>
+
+  <p class="podcast-subscribe">
+    新节目先在频道上出现。
+    <a href="https://www.youtube.com/@EgyptByMosta?sub_confirmation=1"
+       target="_blank"
+       rel="noopener noreferrer">在 YouTube 订阅</a>
+  </p>
+</section>
+
+
+  
+<!-- JOIN THE CONVERSATION -->
+<section class="section podcast-cta">
+  <p class="eyebrow">你的声音很重要</p>
+
+  <h2>来参与这场对话 <span></span></h2>
+
+  <p>
+    有打动人的故事、有意思的看法，或者值得聊的话题？我们很想听。让有分量的埃及故事被更多人听见。
+  </p>
+
+  <a class="gold-button" href="/zh/contact">
+    分享你的想法
+  </a>
+</section>
+
+
+
+    <section class="section">
+      <div class="cta-panel">
+        <h2>打算来埃及旅行吗？</h2>
+        <p>告诉我你想什么时候出发、想看什么，我来帮你把路线排出来。</p>
+        <div class="cta-actions">
+          <a class="gold-button" href="https://wa.me/201004280294?text=Hello%20Mostafa%2C%20I%20am%20interested%20in%20Egypt%20travel%20experiences." target="_blank" rel="noopener noreferrer">在 WhatsApp 找我</a>
+          <a class="cta-follow" href="https://www.instagram.com/egyptbymosta" target="_blank" rel="noopener noreferrer">在 Instagram 关注我</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+<footer class="footer">
+  <p>© <span id="year">2026</span> Egypt By Mosta. Discover Egypt Differently.</p>
+    <div class="footer-brand">
+      <a class="logo footer-logo" href="/zh/"><span class="brand-eye"></span> EGYPT <span>BY MOSTA</span></a>
+      <nav class="footer-links" aria-label="更多页面">
+        <a href="/zh/work-with-me">合作</a>
+        <a href="/zh/faq">常见问题</a>
+      </nav>
+      <details class="lang-menu footer-lang">
+  <summary aria-label="中文">
+    <svg class="icon lang-menu-globe" viewBox="0 0 24 24" width="1em" height="1em" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.8 3.4 2.8 14.6 0 18"/><path d="M12 3c-2.8 3.4-2.8 14.6 0 18"/></svg>
+    <span class="lang-menu-current">中文</span>
+    <span class="lang-menu-code">ZH</span>
+  </summary>
+  <ul class="lang-menu-list">
+      <li><a href="/podcast" hreflang="en" lang="en">English</a></li>
+      <li><a href="/ar/podcast" hreflang="ar" lang="ar">العربية</a></li>
+      <li><a href="/es/podcast" hreflang="es" lang="es">Español</a></li>
+      <li><a href="/fr/podcast" hreflang="fr" lang="fr">Français</a></li>
+      <li><a href="/pl/podcast" hreflang="pl" lang="pl">Polski</a></li>
+      <li><a href="/pt/podcast" hreflang="pt-BR" lang="pt-BR">Português</a></li>
+      <li><a href="/it/podcast" hreflang="it" lang="it">Italiano</a></li>
+      <li><a href="/zh/podcast" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">中文</a></li>
+      <li><a href="/ja/podcast" hreflang="ja" lang="ja">日本語</a></li>
+      <li><a href="/de/podcast" hreflang="de" lang="de">Deutsch</a></li>
+      <li><a href="/podcast" hreflang="ru" lang="ru">Русский</a></li>
+      <li><a href="/podcast" hreflang="ko" lang="ko">한국어</a></li>
+      <li><a href="/podcast" hreflang="nl" lang="nl">Nederlands</a></li>
+      <li><a href="/podcast" hreflang="he" lang="he">עברית</a></li>
+  </ul>
+</details>
+    </div>
+
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
