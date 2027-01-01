@@ -341,6 +341,26 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://egyptbymosta.pages.dev/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/he/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/privacy"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://egyptbymosta.pages.dev/blog/how-egypt-eats</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/blog/how-egypt-eats"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/blog/how-egypt-eats"/>
@@ -1246,6 +1266,26 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://egyptbymosta.pages.dev/ar/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/he/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/privacy"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://egyptbymosta.pages.dev/ar/blog/alexandria-underneath</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/blog/alexandria-underneath"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/blog/alexandria-underneath"/>
@@ -2006,6 +2046,26 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://egyptbymosta.pages.dev/es/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/he/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/privacy"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://egyptbymosta.pages.dev/es/blog/alexandria-underneath</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/blog/alexandria-underneath"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/blog/alexandria-underneath"/>
@@ -2762,6 +2822,26 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/nl/blog/"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/he/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/blog"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://egyptbymosta.pages.dev/fr/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/he/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/privacy"/>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -10362,6 +10442,26 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/nl/blog/"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/he/blog/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/blog"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://egyptbymosta.pages.dev/he/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/privacy"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/fr/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/privacy"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/he/privacy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/privacy"/>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

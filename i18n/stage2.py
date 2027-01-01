@@ -74,6 +74,7 @@ PAGES = [
     ("travel", "travel.html", "/travel"),
     ("podcast", "podcast.html", "/podcast"),
     ("blog", "blog/index.html", "/blog"),
+    ("privacy", "privacy.html", "/privacy"),
 ] + [(f"post-{slug}", f"blog/{slug}.html", f"/blog/{slug}") for slug in POSTS]
 
 SKIP_BLOCKS = re.compile(r"<(script|style)\b.*?</\1>|<details class=\"lang-menu[^\"]*\">.*?</details>", re.S | re.I)
