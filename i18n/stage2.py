@@ -117,11 +117,14 @@ def head_for(lang, en_html, url_path, tr):
 
     # fonts and the language-only stylesheets
     fonts = {"ar": build.FONTS_ARABIC, "zh": build.FONTS_ZH, "ja": build.FONTS_JA,
-             "ru": build.FONTS_RU}.get(lang, build.FONTS_LATIN)
+             "ru": build.FONTS_RU, "ko": build.FONTS_KO, "he": build.FONTS_HE}.get(lang, build.FONTS_LATIN)
     out = re.sub(r'(fonts\.googleapis\.com/css2\?family=)[^"&\']*', r"\g<1>" + fonts, out)
-    if lang == "ar" and "/ar.css" not in out:
-        out = out.replace('<link rel="stylesheet" href="/styles.css">',
-                          '<link rel="stylesheet" href="/styles.css">\n  <link rel="stylesheet" href="/ar.css">', 1)
+    for css in {"ar": ["/ar.css"], "he": ["/ar.css", "/he.css"],
+                "zh": ["/cjk.css"], "ja": ["/cjk.css"], "ko": ["/cjk.css"],
+                "ru": ["/ru.css"]}.get(lang, []):
+        if css not in out:
+            out = out.replace('<link rel="stylesheet" href="/styles.css">',
+                              f'<link rel="stylesheet" href="/styles.css">\n  <link rel="stylesheet" href="{css}">', 1)
     if lang == "ru" and "/ru.css" not in out:
         out = out.replace('<link rel="stylesheet" href="/styles.css">',
                           '<link rel="stylesheet" href="/styles.css">\n  <link rel="stylesheet" href="/ru.css">', 1)

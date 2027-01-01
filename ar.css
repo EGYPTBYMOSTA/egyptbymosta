@@ -12,93 +12,93 @@
       icons and the reading columns flip to the right.
    ============================================================ */
 
-html[lang="ar"] {
+html[dir="rtl"] {
   --display: 'Amiri', 'Playfair Display', Georgia, 'Times New Roman', serif;
 }
 
-html[lang="ar"] body {
+html[dir="rtl"] body {
   letter-spacing: 0;
   line-height: 1.9;
 }
 
 /* Tracking is a Latin device: in Arabic it pulls the joined letters apart. */
-html[lang="ar"] .eyebrow,
-html[lang="ar"] .header nav,
-html[lang="ar"] .footer-links,
-html[lang="ar"] .gold-button,
-html[lang="ar"] .cta-follow,
-html[lang="ar"] .place-more,
-html[lang="ar"] .blog-more,
-html[lang="ar"] .post-meta,
-html[lang="ar"] .place-good,
-html[lang="ar"] .start-here-line,
-html[lang="ar"] footer,
-html[lang="ar"] footer > p:last-of-type {
+html[dir="rtl"] .eyebrow,
+html[dir="rtl"] .header nav,
+html[dir="rtl"] .footer-links,
+html[dir="rtl"] .gold-button,
+html[dir="rtl"] .cta-follow,
+html[dir="rtl"] .place-more,
+html[dir="rtl"] .blog-more,
+html[dir="rtl"] .post-meta,
+html[dir="rtl"] .place-good,
+html[dir="rtl"] .start-here-line,
+html[dir="rtl"] footer,
+html[dir="rtl"] footer > p:last-of-type {
   letter-spacing: 0;
 }
 
 /* The brand lockup stays in Latin type on every language. */
-html[lang="ar"] .logo,
-html[lang="ar"] .footer-logo {
+html[dir="rtl"] .logo,
+html[dir="rtl"] .footer-logo {
   font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
   letter-spacing: 0.11em;
 }
 
 /* Amiri is drawn smaller than Playfair at the same size, and the script
    needs room above and below the line. */
-html[lang="ar"] h1,
-html[lang="ar"] h2,
-html[lang="ar"] h3,
-html[lang="ar"] h4 {
+html[dir="rtl"] h1,
+html[dir="rtl"] h2,
+html[dir="rtl"] h3,
+html[dir="rtl"] h4 {
   line-height: 1.42;
 }
 
-html[lang="ar"] h1 {
+html[dir="rtl"] h1 {
   font-size: clamp(38px, 4.4vw + 22px, 64px);
 }
 
-html[lang="ar"] h2 {
+html[dir="rtl"] h2 {
   font-size: clamp(30px, 2.6vw + 22px, 47px);
 }
 
-html[lang="ar"] .hero h1 {
+html[dir="rtl"] .hero h1 {
   font-size: clamp(46px, 6vw + 18px, 90px);
   line-height: 1.28;
 }
 
-html[lang="ar"] .eyebrow {
+html[dir="rtl"] .eyebrow {
   font-size: 12px;
   line-height: 1.6;
 }
 
-html[lang="ar"] .intro,
-html[lang="ar"] .section > p:not(.eyebrow):not(.intro):not(.pillars-intro):not(.place-good):not(.post-meta):not(.start-here-line):not(.feed-status):not(.form-note),
-html[lang="ar"] .cta-panel p {
+html[dir="rtl"] .intro,
+html[dir="rtl"] .section > p:not(.eyebrow):not(.intro):not(.pillars-intro):not(.place-good):not(.post-meta):not(.start-here-line):not(.feed-status):not(.form-note),
+html[dir="rtl"] .cta-panel p {
   line-height: 1.95;
 }
 
-html[lang="ar"] .header nav {
+html[dir="rtl"] .header nav {
   font-size: 12.5px;
 }
 
-html[lang="ar"] .footer-links {
+html[dir="rtl"] .footer-links {
   font-size: 11.5px;
 }
 
-html[lang="ar"] .gold-button,
-html[lang="ar"] .place-more,
-html[lang="ar"] .blog-more,
-html[lang="ar"] .cta-follow {
+html[dir="rtl"] .gold-button,
+html[dir="rtl"] .place-more,
+html[dir="rtl"] .blog-more,
+html[dir="rtl"] .cta-follow {
   font-size: 12px;
 }
 
-html[lang="ar"] .pillar-card p,
-html[lang="ar"] .fallback-story > p:last-child,
-html[lang="ar"] .blog-card-body p:not(.post-meta) {
+html[dir="rtl"] .pillar-card p,
+html[dir="rtl"] .fallback-story > p:last-child,
+html[dir="rtl"] .blog-card-body p:not(.post-meta) {
   line-height: 1.8;
 }
 
-html[lang="ar"] .place-good {
+html[dir="rtl"] .place-good {
   line-height: 2.1;
 }
 
@@ -107,63 +107,63 @@ html[lang="ar"] .place-good {
 /* The rule that opens an eyebrow sits at the start of the line, which is
    the right-hand side here. A flex row puts it there for certain; an empty
    inline-block gets placed by the bidi algorithm and lands on the wrong side. */
-html[lang="ar"] .eyebrow {
+html[dir="rtl"] .eyebrow {
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 10px;
 }
 
-html[lang="ar"] .eyebrow::before {
+html[dir="rtl"] .eyebrow::before {
   flex: 0 0 auto;
   margin: 0;
 }
 
-html[lang="ar"] .hero .eyebrow,
-html[lang="ar"] .fallback-story .eyebrow {
+html[dir="rtl"] .hero .eyebrow,
+html[dir="rtl"] .fallback-story .eyebrow {
   justify-content: flex-start;
 }
 
-html[lang="ar"] .brand-eye {
+html[dir="rtl"] .brand-eye {
   margin-right: 0;
   margin-left: 10px;
 }
 
-html[lang="ar"] .footer-logo .brand-eye {
+html[dir="rtl"] .footer-logo .brand-eye {
   margin-right: 0;
   margin-left: 8px;
 }
 
 /* The underline grows out of the start of the word. */
-html[lang="ar"] .header nav a::after {
+html[dir="rtl"] .header nav a::after {
   transform-origin: right;
 }
 
-html[lang="ar"] .gold-button .icon {
+html[dir="rtl"] .gold-button .icon {
   margin-right: 0;
   margin-left: 2px;
 }
 
-html[lang="ar"] .pillar-card:has(img) > .pillar-icon {
+html[dir="rtl"] .pillar-card:has(img) > .pillar-icon {
   left: auto;
   right: 12px;
 }
 
 /* Blocks that were left-aligned read from the right instead. */
-html[lang="ar"] .hero-content,
-html[lang="ar"] .pillar-card:has(img),
-html[lang="ar"] .photo-grid,
-html[lang="ar"] .blog-grid,
-html[lang="ar"] .travel-destinations,
-html[lang="ar"] .instagram-caption,
-html[lang="ar"] .section:has(> h2 + p) > p:not(.eyebrow):not(.place-good):not(.post-meta) {
+html[dir="rtl"] .hero-content,
+html[dir="rtl"] .pillar-card:has(img),
+html[dir="rtl"] .photo-grid,
+html[dir="rtl"] .blog-grid,
+html[dir="rtl"] .travel-destinations,
+html[dir="rtl"] .instagram-caption,
+html[dir="rtl"] .section:has(> h2 + p) > p:not(.eyebrow):not(.place-good):not(.post-meta) {
   text-align: right;
 }
 
 /* The hero photo is lit from the left and the scrim is heaviest there,
    under the words. Mirror it so the words keep their dark backing. */
 @media (min-width: 701px) {
-  html[lang="ar"] .hero-photo {
+  html[dir="rtl"] .hero-photo {
     background-image:
       linear-gradient(270deg, rgba(9, 9, 9, 0.9) 0%, rgba(9, 9, 9, 0.62) 46%, rgba(9, 9, 9, 0.34) 100%),
       url("egypt-background.webp") !important;
@@ -177,53 +177,53 @@ html[lang="ar"] .section:has(> h2 + p) > p:not(.eyebrow):not(.place-good):not(.p
 }
 
 /* Keep the floating button on the same corner the mirror puts it in. */
-html[lang="ar"] .floating-whatsapp {
+html[dir="rtl"] .floating-whatsapp {
   right: auto;
   left: 22px;
 }
 
 @media (max-width: 1080px) {
-  html[lang="ar"] .header nav {
+  html[dir="rtl"] .header nav {
     justify-content: flex-start;
   }
 }
 
 @media (max-width: 700px) {
-  html[lang="ar"] .header nav {
+  html[dir="rtl"] .header nav {
     mask-image: linear-gradient(270deg, #000 0, #000 92%, transparent 100%);
     -webkit-mask-image: linear-gradient(270deg, #000 0, #000 92%, transparent 100%);
   }
 
-  html[lang="ar"] .brand-eye {
+  html[dir="rtl"] .brand-eye {
     margin-left: 8px;
   }
 
-  html[lang="ar"] .floating-whatsapp {
+  html[dir="rtl"] .floating-whatsapp {
     left: 16px;
   }
 
-  html[lang="ar"] h1 {
+  html[dir="rtl"] h1 {
     font-size: clamp(32px, 8.6vw, 44px);
   }
 
-  html[lang="ar"] h2 {
+  html[dir="rtl"] h2 {
     font-size: clamp(26px, 6.6vw, 34px);
   }
 
-  html[lang="ar"] .hero h1 {
+  html[dir="rtl"] .hero h1 {
     font-size: clamp(38px, 11vw, 48px);
     line-height: 1.24;
   }
 
-  html[lang="ar"] .eyebrow {
+  html[dir="rtl"] .eyebrow {
     font-size: 11px;
   }
 }
 
 /* The brand lockup is Latin: keep it reading left to right inside an RTL line,
    whichever page it sits on (stage-one pages wrap it in <bdi> instead). */
-html[lang="ar"] .logo,
-html[lang="ar"] .footer-logo {
+html[dir="rtl"] .logo,
+html[dir="rtl"] .footer-logo {
   direction: ltr;
   unicode-bidi: isolate;
 }

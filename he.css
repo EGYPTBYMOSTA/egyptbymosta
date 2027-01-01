@@ -1,0 +1,40 @@
+/* ============================================================
+   Egypt By Mosta — Hebrew edition
+   Loaded after ar.css, which carries the right-to-left layout.
+   Hebrew has no case and its own letterforms, so the display face
+   falls from Playfair (no Hebrew) to Frank Ruhl Libre, a Hebrew
+   serif with the same high contrast; body text falls from Cairo to
+   Assistant. The brand lockup stays Playfair.
+   ============================================================ */
+
+html[lang="he"] {
+  --display: 'Frank Ruhl Libre', 'Playfair Display', Georgia, serif;
+  --body: 'Assistant', 'Cairo', system-ui, sans-serif;
+}
+
+html[lang="he"] body {
+  letter-spacing: 0;
+  line-height: 1.8;
+}
+
+html[lang="he"] h1,
+html[lang="he"] h2,
+html[lang="he"] h3 {
+  letter-spacing: 0;
+  line-height: 1.28;
+}
+
+html[lang="he"] .hero h1 {
+  line-height: 1.16;
+}
+
+html[lang="he"] .logo,
+html[lang="he"] .footer-logo {
+  font-family: 'Playfair Display', Georgia, serif;
+  letter-spacing: 0.11em;
+}
+
+html[lang="he"] .eyebrow {
+  letter-spacing: 0.14em;
+  line-height: 1.7;
+}

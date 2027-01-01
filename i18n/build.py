@@ -31,6 +31,9 @@ LANGS = [
     {"dir": "ja", "code": "ja",      "lang": "ja",      "name": "日本語",     "locale": "ja_JP", "dir_attr": ""},
     {"dir": "de", "code": "de",      "lang": "de",      "name": "Deutsch",   "locale": "de_DE", "dir_attr": ""},
     {"dir": "ru", "code": "ru",      "lang": "ru",      "name": "Русский",   "locale": "ru_RU", "dir_attr": ""},
+    {"dir": "ko", "code": "ko",      "lang": "ko",      "name": "한국어",     "locale": "ko_KR", "dir_attr": ""},
+    {"dir": "nl", "code": "nl",      "lang": "nl",      "name": "Nederlands","locale": "nl_NL", "dir_attr": ""},
+    {"dir": "he", "code": "he",      "lang": "he",      "name": "עברית",     "locale": "he_IL", "dir_attr": "rtl"},
 ]
 BY_DIR = {entry["dir"]: entry for entry in LANGS}
 TRANSLATED = [entry["dir"] for entry in LANGS if entry["dir"]]
@@ -93,6 +96,14 @@ EYE_ICON = (
 
 FONTS_LATIN = ("family=Cairo:wght@400;500;600;700;800"
                "&family=Playfair+Display:wght@500;600;700")
+FONTS_KO = ("family=Noto+Sans+KR:wght@400;500;700"
+            "&family=Noto+Serif+KR:wght@500;600;700"
+            "&family=Cairo:wght@400;500;600;700;800"
+            "&family=Playfair+Display:wght@500;600;700")
+FONTS_HE = ("family=Frank+Ruhl+Libre:wght@400;500;700;900"
+            "&family=Assistant:wght@400;500;600;700"
+            "&family=Cairo:wght@400;500;600;700;800"
+            "&family=Playfair+Display:wght@500;600;700")
 FONTS_RU = ("family=PT+Serif:wght@400;700"
             "&family=PT+Sans:wght@400;700"
             "&family=Cairo:wght@400;500;600;700;800"
@@ -168,17 +179,15 @@ def lang_menu(lang, en_path, cls="lang-menu"):
 def head(lang, data, page_key, en_path, body_class=""):
     p = data["pages"][page_key]
     entry = BY_DIR[lang]
-    fonts = {"ar": FONTS_ARABIC, "zh": FONTS_ZH, "ja": FONTS_JA, "ru": FONTS_RU}.get(lang, FONTS_LATIN)
+    fonts = {"ar": FONTS_ARABIC, "zh": FONTS_ZH, "ja": FONTS_JA, "ru": FONTS_RU,
+             "ko": FONTS_KO, "he": FONTS_HE}.get(lang, FONTS_LATIN)
     font_url = f"https://fonts.googleapis.com/css2?{fonts}&display=swap"
     html_lang = entry["lang"]
     dir_attr = ' dir="rtl"' if entry["dir_attr"] == "rtl" else ""
-    extra = ""
-    if lang == "ar":
-        extra = '\n  <link rel="stylesheet" href="/ar.css">'
-    elif lang in ("zh", "ja"):
-        extra = '\n  <link rel="stylesheet" href="/cjk.css">'
-    elif lang == "ru":
-        extra = '\n  <link rel="stylesheet" href="/ru.css">' 
+    EXTRA_CSS = {"ar": ["/ar.css"], "he": ["/ar.css", "/he.css"],
+                 "zh": ["/cjk.css"], "ja": ["/cjk.css"], "ko": ["/cjk.css"],
+                 "ru": ["/ru.css"]}
+    extra = "".join(f'\n  <link rel="stylesheet" href="{css}">' for css in EXTRA_CSS.get(lang, []))
     og_alts = "\n".join(
         f'  <meta property="og:locale:alternate" content="{BY_DIR[code]["locale"]}">'
         for code in TRANSLATED if code != lang
