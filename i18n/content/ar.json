@@ -33,7 +33,23 @@
       "egypt": "مصر 🇪🇬",
       "privacy": "الخصوصية"
     },
-    "all_stories": "كل الحكايات"
+    "all_stories": "كل الحكايات",
+    "trip": {
+      "Arrive": "الوصول",
+      "Leave": "المغادرة",
+      "People": "الأشخاص",
+      "Budget per person": "الميزانية للفرد",
+      "Under $500": "أقل من 500 دولار",
+      "Not sure yet": "لم أحدد بعد",
+      "What you want to see": "ما تريد أن تراه",
+      "History and monuments": "التاريخ والآثار",
+      "Nile cruise": "رحلة نيلية",
+      "Red Sea and beaches": "البحر الأحمر والشواطئ",
+      "Desert": "الصحراء",
+      "Food": "الطعام",
+      "Culture and markets": "الثقافة والأسواق",
+      "Send it on WhatsApp": "أرسلها على واتساب"
+    }
   },
   "pages": {
     "home": {

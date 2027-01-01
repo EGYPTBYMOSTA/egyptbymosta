@@ -33,7 +33,23 @@
       "egypt": "מצרים 🇪🇬",
       "privacy": "פרטיות"
     },
-    "all_stories": "כל הסיפורים"
+    "all_stories": "כל הסיפורים",
+    "trip": {
+      "Arrive": "הגעה",
+      "Leave": "עזיבה",
+      "People": "אנשים",
+      "Budget per person": "תקציב לאדם",
+      "Under $500": "מתחת ל-500 $",
+      "Not sure yet": "עוד לא יודע",
+      "What you want to see": "מה תרצו לראות",
+      "History and monuments": "היסטוריה ואתרים",
+      "Nile cruise": "שייט בנילוס",
+      "Red Sea and beaches": "ים סוף וחופים",
+      "Desert": "מדבר",
+      "Food": "אוכל",
+      "Culture and markets": "תרבות ושווקים",
+      "Send it on WhatsApp": "לשלוח בוואטסאפ"
+    }
   },
   "pages": {
     "home": {

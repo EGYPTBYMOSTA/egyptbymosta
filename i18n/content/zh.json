@@ -33,7 +33,23 @@
       "egypt": "埃及 🇪🇬",
       "privacy": "隐私"
     },
-    "all_stories": "所有故事"
+    "all_stories": "所有故事",
+    "trip": {
+      "Arrive": "到达",
+      "Leave": "离开",
+      "People": "人数",
+      "Budget per person": "每人预算",
+      "Under $500": "500 美元以下",
+      "Not sure yet": "还没决定",
+      "What you want to see": "你想看什么",
+      "History and monuments": "历史与古迹",
+      "Nile cruise": "尼罗河游轮",
+      "Red Sea and beaches": "红海与海滩",
+      "Desert": "沙漠",
+      "Food": "美食",
+      "Culture and markets": "文化与集市",
+      "Send it on WhatsApp": "在 WhatsApp 上发送"
+    }
   },
   "pages": {
     "home": {

@@ -33,7 +33,23 @@
       "egypt": "ÄGYPTEN 🇪🇬",
       "privacy": "Datenschutz"
     },
-    "all_stories": "Alle Geschichten"
+    "all_stories": "Alle Geschichten",
+    "trip": {
+      "Arrive": "Ankunft",
+      "Leave": "Abreise",
+      "People": "Personen",
+      "Budget per person": "Budget pro Person",
+      "Under $500": "Unter 500 $",
+      "Not sure yet": "Noch unklar",
+      "What you want to see": "Was du sehen willst",
+      "History and monuments": "Geschichte und Monumente",
+      "Nile cruise": "Nilkreuzfahrt",
+      "Red Sea and beaches": "Rotes Meer und Strände",
+      "Desert": "Wüste",
+      "Food": "Essen",
+      "Culture and markets": "Kultur und Märkte",
+      "Send it on WhatsApp": "Auf WhatsApp senden"
+    }
   },
   "pages": {
     "home": {

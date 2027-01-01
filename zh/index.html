@@ -398,6 +398,42 @@
           <a class="gold-button" href="https://wa.me/201004280294?text=Hello%20Mostafa%2C%20I%20am%20interested%20in%20Egypt%20travel%20experiences." target="_blank" rel="noopener noreferrer">在 WhatsApp 找我</a>
           <a class="cta-follow" href="https://www.instagram.com/egyptbymosta" target="_blank" rel="noopener noreferrer">在 Instagram 关注我</a>
         </div>
+      <form id="trip-form" class="trip-form trip-form-compact" novalidate>
+        <div class="trip-row">
+          <label for="trip-from">到达
+            <input type="date" id="trip-from" name="trip-from">
+          </label>
+          <label for="trip-to">离开
+            <input type="date" id="trip-to" name="trip-to">
+          </label>
+        </div>
+        <div class="trip-row">
+          <label for="trip-people">人数
+            <input type="number" id="trip-people" name="trip-people" min="1" max="30" step="1" value="2" inputmode="numeric">
+          </label>
+          <label for="trip-budget">每人预算
+            <select id="trip-budget" name="trip-budget">
+              <option value="Under $500 per person">500 美元以下</option>
+              <option value="$500-1,000 per person" selected>$500-1,000</option>
+              <option value="$1,000-2,000 per person">$1,000-2,000</option>
+              <option value="$2,000+ per person">$2,000+</option>
+              <option value="Not sure yet">还没决定</option>
+            </select>
+          </label>
+        </div>
+        <fieldset class="trip-interests">
+          <legend>你想看什么</legend>
+          <label><input type="checkbox" name="trip-interest" value="History and monuments"> 历史与古迹</label>
+          <label><input type="checkbox" name="trip-interest" value="Nile cruise"> 尼罗河游轮</label>
+          <label><input type="checkbox" name="trip-interest" value="Red Sea and beaches"> 红海与海滩</label>
+          <label><input type="checkbox" name="trip-interest" value="Desert"> 沙漠</label>
+          <label><input type="checkbox" name="trip-interest" value="Food"> 美食</label>
+          <label><input type="checkbox" name="trip-interest" value="Culture and markets"> 文化与集市</label>
+        </fieldset>
+        <button type="submit" class="gold-button">在 WhatsApp 上发送</button>
+      </form>
+      <p id="trip-status" class="form-status" role="status" aria-live="polite"></p>
+
       </div>
     </section>
   </main>

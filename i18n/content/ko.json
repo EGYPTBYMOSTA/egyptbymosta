@@ -33,7 +33,23 @@
       "egypt": "이집트 🇪🇬",
       "privacy": "개인정보"
     },
-    "all_stories": "모든 이야기"
+    "all_stories": "모든 이야기",
+    "trip": {
+      "Arrive": "도착",
+      "Leave": "출발",
+      "People": "인원",
+      "Budget per person": "1인 예산",
+      "Under $500": "500달러 미만",
+      "Not sure yet": "아직 모름",
+      "What you want to see": "보고 싶은 것",
+      "History and monuments": "역사와 유적",
+      "Nile cruise": "나일강 크루즈",
+      "Red Sea and beaches": "홍해와 해변",
+      "Desert": "사막",
+      "Food": "음식",
+      "Culture and markets": "문화와 시장",
+      "Send it on WhatsApp": "WhatsApp으로 보내기"
+    }
   },
   "pages": {
     "home": {

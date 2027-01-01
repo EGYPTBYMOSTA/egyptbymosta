@@ -397,6 +397,42 @@
           <a class="gold-button" href="https://wa.me/201004280294?text=Hello%20Mostafa%2C%20I%20am%20interested%20in%20Egypt%20travel%20experiences." target="_blank" rel="noopener noreferrer">Schreib mir auf WhatsApp</a>
           <a class="cta-follow" href="https://www.instagram.com/egyptbymosta" target="_blank" rel="noopener noreferrer">Folge mir auf Instagram</a>
         </div>
+      <form id="trip-form" class="trip-form trip-form-compact" novalidate>
+        <div class="trip-row">
+          <label for="trip-from">Ankunft
+            <input type="date" id="trip-from" name="trip-from">
+          </label>
+          <label for="trip-to">Abreise
+            <input type="date" id="trip-to" name="trip-to">
+          </label>
+        </div>
+        <div class="trip-row">
+          <label for="trip-people">Personen
+            <input type="number" id="trip-people" name="trip-people" min="1" max="30" step="1" value="2" inputmode="numeric">
+          </label>
+          <label for="trip-budget">Budget pro Person
+            <select id="trip-budget" name="trip-budget">
+              <option value="Under $500 per person">Unter 500 $</option>
+              <option value="$500-1,000 per person" selected>$500-1,000</option>
+              <option value="$1,000-2,000 per person">$1,000-2,000</option>
+              <option value="$2,000+ per person">$2,000+</option>
+              <option value="Not sure yet">Noch unklar</option>
+            </select>
+          </label>
+        </div>
+        <fieldset class="trip-interests">
+          <legend>Was du sehen willst</legend>
+          <label><input type="checkbox" name="trip-interest" value="History and monuments"> Geschichte und Monumente</label>
+          <label><input type="checkbox" name="trip-interest" value="Nile cruise"> Nilkreuzfahrt</label>
+          <label><input type="checkbox" name="trip-interest" value="Red Sea and beaches"> Rotes Meer und Strände</label>
+          <label><input type="checkbox" name="trip-interest" value="Desert"> Wüste</label>
+          <label><input type="checkbox" name="trip-interest" value="Food"> Essen</label>
+          <label><input type="checkbox" name="trip-interest" value="Culture and markets"> Kultur und Märkte</label>
+        </fieldset>
+        <button type="submit" class="gold-button">Auf WhatsApp senden</button>
+      </form>
+      <p id="trip-status" class="form-status" role="status" aria-live="polite"></p>
+
       </div>
     </section>
   </main>

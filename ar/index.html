@@ -398,6 +398,42 @@
           <a class="gold-button" href="https://wa.me/201004280294?text=Hello%20Mostafa%2C%20I%20am%20interested%20in%20Egypt%20travel%20experiences." target="_blank" rel="noopener noreferrer">كلّمني على واتساب</a>
           <a class="cta-follow" href="https://www.instagram.com/egyptbymosta" target="_blank" rel="noopener noreferrer">تابعني على إنستغرام</a>
         </div>
+      <form id="trip-form" class="trip-form trip-form-compact" novalidate>
+        <div class="trip-row">
+          <label for="trip-from">الوصول
+            <input type="date" id="trip-from" name="trip-from">
+          </label>
+          <label for="trip-to">المغادرة
+            <input type="date" id="trip-to" name="trip-to">
+          </label>
+        </div>
+        <div class="trip-row">
+          <label for="trip-people">الأشخاص
+            <input type="number" id="trip-people" name="trip-people" min="1" max="30" step="1" value="2" inputmode="numeric">
+          </label>
+          <label for="trip-budget">الميزانية للفرد
+            <select id="trip-budget" name="trip-budget">
+              <option value="Under $500 per person">أقل من 500 دولار</option>
+              <option value="$500-1,000 per person" selected>$500-1,000</option>
+              <option value="$1,000-2,000 per person">$1,000-2,000</option>
+              <option value="$2,000+ per person">$2,000+</option>
+              <option value="Not sure yet">لم أحدد بعد</option>
+            </select>
+          </label>
+        </div>
+        <fieldset class="trip-interests">
+          <legend>ما تريد أن تراه</legend>
+          <label><input type="checkbox" name="trip-interest" value="History and monuments"> التاريخ والآثار</label>
+          <label><input type="checkbox" name="trip-interest" value="Nile cruise"> رحلة نيلية</label>
+          <label><input type="checkbox" name="trip-interest" value="Red Sea and beaches"> البحر الأحمر والشواطئ</label>
+          <label><input type="checkbox" name="trip-interest" value="Desert"> الصحراء</label>
+          <label><input type="checkbox" name="trip-interest" value="Food"> الطعام</label>
+          <label><input type="checkbox" name="trip-interest" value="Culture and markets"> الثقافة والأسواق</label>
+        </fieldset>
+        <button type="submit" class="gold-button">أرسلها على واتساب</button>
+      </form>
+      <p id="trip-status" class="form-status" role="status" aria-live="polite"></p>
+
       </div>
     </section>
   </main>

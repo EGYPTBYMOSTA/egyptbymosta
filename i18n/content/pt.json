@@ -33,7 +33,23 @@
       "egypt": "EGITO 🇪🇬",
       "privacy": "Privacidade"
     },
-    "all_stories": "Todas as histórias"
+    "all_stories": "Todas as histórias",
+    "trip": {
+      "Arrive": "Chegada",
+      "Leave": "Partida",
+      "People": "Pessoas",
+      "Budget per person": "Orçamento por pessoa",
+      "Under $500": "Menos de $500",
+      "Not sure yet": "Ainda não sei",
+      "What you want to see": "O que você quer ver",
+      "History and monuments": "História e monumentos",
+      "Nile cruise": "Cruzeiro no Nilo",
+      "Red Sea and beaches": "Mar Vermelho e praias",
+      "Desert": "Deserto",
+      "Food": "Comida",
+      "Culture and markets": "Cultura e mercados",
+      "Send it on WhatsApp": "Enviar no WhatsApp"
+    }
   },
   "pages": {
     "home": {

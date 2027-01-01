@@ -33,7 +33,23 @@
       "egypt": "EGYPTE 🇪🇬",
       "privacy": "Privacy"
     },
-    "all_stories": "Alle verhalen"
+    "all_stories": "Alle verhalen",
+    "trip": {
+      "Arrive": "Aankomst",
+      "Leave": "Vertrek",
+      "People": "Personen",
+      "Budget per person": "Budget per persoon",
+      "Under $500": "Onder $500",
+      "Not sure yet": "Weet ik nog niet",
+      "What you want to see": "Wat je wilt zien",
+      "History and monuments": "Geschiedenis en monumenten",
+      "Nile cruise": "Nijl cruise",
+      "Red Sea and beaches": "Rode Zee en stranden",
+      "Desert": "Woestijn",
+      "Food": "Eten",
+      "Culture and markets": "Cultuur en markten",
+      "Send it on WhatsApp": "Verstuur op WhatsApp"
+    }
   },
   "pages": {
     "home": {

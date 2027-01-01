@@ -33,7 +33,23 @@
       "egypt": "ЕГИПЕТ 🇪🇬",
       "privacy": "Конфиденциальность"
     },
-    "all_stories": "Все истории"
+    "all_stories": "Все истории",
+    "trip": {
+      "Arrive": "Прилёт",
+      "Leave": "Отъезд",
+      "People": "Человек",
+      "Budget per person": "Бюджет на человека",
+      "Under $500": "До 500 $",
+      "Not sure yet": "Пока не знаю",
+      "What you want to see": "Что вы хотите увидеть",
+      "History and monuments": "История и памятники",
+      "Nile cruise": "Круиз по Нилу",
+      "Red Sea and beaches": "Красное море и пляжи",
+      "Desert": "Пустыня",
+      "Food": "Еда",
+      "Culture and markets": "Культура и рынки",
+      "Send it on WhatsApp": "Отправить в WhatsApp"
+    }
   },
   "pages": {
     "home": {

@@ -33,7 +33,23 @@
       "egypt": "エジプト 🇪🇬",
       "privacy": "プライバシー"
     },
-    "all_stories": "すべての物語"
+    "all_stories": "すべての物語",
+    "trip": {
+      "Arrive": "到着",
+      "Leave": "出発",
+      "People": "人数",
+      "Budget per person": "一人あたりの予算",
+      "Under $500": "500ドル未満",
+      "Not sure yet": "まだ決めていない",
+      "What you want to see": "見たいもの",
+      "History and monuments": "歴史と遺跡",
+      "Nile cruise": "ナイル川クルーズ",
+      "Red Sea and beaches": "紅海とビーチ",
+      "Desert": "砂漠",
+      "Food": "食事",
+      "Culture and markets": "文化と市場",
+      "Send it on WhatsApp": "WhatsApp で送る"
+    }
   },
   "pages": {
     "home": {

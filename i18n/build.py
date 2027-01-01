@@ -351,6 +351,59 @@ def header(lang, data, en_path):
 </header>"""
 
 
+TRIP_LABELS = {
+    "arrive": "Arrive", "leave": "Leave", "people": "People",
+    "budget": "Budget per person", "under": "Under $500", "notsure": "Not sure yet",
+    "see": "What you want to see", "hist": "History and monuments", "nile": "Nile cruise",
+    "red": "Red Sea and beaches", "desert": "Desert", "food": "Food",
+    "culture": "Culture and markets", "send": "Send it on WhatsApp",
+}
+
+
+def trip_form(ui):
+    """The compact trip request form. The values stay English because they go
+    into a WhatsApp message to Mosta; only the labels are translated."""
+    t = ui.get("trip", {})
+    label = {key: t.get(TRIP_LABELS[key], TRIP_LABELS[key]) for key in TRIP_LABELS}
+    return f"""
+      <form id="trip-form" class="trip-form trip-form-compact" novalidate>
+        <div class="trip-row">
+          <label for="trip-from">{label["arrive"]}
+            <input type="date" id="trip-from" name="trip-from">
+          </label>
+          <label for="trip-to">{label["leave"]}
+            <input type="date" id="trip-to" name="trip-to">
+          </label>
+        </div>
+        <div class="trip-row">
+          <label for="trip-people">{label["people"]}
+            <input type="number" id="trip-people" name="trip-people" min="1" max="30" step="1" value="2" inputmode="numeric">
+          </label>
+          <label for="trip-budget">{label["budget"]}
+            <select id="trip-budget" name="trip-budget">
+              <option value="Under $500 per person">{label["under"]}</option>
+              <option value="$500-1,000 per person" selected>$500-1,000</option>
+              <option value="$1,000-2,000 per person">$1,000-2,000</option>
+              <option value="$2,000+ per person">$2,000+</option>
+              <option value="Not sure yet">{label["notsure"]}</option>
+            </select>
+          </label>
+        </div>
+        <fieldset class="trip-interests">
+          <legend>{label["see"]}</legend>
+          <label><input type="checkbox" name="trip-interest" value="History and monuments"> {label["hist"]}</label>
+          <label><input type="checkbox" name="trip-interest" value="Nile cruise"> {label["nile"]}</label>
+          <label><input type="checkbox" name="trip-interest" value="Red Sea and beaches"> {label["red"]}</label>
+          <label><input type="checkbox" name="trip-interest" value="Desert"> {label["desert"]}</label>
+          <label><input type="checkbox" name="trip-interest" value="Food"> {label["food"]}</label>
+          <label><input type="checkbox" name="trip-interest" value="Culture and markets"> {label["culture"]}</label>
+        </fieldset>
+        <button type="submit" class="gold-button">{label["send"]}</button>
+      </form>
+      <p id="trip-status" class="form-status" role="status" aria-live="polite"></p>
+"""
+
+
 def cta_panel(data):
     ui = data["ui"]
     return f"""    <section class="section">
@@ -360,7 +413,7 @@ def cta_panel(data):
         <div class="cta-actions">
           <a class="gold-button" href="{WHATSAPP}" target="_blank" rel="noopener noreferrer">{ui["cta"]["whatsapp"]}</a>
           <a class="cta-follow" href="{INSTAGRAM}" target="_blank" rel="noopener noreferrer">{ui["cta"]["instagram"]}</a>
-        </div>
+        </div>{trip_form(ui)}
       </div>
     </section>"""
 
