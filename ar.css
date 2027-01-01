@@ -219,3 +219,11 @@ html[lang="ar"] .floating-whatsapp {
     font-size: 11px;
   }
 }
+
+/* The brand lockup is Latin: keep it reading left to right inside an RTL line,
+   whichever page it sits on (stage-one pages wrap it in <bdi> instead). */
+html[lang="ar"] .logo,
+html[lang="ar"] .footer-logo {
+  direction: ltr;
+  unicode-bidi: isolate;
+}

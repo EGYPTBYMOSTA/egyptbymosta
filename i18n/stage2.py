@@ -116,11 +116,15 @@ def head_for(lang, en_html, url_path, tr):
     out = out.replace(canon.group(0), canon.group(0) + "\n" + build.alternates(url_path), 1)
 
     # fonts and the language-only stylesheets
-    fonts = {"ar": build.FONTS_ARABIC, "zh": build.FONTS_ZH, "ja": build.FONTS_JA}.get(lang, build.FONTS_LATIN)
+    fonts = {"ar": build.FONTS_ARABIC, "zh": build.FONTS_ZH, "ja": build.FONTS_JA,
+             "ru": build.FONTS_RU}.get(lang, build.FONTS_LATIN)
     out = re.sub(r'(fonts\.googleapis\.com/css2\?family=)[^"&\']*', r"\g<1>" + fonts, out)
     if lang == "ar" and "/ar.css" not in out:
         out = out.replace('<link rel="stylesheet" href="/styles.css">',
                           '<link rel="stylesheet" href="/styles.css">\n  <link rel="stylesheet" href="/ar.css">', 1)
+    if lang == "ru" and "/ru.css" not in out:
+        out = out.replace('<link rel="stylesheet" href="/styles.css">',
+                          '<link rel="stylesheet" href="/styles.css">\n  <link rel="stylesheet" href="/ru.css">', 1)
     if lang in ("zh", "ja") and "/cjk.css" not in out:
         out = out.replace('<link rel="stylesheet" href="/styles.css">',
                           '<link rel="stylesheet" href="/styles.css">\n  <link rel="stylesheet" href="/cjk.css">', 1)

@@ -43,39 +43,30 @@ def entry(loc, en_path, priority="0.8"):
 
 
 def main():
-    text = SITEMAP.read_text(encoding="utf-8")
-    locs = re.findall(r"<loc>([^<]+)</loc>", text)
-    english = [u.replace(SITE, "") or "/" for u in locs
-               if not u.replace(SITE, "").startswith(("/ar/", "/es/", "/fr/"))]
-
-    # English entry -> the page key we have translations for
-    translated = {en: key for key, en, _ in build.PAGES}
-    translated["/destinations/"] = "destinations"
-    translated["/destinations/cairo"] = "cairo"
-    translated["/destinations/luxor"] = "luxor"
-    translated["/destinations/aswan"] = "aswan"
-    translated["/destinations/red-sea"] = "red-sea"
-    translated["/destinations/siwa"] = "siwa"
+    """English pages first, then every language whose page exists."""
+    import stage2
 
     blocks = []
-    for path in english:
-        loc = SITE + path + ("/" if path == "/destinations" else "")
-        priority = "1.0" if path == "/" else "0.8"
-        if path in translated:
-            blocks.append(entry(loc, path, priority))
-        else:
-            blocks.append(
-                "  <url>\n"
-                f"    <loc>{loc}</loc>\n"
-                "    <changefreq>monthly</changefreq>\n"
-                f"    <priority>{priority}</priority>\n"
-                "  </url>"
-            )
+    english = [(key, en, "1.0" if en == "/" else "0.8") for key, en, _ in build.PAGES]
+    for key, en_path, priority in english:
+        blocks.append(entry(SITE + en_path + ("/" if en_path == "/destinations" else ""), en_path, priority))
+
+    for key, rel, url in stage2.PAGES:
+        blocks.append(
+            "  <url>\n"
+            f"    <loc>{SITE + url}</loc>\n"
+            f"{alternates(url)}\n"
+            "    <changefreq>monthly</changefreq>\n"
+            "    <priority>0.7</priority>\n"
+            "  </url>"
+        )
 
     for code in build.TRANSLATED:
         for key, en_path, _ in build.PAGES:
-            priority = "0.9" if key == "home" else "0.7"
-            blocks.append(entry(build.canonical(code, en_path), en_path, priority))
+            blocks.append(entry(build.canonical(code, en_path), en_path, "0.9" if key == "home" else "0.7"))
+        for key, rel, url in stage2.PAGES:
+            if (build.ROOT / code / (url.strip("/") + ".html")).exists():
+                blocks.append(entry(build.canonical(code, url), url, "0.6"))
 
     out = (
         '<?xml version="1.0" encoding="UTF-8"?>\n'

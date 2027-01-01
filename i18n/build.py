@@ -29,6 +29,8 @@ LANGS = [
     {"dir": "it", "code": "it",      "lang": "it",      "name": "Italiano",  "locale": "it_IT", "dir_attr": ""},
     {"dir": "zh", "code": "zh-Hans", "lang": "zh-Hans", "name": "中文",       "locale": "zh_CN", "dir_attr": ""},
     {"dir": "ja", "code": "ja",      "lang": "ja",      "name": "日本語",     "locale": "ja_JP", "dir_attr": ""},
+    {"dir": "de", "code": "de",      "lang": "de",      "name": "Deutsch",   "locale": "de_DE", "dir_attr": ""},
+    {"dir": "ru", "code": "ru",      "lang": "ru",      "name": "Русский",   "locale": "ru_RU", "dir_attr": ""},
 ]
 BY_DIR = {entry["dir"]: entry for entry in LANGS}
 TRANSLATED = [entry["dir"] for entry in LANGS if entry["dir"]]
@@ -91,6 +93,10 @@ EYE_ICON = (
 
 FONTS_LATIN = ("family=Cairo:wght@400;500;600;700;800"
                "&family=Playfair+Display:wght@500;600;700")
+FONTS_RU = ("family=PT+Serif:wght@400;700"
+            "&family=PT+Sans:wght@400;700"
+            "&family=Cairo:wght@400;500;600;700;800"
+            "&family=Playfair+Display:wght@500;600;700")
 FONTS_ZH = ("family=Noto+Sans+SC:wght@400;500;700"
             "&family=Noto+Serif+SC:wght@500;600;700"
             "&family=Cairo:wght@400;500;600;700;800"
@@ -117,6 +123,9 @@ def localized_href(lang, en_path):
         return f"/{lang}/"
     if en_path in BUILT:
         return f"/{lang}{en_path}" + ("/" if en_path == "/destinations" else "")
+    # stage two: the localized page exists as soon as its translation is built
+    if (ROOT / lang / (en_path.strip("/") + ".html")).exists():
+        return f"/{lang}{en_path}"
     return en_path
 
 
@@ -139,10 +148,7 @@ def lang_menu(lang, en_path, cls="lang-menu"):
     items = []
     for entry in LANGS:
         code = entry["dir"]
-        if en_path in BUILT:
-            href = localized_href(code, en_path)
-        else:
-            href = en_path if code == "" else f"/{code}/"
+        href = localized_href(code, en_path)
         current = ' aria-current="true"' if code == lang else ""
         items.append(
             f'      <li><a href="{href}" hreflang="{entry["code"]}" lang="{entry["lang"]}"{current}>{entry["name"]}</a></li>'
@@ -162,7 +168,7 @@ def lang_menu(lang, en_path, cls="lang-menu"):
 def head(lang, data, page_key, en_path, body_class=""):
     p = data["pages"][page_key]
     entry = BY_DIR[lang]
-    fonts = {"ar": FONTS_ARABIC, "zh": FONTS_ZH, "ja": FONTS_JA}.get(lang, FONTS_LATIN)
+    fonts = {"ar": FONTS_ARABIC, "zh": FONTS_ZH, "ja": FONTS_JA, "ru": FONTS_RU}.get(lang, FONTS_LATIN)
     font_url = f"https://fonts.googleapis.com/css2?{fonts}&display=swap"
     html_lang = entry["lang"]
     dir_attr = ' dir="rtl"' if entry["dir_attr"] == "rtl" else ""
@@ -170,7 +176,9 @@ def head(lang, data, page_key, en_path, body_class=""):
     if lang == "ar":
         extra = '\n  <link rel="stylesheet" href="/ar.css">'
     elif lang in ("zh", "ja"):
-        extra = '\n  <link rel="stylesheet" href="/cjk.css">' 
+        extra = '\n  <link rel="stylesheet" href="/cjk.css">'
+    elif lang == "ru":
+        extra = '\n  <link rel="stylesheet" href="/ru.css">' 
     og_alts = "\n".join(
         f'  <meta property="og:locale:alternate" content="{BY_DIR[code]["locale"]}">'
         for code in TRANSLATED if code != lang
