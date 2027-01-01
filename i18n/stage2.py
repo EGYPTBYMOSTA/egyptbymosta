@@ -32,6 +32,8 @@ ROOT = build.ROOT
 STAGE2 = HERE / "stage2"
 
 POSTS = [
+    "valley-of-the-whales",
+    "saqqara-and-dahshur",
     "fayoum",
     "islamic-cairo",
     "alexandria-underneath",
