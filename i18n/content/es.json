@@ -1,0 +1,268 @@
+{
+  "lang": "es",
+  "dir": "ltr",
+  "og_locale": "es_ES",
+  "ui": {
+    "lang_label": "Idioma",
+    "menu_label": "Más páginas",
+    "whatsapp_aria": "WhatsApp",
+    "explore": "Explorar",
+    "read_more": "Leer el artículo",
+    "nav": {
+      "home": "Inicio",
+      "destinations": "Destinos",
+      "gallery": "Galería",
+      "about": "Sobre mí",
+      "contact": "Contacto",
+      "blog": "Blog",
+      "work": "Trabaja conmigo",
+      "faq": "Preguntas frecuentes",
+      "plan": "Planifica tu viaje"
+    },
+    "cta": {
+      "h2": "¿Estás planeando un viaje a Egipto?",
+      "p": "Cuéntame cuándo quieres ir y qué quieres ver, y te ayudo a armar la ruta.",
+      "whatsapp": "Escríbeme por WhatsApp",
+      "instagram": "Sígueme en Instagram"
+    },
+    "footer": {
+      "blog": "Blog",
+      "work": "Trabaja conmigo",
+      "faq": "Preguntas frecuentes",
+      "line": "© <span id=\"year\">2026</span> Egypt By Mosta. Hecho con cariño en Egipto.",
+      "egypt": "EGIPTO 🇪🇬"
+    }
+  },
+  "pages": {
+    "home": {
+      "title": "Egypt By Mosta | Descubre Egipto de otra manera",
+      "desc": "Descubre el Egipto que va más allá de los lugares famosos con Egypt By Mosta: rincones escondidos, historia milenaria, cultura egipcia y viajes auténticos.",
+      "og_title": "Egypt By Mosta | Descubre Egipto de otra manera",
+      "og_desc": "Lugares escondidos, civilización milenaria, cultura auténtica y experiencias inolvidables en Egipto.",
+      "hero": {
+        "eyebrow": "EGIPTO A TRAVÉS DE MIS OJOS",
+        "h1_pre": "Descubre Egipto",
+        "h1_span": "de otra manera.",
+        "intro": "Estoy aquí para mostrarte el Egipto que los turistas se pierden: rincones escondidos, historia que no termina, la vida de la gente y experiencias auténticas a través de mis ojos.",
+        "button": "Descubre mis historias"
+      },
+      "about": {
+        "eyebrow": "LA HISTORIA DETRÁS DE EGYPT BY MOSTA",
+        "h2": "Soy <span>Mostafa Hassan</span>",
+        "role": "Creador de viajes | Profesional del turismo | Responsable de marketing",
+        "p1": "Egipto es más que un destino. Es una historia que espera ser descubierta. Con EgyptByMosta te llevo más allá de los lugares famosos para explorar los tesoros escondidos, la historia milenaria, la cultura auténtica y las personas que hacen de Egipto un país único.",
+        "p2": "Con formación en turismo y marketing digital, mi misión es compartir la belleza de Egipto, celebrar su identidad y acercar sus historias al mundo, una experiencia a la vez.",
+        "button": "Hablemos"
+      },
+      "pillars": {
+        "eyebrow": "EXPLORA EGIPTO CON MOSTA",
+        "h2": "Descubre Egipto <span>de otra manera</span>",
+        "intro": "Más allá de los lugares conocidos hay todo un Egipto esperando ser descubierto.",
+        "cards": [
+          {"title": "Viajes y experiencias", "text": "Destinos, viajes inolvidables y experiencias egipcias auténticas.", "img": "/travel.webp", "alt": "Viajes y experiencias en Egipto", "w": 900, "h": 1200},
+          {"title": "Cultura e historia", "text": "Explora la civilización, el patrimonio, las tradiciones y las historias de Egipto.", "img": "/culture.webp", "alt": "Cultura e historia del antiguo Egipto", "w": 900, "h": 1350},
+          {"title": "Lugares escondidos", "text": "Los rincones y secretos locales que hacen especial a Egipto.", "img": "/hidden-gems.webp", "alt": "Lugares bonitos y poco conocidos de Egipto", "w": 900, "h": 1125},
+          {"title": "Pódcast EgyptByMosta", "text": "Historias, conversaciones e ideas sobre Egipto, su gente y su identidad.", "img": "/podcast.webp", "alt": "Pódcast EgyptByMosta", "w": 900, "h": 506}
+        ]
+      },
+      "stories": {
+        "eyebrow": "EXPLORA EGIPTO CON MOSTA",
+        "h2": "Últimas <span>historias</span>",
+        "cards": [
+          {"eyebrow": "HISTORIA Y PATRIMONIO", "title": "Templo de Khnum en Esna", "text": "La historia y los detalles de este templo egipcio tan especial.", "img": "/images/esna-temple.webp", "alt": "El antiguo templo de Khnum en Esna, Egipto", "w": 900, "h": 600},
+          {"eyebrow": "CULTURA Y EXPERIENCIA", "title": "Khan el-Khalili", "text": "Callejea por el Cairo antiguo: calles históricas, artesanía y ambiente auténtico.", "img": "/images/khan-el-khalili.webp", "alt": "Calle de mercado tradicional en Khan el-Khalili, El Cairo", "w": 900, "h": 473},
+          {"eyebrow": "LUGARES ESCONDIDOS", "title": "Parque Al-Azhar", "text": "Un jardín verde con las mejores vistas del Cairo histórico.", "img": "/images/al-azhar-park.webp", "alt": "Vista panorámica del parque Al-Azhar en El Cairo", "w": 900, "h": 600}
+        ]
+      },
+      "instagram_button": "Ver más en Instagram",
+      "start": {
+        "eyebrow": "EMPIEZA AQUÍ",
+        "h2": "¿Primera vez en Egipto? Lee esto <span>primero</span>",
+        "cards": [
+          {"meta": "31 de diciembre de 2026 · 6 min de lectura", "title": "Siete días en Egipto: la ruta que le daría a quien viene por primera vez", "text": "Tu primera semana en Egipto: El Cairo, Luxor y Asuán, y por qué tres lugares ganan a seis.", "href": "/blog/seven-days-in-egypt", "img": "/Cairo.webp", "alt": "Las pirámides y la Esfinge en la meseta de Giza al amanecer"},
+          {"meta": "27 de diciembre de 2026 · 7 min de lectura", "title": "Cuándo venir: Egipto mes a mes", "text": "Egipto mes a mes: la temporada agradable, la calurosa, el desierto y Ramadán.", "href": "/blog/when-to-come-to-egypt", "img": "/culture.webp", "alt": "Luz cálida sobre la piedra de un templo egipcio"},
+          {"meta": "10 de diciembre de 2026 · 7 min de lectura", "title": "Qué comer en Egipto, plato a plato", "text": "Koshari, ful y taameya, molokhia, mahshi, hawawshi, pescado y dulces.", "href": "/blog/what-to-eat-in-egypt", "img": "/images/khan-el-khalili.webp", "alt": "Una calle de Khan el-Khalili, El Cairo"}
+        ],
+        "line": "¿Dudas sobre tu propio viaje? <a href=\"/contact\">Escríbeme</a> y te respondo bien."
+      },
+      "instagram": {
+        "eyebrow": "RECIÉN LLEGADO DEL VIAJE",
+        "h2": "Lo último de <span>Instagram</span>",
+        "intro": "Fotos y vídeos nuevos de mis viajes por Egipto, directo de <a href=\"https://www.instagram.com/egyptbymosta/\" target=\"_blank\" rel=\"noopener noreferrer\">@egyptbymosta</a>.",
+        "button": "Sígueme en Instagram"
+      }
+    },
+    "destinations": {
+      "title": "Destinos | Egypt By Mosta",
+      "desc": "Dónde ir en Egipto: El Cairo y Giza, Luxor, Asuán, el mar Rojo y Siwa, con lo que hay que ver y el tipo de viaje que le va a cada uno.",
+      "og_title": "Destinos en Egipto | Egypt By Mosta",
+      "og_desc": "El Cairo, Luxor, Asuán, el mar Rojo y Siwa, y el tipo de viaje que le va a cada uno.",
+      "eyebrow": "¿ADÓNDE TE LLEVARÁ TU VIAJE?",
+      "h1": "Destinos",
+      "intro": "Egipto es más grande que un solo viaje. Estos son los lugares que mejor conozco y por los que más me preguntan, con lo que hay que ver en cada uno y el tipo de viajero al que le van.",
+      "cards": [
+        {"title": "El Cairo y Giza", "text": "La capital, el Nilo y las pirámides en su borde.", "href": "/destinations/cairo", "icon": "𓆣"},
+        {"title": "Luxor", "text": "La antigua Tebas: templos en una orilla, tumbas en la otra.", "href": "/destinations/luxor", "icon": "𓇳"},
+        {"title": "Asuán", "text": "La puerta sur de Egipto, más lenta y más cálida, con cultura nubia.", "href": "/destinations/aswan", "icon": "𓆣"},
+        {"title": "El mar Rojo", "text": "Desierto a un lado, coral al otro.", "href": "/destinations/red-sea", "icon": "𓏏"},
+        {"title": "Siwa", "text": "Un oasis en el desierto Occidental con cultura propia.", "href": "/destinations/siwa", "icon": "𓏏"}
+      ],
+      "more": {
+        "eyebrow": "MÁS EN CAMINO",
+        "h2": "Alejandría, el Sinaí y los <span>oasis</span>",
+        "p": "Los voy añadiendo poco a poco. Si estás planeando alrededor de un lugar que todavía no está aquí, pregúntame directamente. Lo más probable es que haya estado.",
+        "button": "Pregúntame lo que quieras"
+      }
+    },
+    "cairo": {
+      "title": "El Cairo y Giza | Destinos | Egypt By Mosta",
+      "desc": "La capital, el Nilo y las pirámides en su borde. Qué ver en El Cairo y Giza, y el tipo de viaje que les va, por Egypt By Mosta.",
+      "og_title": "El Cairo y Giza | Egypt By Mosta",
+      "og_desc": "La capital, el Nilo y las pirámides en su borde.",
+      "eyebrow": "DESTINOS · EGIPTO",
+      "h1": "El Cairo y Giza",
+      "intro": "El Cairo es donde empiezan casi todos los viajes, y te da mucho más que una escala. Las pirámides y la Esfinge están en el borde occidental de la ciudad, lo bastante cerca como para estar por la tarde en el bazar. Entre medias hay mil años de mezquitas, mercados y vida de río.",
+      "img": "/Cairo.webp",
+      "alt": "Las pirámides y la Esfinge en la meseta de Giza, El Cairo",
+      "w": 900,
+      "h": 502,
+      "what_eyebrow": "QUÉ VER",
+      "what_h2": "Lugares que merecen tu <span>tiempo</span>",
+      "cards": [
+        {"icon": "𓆣", "title": "La meseta de Giza", "text": "Las pirámides y la Esfinge, en el borde occidental de la ciudad. Ve temprano, cuando hace menos calor y hay menos gente."},
+        {"icon": "𓏏", "title": "El Gran Museo Egipcio", "text": "El nuevo hogar de la colección antigua de Egipto, en el camino hacia las pirámides."},
+        {"icon": "𓇳", "title": "El Cairo islámico y Khan el-Khalili", "text": "Calles históricas, mezquitas antiguas y un bazar que lleva siglos comerciando."},
+        {"icon": "𓆣", "title": "El parque Al-Azhar y el Cairo copto", "text": "Una colina verde con las mejores vistas del Cairo histórico, y las iglesias antiguas del Cairo copto justo debajo."}
+      ],
+      "suits_eyebrow": "A QUIÉN LE VA",
+      "suits_h2": "Una ciudad de capas",
+      "suits_p": "El Cairo le va a un primer viaje a Egipto, y le va a cualquiera que quiera historia y vida de calle el mismo día. Es ruidoso, está lleno, y premia a quien deja hueco para perderse. También es la base más fácil para excursiones a Giza, Saqqara y la antigua capital de Menfis.",
+      "tags": "primera visita · historia · mercados y comida · fotografía · energía urbana",
+      "plan_eyebrow": "PLANIFICA TU VIAJE",
+      "plan_h2": "Construyamos tu <span>Egipto</span>",
+      "plan_p": "Cuéntame cuándo quieres ir y qué quieres ver, y te ayudo a armar la ruta.",
+      "plan_button": "Pregúntame por El Cairo y Giza",
+      "back": "Todos los destinos"
+    },
+    "luxor": {
+      "title": "Luxor | Destinos | Egypt By Mosta",
+      "desc": "La antigua Tebas: templos en una orilla, tumbas en la otra. Qué ver en Luxor, y el tipo de viaje que le va, por Egypt By Mosta.",
+      "og_title": "Luxor | Egypt By Mosta",
+      "og_desc": "La antigua Tebas: templos en una orilla, tumbas en la otra.",
+      "eyebrow": "DESTINOS · EGIPTO",
+      "h1": "Luxor",
+      "intro": "Luxor es la antigua Tebas, construida a las dos orillas del Nilo, en el Alto Egipto. Casi todo lo que merece la pena ver está al aire libre y a una escala enorme, desde las columnas de Karnak hasta las tumbas excavadas en las colinas del otro lado del río.",
+      "img": "/luxor.webp",
+      "alt": "Templos antiguos junto al Nilo en Luxor",
+      "w": 1000,
+      "h": 554,
+      "what_eyebrow": "QUÉ VER",
+      "what_h2": "Lugares que merecen tu <span>tiempo</span>",
+      "cards": [
+        {"icon": "𓆣", "title": "Karnak", "text": "El mayor complejo de templos de Egipto, ampliado por un faraón tras otro durante siglos."},
+        {"icon": "𓇳", "title": "El templo de Luxor", "text": "En pleno centro, y en su mejor momento iluminado después de anochecer."},
+        {"icon": "𓆣", "title": "El Valle de los Reyes", "text": "Tumbas reales excavadas muy adentro de las colinas de la orilla oeste."},
+        {"icon": "𓏏", "title": "Deir el-Bahari", "text": "El templo en terrazas de Hatshepsut, encajado en el acantilado que mira al río."}
+      ],
+      "suits_eyebrow": "A QUIÉN LE VA",
+      "suits_h2": "Un museo al aire libre",
+      "suits_p": "Luxor le va a quien quiere los monumentos grandes y no le importa madrugar, porque la orilla oeste es mejor por la mañana y el calor sube hacia el mediodía. Es la parada natural de un crucero por el Nilo, y funciona igual de bien como base para tres o cuatro noches. Los globos suben sobre la orilla oeste al amanecer.",
+      "tags": "historia · arqueología · madrugadores · fotografía · cruceros por el Nilo",
+      "plan_eyebrow": "PLANIFICA TU VIAJE",
+      "plan_h2": "Construyamos tu <span>Egipto</span>",
+      "plan_p": "Cuéntame cuándo quieres ir y qué quieres ver, y te ayudo a armar la ruta.",
+      "plan_button": "Pregúntame por Luxor",
+      "back": "Todos los destinos"
+    },
+    "aswan": {
+      "title": "Asuán | Destinos | Egypt By Mosta",
+      "desc": "La puerta sur de Egipto, más lenta y más cálida, con cultura nubia. Qué ver en Asuán, y el tipo de viaje que le va, por Egypt By Mosta.",
+      "og_title": "Asuán | Egypt By Mosta",
+      "og_desc": "La puerta sur de Egipto, más lenta y más cálida, con cultura nubia.",
+      "eyebrow": "DESTINOS · EGIPTO",
+      "h1": "Asuán",
+      "intro": "Asuán es la puerta sur de Egipto, y va a otro ritmo que el norte. Aquí el Nilo es ancho y tranquilo, las islas son de granito, y la cultura es nubia, con su propia lengua, su música y su color.",
+      "img": "/luxor.webp",
+      "alt": "Templos y el Nilo en el sur de Egipto",
+      "w": 1000,
+      "h": 554,
+      "what_eyebrow": "QUÉ VER",
+      "what_h2": "Lugares que merecen tu <span>tiempo</span>",
+      "cards": [
+        {"icon": "𓇳", "title": "El templo de Filae", "text": "En su propia isla, al que se llega en una barca corta, y se ilumina por la noche."},
+        {"icon": "𓆣", "title": "Los pueblos nubios", "text": "Casas de colores en la orilla oeste, y una bienvenida que es la razón por la que mucha gente vuelve."},
+        {"icon": "𓆣", "title": "Una faluca al atardecer", "text": "El río está aquí en su punto más ancho y tranquilo. Navegar es todo el sentido de Asuán."},
+        {"icon": "𓏏", "title": "Abu Simbel", "text": "Los templos de Ramsés II, normalmente una excursión de un día hacia el sur por carretera o en avión."}
+      ],
+      "suits_eyebrow": "A QUIÉN LE VA",
+      "suits_h2": "El sur lento",
+      "suits_p": "Asuán le va al viaje lento: menos monumentos, tardes más largas, días de invierno templados. Es un buen lugar para terminar un crucero por el Nilo en vez de empezarlo, y un buen lugar para quedarse quieto unos días. Quien se interese por la cultura nubia debería darle más de una noche.",
+      "tags": "viaje lento · cultura nubia · sol de invierno · navegar · parejas",
+      "plan_eyebrow": "PLANIFICA TU VIAJE",
+      "plan_h2": "Construyamos tu <span>Egipto</span>",
+      "plan_p": "Cuéntame cuándo quieres ir y qué quieres ver, y te ayudo a armar la ruta.",
+      "plan_button": "Pregúntame por Asuán",
+      "back": "Todos los destinos"
+    },
+    "red-sea": {
+      "title": "El mar Rojo | Destinos | Egypt By Mosta",
+      "desc": "Desierto a un lado, coral al otro. Qué ver en la costa del mar Rojo, y el tipo de viaje que le va, por Egypt By Mosta.",
+      "og_title": "El mar Rojo | Egypt By Mosta",
+      "og_desc": "Desierto a un lado, coral al otro.",
+      "eyebrow": "DESTINOS · EGIPTO",
+      "h1": "El mar Rojo",
+      "intro": "La costa del mar Rojo es donde Egipto va a bajar el ritmo. El desierto baja hasta el agua, y debajo hay algunos de los arrecifes más claros de la región. Casi todos vienen una semana de buceo, esnórquel y sol entre otras paradas.",
+      "img": "/red-sea.webp",
+      "alt": "Agua turquesa y arrecife en la costa del mar Rojo",
+      "w": 900,
+      "h": 600,
+      "what_eyebrow": "QUÉ VER",
+      "what_h2": "Lugares que merecen tu <span>tiempo</span>",
+      "cards": [
+        {"icon": "𓇳", "title": "Los arrecifes", "text": "Coral y agua clara cerca de la orilla en muchos sitios, y por eso la gente aprende a bucear aquí."},
+        {"icon": "𓏏", "title": "Hurgada, Sharm el-Sheij y Marsa Alam", "text": "Las tres bases principales, cada una con su carácter: animada, de resorts y tranquila."},
+        {"icon": "𓆣", "title": "Ras Mohammed", "text": "Un parque marino en la punta del Sinaí, conocido por sus paredes de coral."},
+        {"icon": "𓏏", "title": "El desierto Oriental", "text": "Montañas y cañones a una o dos horas tierra adentro, casi siempre con guía."}
+      ],
+      "suits_eyebrow": "A QUIÉN LE VA",
+      "suits_h2": "Mar y desierto juntos",
+      "suits_p": "El mar Rojo les va primero a los buceadores y a los del esnórquel, luego a las familias que quieren una semana de resort, y luego a cualquiera que necesite agua templada en pleno invierno. El agua se mantiene cálida casi todo el año, y eso lo convierte en la única parte de Egipto que funciona en verano igual que en invierno.",
+      "tags": "buceo · esnórquel · familias · escapadas de playa · sol de invierno",
+      "plan_eyebrow": "PLANIFICA TU VIAJE",
+      "plan_h2": "Construyamos tu <span>Egipto</span>",
+      "plan_p": "Cuéntame cuándo quieres ir y qué quieres ver, y te ayudo a armar la ruta.",
+      "plan_button": "Pregúntame por el mar Rojo",
+      "back": "Todos los destinos"
+    },
+    "siwa": {
+      "title": "Siwa | Destinos | Egypt By Mosta",
+      "desc": "Un oasis en el desierto Occidental con cultura propia. Qué ver en Siwa, y el tipo de viaje que le va, por Egypt By Mosta.",
+      "og_title": "Siwa | Egypt By Mosta",
+      "og_desc": "Un oasis en el desierto Occidental con cultura propia.",
+      "eyebrow": "DESTINOS · EGIPTO",
+      "h1": "Siwa",
+      "intro": "Siwa está en el desierto Occidental, cerca de la frontera libia, y se siente más lejos de lo que está. Palmerales, lagos de sal y ruinas de adobe, con una cultura amazigh y una lengua que no se habla en ningún otro lugar de Egipto.",
+      "img": "",
+      "alt": "",
+      "w": 0,
+      "h": 0,
+      "what_eyebrow": "QUÉ VER",
+      "what_h2": "Lugares que merecen tu <span>tiempo</span>",
+      "cards": [
+        {"icon": "𓆣", "title": "Shali", "text": "La ciudad vieja de adobe y sal, medio derretida por la lluvia, todavía en pie en el centro de Siwa."},
+        {"icon": "𓇳", "title": "Los lagos de sal", "text": "Pozas quietas y brillantes donde uno flota en vez de nadar."},
+        {"icon": "𓆣", "title": "El Gran Mar de Arena", "text": "Dunas en el borde del oasis, casi siempre en una excursión en 4x4 con guía local."},
+        {"icon": "𓏏", "title": "Los palmerales", "text": "Siwa es conocida por sus dátiles y sus aceitunas, y las palmeras son la vida del oasis."}
+      ],
+      "suits_eyebrow": "A QUIÉN LE VA",
+      "suits_h2": "El camino largo",
+      "suits_p": "Siwa le va a quien ya ha visto el Nilo y quiere algo completamente distinto, y premia el viaje. Está lejos: las rutas habituales son un largo viaje por carretera desde El Cairo o una parada en la carretera de la costa en Marsa Matruh. Primavera y otoño son las estaciones cómodas, y los días de invierno son suaves.",
+      "tags": "fuera de ruta · desierto · cultura amazigh · ritmo lento · fotografía",
+      "plan_eyebrow": "PLANIFICA TU VIAJE",
+      "plan_h2": "Construyamos tu <span>Egipto</span>",
+      "plan_p": "Cuéntame cuándo quieres ir y qué quieres ver, y te ayudo a armar la ruta.",
+      "plan_button": "Pregúntame por Siwa",
+      "back": "Todos los destinos"
+    }
+  }
+}

@@ -1,0 +1,230 @@
+/* ============================================================
+   Egypt By Mosta — Arabic edition
+   ------------------------------------------------------------
+   Loaded only by the pages under /ar/. Two jobs:
+
+   1. Type. Arabic has no case and no letter-spacing, and its
+      script needs more leading than Latin. Amiri takes over the
+      display face for headings; Cairo stays on the body text.
+      The brand lockup keeps Playfair so the logo is the same
+      mark on every language.
+   2. Direction. The layout mirrors: header, cards, rules,
+      icons and the reading columns flip to the right.
+   ============================================================ */
+
+html[lang="ar"] {
+  --display: 'Amiri', 'Playfair Display', Georgia, 'Times New Roman', serif;
+}
+
+html[lang="ar"] body {
+  letter-spacing: 0;
+  line-height: 1.9;
+}
+
+/* Tracking is a Latin device: in Arabic it pulls the joined letters apart. */
+html[lang="ar"] .eyebrow,
+html[lang="ar"] .header nav,
+html[lang="ar"] .footer-links,
+html[lang="ar"] .gold-button,
+html[lang="ar"] .cta-follow,
+html[lang="ar"] .place-more,
+html[lang="ar"] .blog-more,
+html[lang="ar"] .post-meta,
+html[lang="ar"] .place-good,
+html[lang="ar"] .start-here-line,
+html[lang="ar"] footer,
+html[lang="ar"] footer > p:last-of-type {
+  letter-spacing: 0;
+}
+
+/* The brand lockup stays in Latin type on every language. */
+html[lang="ar"] .logo,
+html[lang="ar"] .footer-logo {
+  font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  letter-spacing: 0.11em;
+}
+
+/* Amiri is drawn smaller than Playfair at the same size, and the script
+   needs room above and below the line. */
+html[lang="ar"] h1,
+html[lang="ar"] h2,
+html[lang="ar"] h3,
+html[lang="ar"] h4 {
+  line-height: 1.42;
+}
+
+html[lang="ar"] h1 {
+  font-size: clamp(38px, 4.4vw + 22px, 64px);
+}
+
+html[lang="ar"] h2 {
+  font-size: clamp(30px, 2.6vw + 22px, 47px);
+}
+
+html[lang="ar"] .hero h1 {
+  font-size: clamp(46px, 6vw + 18px, 90px);
+  line-height: 1.28;
+}
+
+html[lang="ar"] .eyebrow {
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+html[lang="ar"] .intro,
+html[lang="ar"] .section > p:not(.eyebrow):not(.intro):not(.pillars-intro):not(.place-good):not(.post-meta):not(.start-here-line):not(.feed-status):not(.form-note),
+html[lang="ar"] .cta-panel p {
+  line-height: 1.95;
+}
+
+html[lang="ar"] .header nav {
+  font-size: 12.5px;
+}
+
+html[lang="ar"] .footer-links {
+  font-size: 11.5px;
+}
+
+html[lang="ar"] .gold-button,
+html[lang="ar"] .place-more,
+html[lang="ar"] .blog-more,
+html[lang="ar"] .cta-follow {
+  font-size: 12px;
+}
+
+html[lang="ar"] .pillar-card p,
+html[lang="ar"] .fallback-story > p:last-child,
+html[lang="ar"] .blog-card-body p:not(.post-meta) {
+  line-height: 1.8;
+}
+
+html[lang="ar"] .place-good {
+  line-height: 2.1;
+}
+
+/* ---------- Mirroring ---------- */
+
+/* The rule that opens an eyebrow sits at the start of the line, which is
+   the right-hand side here. A flex row puts it there for certain; an empty
+   inline-block gets placed by the bidi algorithm and lands on the wrong side. */
+html[lang="ar"] .eyebrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+html[lang="ar"] .eyebrow::before {
+  flex: 0 0 auto;
+  margin: 0;
+}
+
+html[lang="ar"] .hero .eyebrow,
+html[lang="ar"] .fallback-story .eyebrow {
+  justify-content: flex-start;
+}
+
+html[lang="ar"] .brand-eye {
+  margin-right: 0;
+  margin-left: 10px;
+}
+
+html[lang="ar"] .footer-logo .brand-eye {
+  margin-right: 0;
+  margin-left: 8px;
+}
+
+/* The underline grows out of the start of the word. */
+html[lang="ar"] .header nav a::after {
+  transform-origin: right;
+}
+
+html[lang="ar"] .gold-button .icon {
+  margin-right: 0;
+  margin-left: 2px;
+}
+
+html[lang="ar"] .pillar-card:has(img) > .pillar-icon {
+  left: auto;
+  right: 12px;
+}
+
+/* Blocks that were left-aligned read from the right instead. */
+html[lang="ar"] .hero-content,
+html[lang="ar"] .pillar-card:has(img),
+html[lang="ar"] .photo-grid,
+html[lang="ar"] .blog-grid,
+html[lang="ar"] .travel-destinations,
+html[lang="ar"] .instagram-caption,
+html[lang="ar"] .section:has(> h2 + p) > p:not(.eyebrow):not(.place-good):not(.post-meta) {
+  text-align: right;
+}
+
+/* The hero photo is lit from the left and the scrim is heaviest there,
+   under the words. Mirror it so the words keep their dark backing. */
+@media (min-width: 701px) {
+  html[lang="ar"] .hero-photo {
+    background-image:
+      linear-gradient(270deg, rgba(9, 9, 9, 0.9) 0%, rgba(9, 9, 9, 0.62) 46%, rgba(9, 9, 9, 0.34) 100%),
+      url("egypt-background.webp") !important;
+    background-image:
+      linear-gradient(270deg, rgba(9, 9, 9, 0.9) 0%, rgba(9, 9, 9, 0.62) 46%, rgba(9, 9, 9, 0.34) 100%),
+      -webkit-image-set(url("egypt-background-1400.webp") 1x, url("egypt-background.webp") 2x) !important;
+    background-image:
+      linear-gradient(270deg, rgba(9, 9, 9, 0.9) 0%, rgba(9, 9, 9, 0.62) 46%, rgba(9, 9, 9, 0.34) 100%),
+      image-set(url("egypt-background-1400.webp") 1x, url("egypt-background.webp") 2x) !important;
+  }
+}
+
+/* Keep the floating button on the same corner the mirror puts it in. */
+html[lang="ar"] .floating-whatsapp {
+  right: auto;
+  left: 22px;
+}
+
+/* The strip mirrors with the rest of the header. */
+html[lang="ar"] .lang-switch {
+  justify-content: flex-start;
+}
+
+html[lang="ar"] .footer-lang {
+  justify-content: center;
+}
+
+@media (max-width: 1080px) {
+  html[lang="ar"] .header nav {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 700px) {
+  html[lang="ar"] .header nav {
+    mask-image: linear-gradient(270deg, #000 0, #000 92%, transparent 100%);
+    -webkit-mask-image: linear-gradient(270deg, #000 0, #000 92%, transparent 100%);
+  }
+
+  html[lang="ar"] .brand-eye {
+    margin-left: 8px;
+  }
+
+  html[lang="ar"] .floating-whatsapp {
+    left: 16px;
+  }
+
+  html[lang="ar"] h1 {
+    font-size: clamp(32px, 8.6vw, 44px);
+  }
+
+  html[lang="ar"] h2 {
+    font-size: clamp(26px, 6.6vw, 34px);
+  }
+
+  html[lang="ar"] .hero h1 {
+    font-size: clamp(38px, 11vw, 48px);
+    line-height: 1.24;
+  }
+
+  html[lang="ar"] .eyebrow {
+    font-size: 11px;
+  }
+}

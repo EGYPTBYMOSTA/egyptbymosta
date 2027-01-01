@@ -2016,3 +2016,65 @@ footer > p:last-of-type {
 .section:has(> h2 + p) > p:last-child {
   margin-bottom: 0;
 }
+
+/* ---------- Language switcher ---------- */
+/* A slim strip above the main header row. The row below it is already full
+   at every width, so the codes get their own line instead of squeezing the
+   nav: EN | AR | ES | FR, the current one in gold. */
+
+.lang-switch {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  order: -1;
+  flex: 0 0 100%;
+  direction: ltr;
+  padding: 8px 0 0;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  line-height: 1;
+}
+
+.lang-switch a {
+  color: rgba(245, 240, 231, 0.5);
+  padding: 3px 8px;
+  transition: color 0.3s var(--ease);
+}
+
+.lang-switch a + a {
+  border-left: 1px solid rgba(212, 175, 99, 0.26);
+}
+
+.lang-switch a:hover,
+.lang-switch a:focus-visible {
+  color: var(--gold);
+}
+
+.lang-switch a[aria-current="true"] {
+  color: var(--gold);
+}
+
+/* In the footer the switcher sits with the logo and the page links. */
+.footer-lang {
+  order: 0;
+  flex: 0 0 auto;
+  justify-content: center;
+  padding-top: 2px;
+}
+
+.footer-lang a {
+  padding: 4px 7px;
+}
+
+@media (max-width: 700px) {
+  .lang-switch {
+    justify-content: center;
+    padding-top: 6px;
+  }
+
+  .lang-switch a {
+    padding: 3px 7px;
+    font-size: 9.5px;
+  }
+}
