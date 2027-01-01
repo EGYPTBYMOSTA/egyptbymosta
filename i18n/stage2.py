@@ -32,6 +32,7 @@ ROOT = build.ROOT
 STAGE2 = HERE / "stage2"
 
 POSTS = [
+    "siwa-place-by-place",
     "seven-days-in-egypt",
     "when-to-come-to-egypt",
     "what-to-eat-in-egypt",

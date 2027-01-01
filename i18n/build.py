@@ -600,6 +600,7 @@ DEST_CARD_HREF = {
     "luxor": ["/blog/luxor-in-two-days"] * 4,
     "aswan": ["/blog/aswan-and-abu-simbel"] * 4,
     "red-sea": ["/blog/red-sea-without-diving"] * 4,
+    "siwa": ["/blog/siwa-place-by-place"] * 4,
 }
 
 
