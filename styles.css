@@ -2218,3 +2218,15 @@ article.pillar-card:focus-visible {
   justify-content: center;
   margin-top: 28px;
 }
+
+/* Marks in the hidden-places grid are drawn, not typed: the hieroglyph
+   characters fall back to geometric shapes in some fonts and repeat.
+   Each card carries its own inline SVG, so the per-card background marks
+   used elsewhere must be switched off here. */
+.gems-grid .pillar-icon {
+  background-image: none !important;
+  color: #D4AF63 !important;
+}
+.gems-grid .pillar-icon svg {
+  display: block;
+}
