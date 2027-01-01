@@ -177,7 +177,10 @@ def apply(lang, en_html, url_path, tr):
     out = re.sub(r"\x00(\d+)\x00", lambda m: parked[int(m.group(1))], out)
 
     if lang:
+        # menu first: it drops the links this language has no page for, then
+        # the links that stay get pointed at their translated copy.
         out = drop_untranslated(lang, out, tr)
+        out = localize_body_links(lang, out)
         out = with_menu(lang, out, url_path)
 
     for pat, wrap in (
@@ -219,6 +222,35 @@ FOOTER_NAV = re.compile(r'(<nav class="footer-links"[^>]*>.*?</nav>)', re.S)
 HEADER_BLOCK = re.compile(r"<header\b.*?</header>", re.S)
 FOOTER_LINKS = re.compile(r'<nav class="footer-links"[^>]*>.*?</nav>', re.S)
 SITE_LINK = re.compile(r'\s*<a\b[^>]*href="(/[^"]*)"[^>]*>.*?</a>', re.S)
+
+
+BODY_HREF = re.compile(r'href="(/[^"]*)"')
+
+
+def body_href(lang, path):
+    """Where a body link should point on a translated page.
+
+    A link to a page this language has goes to the translated copy. A link to
+    a page it does not have stays as it is, so the reader still reaches it."""
+    base = path.split("#")[0].split("?")[0]
+    if not base.startswith("/") or base.startswith(f"/{lang}/"):
+        return path
+    if base == "/":
+        return f"/{lang}/"
+    rel = base.strip("/")
+    if base in build.BUILT:
+        return build.localized_href(lang, base)
+    if (ROOT / lang / (rel + ".html")).exists():
+        return f"/{lang}/{rel}"
+    if (ROOT / lang / rel / "index.html").exists():
+        return f"/{lang}/{rel}/"
+    return path
+
+
+def localize_body_links(lang, out):
+    def repl(m):
+        return f'href="{body_href(lang, m.group(1))}"'
+    return BODY_HREF.sub(repl, out)
 
 
 NEEDS_TRANSLATION = re.compile(r'\n?[ \t]*<section[^>]*data-en="([^"]*)"[^>]*>.*?</section>', re.S)
