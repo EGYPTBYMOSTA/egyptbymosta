@@ -2253,6 +2253,11 @@ article.pillar-card:focus-visible {
   display: none;
 }
 
+/* .pillar-card sets display:flex, which would otherwise beat the hidden attribute. */
+.gems-grid .pillar-card[hidden] {
+  display: none;
+}
+
 .gems-filter-all {
   color: var(--cream);
   text-decoration: none;

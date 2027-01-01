@@ -593,15 +593,37 @@ def destinations_main(lang, data):
     </section>"""
 
 
+# Each card on a destination page opens the article that covers that place.
+DEST_CARD_HREF = {
+    "cairo": ["/blog/seven-days-in-egypt", "/blog/seven-days-in-egypt",
+              "/blog/khan-el-khalili", "/blog/al-azhar-park"],
+    "luxor": ["/blog/luxor-in-two-days"] * 4,
+    "aswan": ["/blog/aswan-and-abu-simbel"] * 4,
+    "red-sea": ["/blog/red-sea-without-diving"] * 4,
+}
+
+
 def destination_main(lang, data, key):
     p = data["pages"][key]
-    cards = "\n".join(
-        f"""      <article class="pillar-card">
-        <span class="pillar-icon">{c["icon"]}</span>
+    hrefs = DEST_CARD_HREF.get(key, [])
+    blocks = []
+    for i, c in enumerate(p["cards"]):
+        inner = f"""        <span class="pillar-icon">{c["icon"]}</span>
         <h3>{c["title"]}</h3>
-        <p>{c["text"]}</p>
-      </article>""" for c in p["cards"]
-    )
+        <p>{c["text"]}</p>"""
+        if i < len(hrefs):
+            blocks.append(
+                f"""      <a class="pillar-card" href="{localized_href(lang, hrefs[i])}">
+{inner}
+      </a>"""
+            )
+        else:
+            blocks.append(
+                f"""      <article class="pillar-card">
+{inner}
+      </article>"""
+            )
+    cards = "\n".join(blocks)
     photo = ""
     if p.get("img"):
         photo = f"""
