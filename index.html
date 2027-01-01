@@ -417,6 +417,42 @@
           <a class="gold-button" href="https://wa.me/201004280294?text=Hello%20Mostafa%2C%20I%20am%20interested%20in%20Egypt%20travel%20experiences." target="_blank" rel="noopener noreferrer">Message me on WhatsApp</a>
           <a class="cta-follow" href="https://www.instagram.com/egyptbymosta" target="_blank" rel="noopener noreferrer">Follow on Instagram</a>
         </div>
+
+      <form id="trip-form" class="trip-form trip-form-compact" novalidate>
+        <div class="trip-row">
+          <label for="trip-from">Arrive
+            <input type="date" id="trip-from" name="trip-from">
+          </label>
+          <label for="trip-to">Leave
+            <input type="date" id="trip-to" name="trip-to">
+          </label>
+        </div>
+        <div class="trip-row">
+          <label for="trip-people">People
+            <input type="number" id="trip-people" name="trip-people" min="1" max="30" step="1" value="2" inputmode="numeric">
+          </label>
+          <label for="trip-budget">Budget per person
+            <select id="trip-budget" name="trip-budget">
+              <option value="Under $500 per person">Under $500</option>
+              <option value="$500-1,000 per person" selected>$500-1,000</option>
+              <option value="$1,000-2,000 per person">$1,000-2,000</option>
+              <option value="$2,000+ per person">$2,000+</option>
+              <option value="Not sure yet">Not sure yet</option>
+            </select>
+          </label>
+        </div>
+        <fieldset class="trip-interests">
+          <legend>What you want to see</legend>
+          <label><input type="checkbox" name="trip-interest" value="History and monuments"> History and monuments</label>
+          <label><input type="checkbox" name="trip-interest" value="Nile cruise"> Nile cruise</label>
+          <label><input type="checkbox" name="trip-interest" value="Red Sea and beaches"> Red Sea and beaches</label>
+          <label><input type="checkbox" name="trip-interest" value="Desert"> Desert</label>
+          <label><input type="checkbox" name="trip-interest" value="Food"> Food</label>
+          <label><input type="checkbox" name="trip-interest" value="Culture and markets"> Culture and markets</label>
+        </fieldset>
+        <button type="submit" class="gold-button">Send it on WhatsApp</button>
+      </form>
+      <p id="trip-status" class="form-status" role="status" aria-live="polite"></p>
       </div>
     </section>
   </main>

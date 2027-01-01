@@ -2282,3 +2282,114 @@ article.pillar-card:focus-visible {
   color: var(--muted);
   text-align: center;
 }
+
+/* ---- Trip request form ------------------------------------------------ */
+
+.trip-section .form-intro {
+  max-width: 46ch;
+  margin: 0 auto var(--sp-5);
+  color: var(--muted, #b9b2a6);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.trip-form {
+  display: grid;
+  gap: 18px;
+  max-width: 560px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.trip-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.trip-form label,
+.trip-interests legend {
+  display: grid;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(245, 240, 231, 0.66);
+}
+
+.trip-form input[type="date"],
+.trip-form input[type="number"],
+.trip-form select {
+  width: 100%;
+  padding: 13px 14px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  color: var(--cream);
+  font: inherit;
+  font-size: 0.95rem;
+  letter-spacing: normal;
+  text-transform: none;
+  color-scheme: dark;
+}
+
+.trip-form input:focus,
+.trip-form select:focus {
+  outline: none;
+  border-color: var(--gold);
+}
+
+.trip-interests {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.trip-interests legend {
+  width: 100%;
+  margin-bottom: 4px;
+  padding: 0;
+}
+
+.trip-interests label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: normal;
+  text-transform: none;
+  color: rgba(245, 240, 231, 0.86);
+}
+
+.trip-interests input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--gold);
+}
+
+.trip-form .gold-button {
+  justify-self: start;
+  margin-top: 4px;
+}
+
+.trip-form-compact {
+  margin-top: 26px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+  max-width: 100%;
+}
+
+.trip-form-compact .gold-button {
+  justify-self: center;
+}
+
+@media (max-width: 560px) {
+  .trip-row {
+    grid-template-columns: 1fr;
+  }
+}

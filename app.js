@@ -194,3 +194,71 @@ async function loadInstagramFeed() {
 }
 
 loadInstagramFeed();
+
+/* ---- WhatsApp forms -------------------------------------------------------
+   Neither form has a server behind it. Both build the message here and open
+   WhatsApp with it written out, so the visitor still chooses to send it.
+   The message itself is in English, because it is going to Mosta. */
+
+const MOSTA_WHATSAPP = "201004280294";
+
+function openWhatsApp(text) {
+  const url = "https://wa.me/" + MOSTA_WHATSAPP + "?text=" + encodeURIComponent(text);
+  const win = window.open(url, "_blank", "noopener");
+  if (!win) window.location.href = url;
+}
+
+function prettyDate(value) {
+  if (!value) return "";
+  const d = new Date(value + "T12:00:00");
+  if (isNaN(d)) return value;
+  return d.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+}
+
+const tripForm = document.getElementById("trip-form");
+if (tripForm) {
+  tripForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+    const from = prettyDate(tripForm.querySelector("#trip-from").value);
+    const to = prettyDate(tripForm.querySelector("#trip-to").value);
+    const people = (tripForm.querySelector("#trip-people").value || "").trim();
+    const budgetField = tripForm.querySelector("#trip-budget");
+    const budget = budgetField.options[budgetField.selectedIndex].value;
+    const interests = Array.from(tripForm.querySelectorAll('input[name="trip-interest"]:checked')).map(function (box) { return box.value; });
+
+    let dates = "flexible";
+    if (from && to) dates = from + " to " + to;
+    else if (from) dates = "from " + from;
+    else if (to) dates = "until " + to;
+
+    const lines = [
+      "Hello Mostafa, I would like help planning a trip to Egypt.",
+      "Dates: " + dates,
+      "People: " + (people || "not sure yet"),
+      "Budget per person: " + budget,
+      "Interests: " + (interests.length ? interests.join(", ") : "still deciding")
+    ];
+    openWhatsApp(lines.join("\n"));
+    const status = document.getElementById("trip-status");
+    if (status) status.textContent = "WhatsApp is opening with your answers written in. Press send there.";
+  });
+}
+
+const contactForm = document.getElementById("contact-form");
+if (contactForm) {
+  contactForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+    const name = (contactForm.querySelector("#contact-name").value || "").trim();
+    const email = (contactForm.querySelector("#contact-email").value || "").trim();
+    const message = (contactForm.querySelector("#contact-message").value || "").trim();
+    const lines = [
+      "Hello Mostafa, my name is " + (name || "-") + ".",
+      email ? "My email is " + email + "." : "",
+      "",
+      message
+    ].filter(function (line, index) { return line !== "" || index === 2; });
+    openWhatsApp(lines.join("\n"));
+    const status = document.getElementById("form-status");
+    if (status) status.textContent = "WhatsApp is opening with your message written in. Press send there.";
+  });
+}

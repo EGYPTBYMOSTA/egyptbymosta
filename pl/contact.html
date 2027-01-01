@@ -182,6 +182,62 @@
 
 </div>
 
+    <div class="contact-form-section trip-section">
+
+      <p class="eyebrow">PLAN YOUR TRIP</p>
+      <h2>Tell me the <span>basics</span></h2>
+      <p class="form-intro">Four answers are enough for me to come back with a route and a price. It opens WhatsApp with the message written, and you decide whether to send it.</p>
+
+      <form id="trip-form" class="trip-form" novalidate>
+
+        <div class="trip-row">
+          <label for="trip-from">Arrive
+            <input type="date" id="trip-from" name="trip-from">
+          </label>
+          <label for="trip-to">Leave
+            <input type="date" id="trip-to" name="trip-to">
+          </label>
+        </div>
+
+        <div class="trip-row">
+          <label for="trip-people">People
+            <input type="number" id="trip-people" name="trip-people" min="1" max="30" step="1" value="2" inputmode="numeric">
+          </label>
+          <label for="trip-budget">Budget per person
+            <select id="trip-budget" name="trip-budget">
+              <option value="Under $500 per person">Under $500</option>
+              <option value="$500-1,000 per person" selected>$500-1,000</option>
+              <option value="$1,000-2,000 per person">$1,000-2,000</option>
+              <option value="$2,000+ per person">$2,000+</option>
+              <option value="Not sure yet">Not sure yet</option>
+            </select>
+          </label>
+        </div>
+
+        <fieldset class="trip-interests">
+          <legend>What you want to see</legend>
+          <label><input type="checkbox" name="trip-interest" value="History and monuments"> History and monuments</label>
+          <label><input type="checkbox" name="trip-interest" value="Nile cruise"> Nile cruise</label>
+          <label><input type="checkbox" name="trip-interest" value="Red Sea and beaches"> Red Sea and beaches</label>
+          <label><input type="checkbox" name="trip-interest" value="Desert"> Desert</label>
+          <label><input type="checkbox" name="trip-interest" value="Food"> Food</label>
+          <label><input type="checkbox" name="trip-interest" value="Culture and markets"> Culture and markets</label>
+        </fieldset>
+
+        <button type="submit" class="gold-button">Send it on WhatsApp</button>
+      </form>
+
+      <p id="trip-status" class="form-status" role="status" aria-live="polite"></p>
+
+      <noscript>
+        <p class="form-note">
+          JavaScript is off, so the form cannot open WhatsApp with your answers.
+          Message Mosta on <a href="https://wa.me/201004280294">WhatsApp</a> and tell him the dates, how many of you, your budget and what you want to see.
+        </p>
+      </noscript>
+
+    </div>
+
     <div class="contact-form-section">
 
       <p class="eyebrow">NAPISZ WIADOMOŚĆ</p>
