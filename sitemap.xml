@@ -283,12 +283,12 @@
   <url>
     <loc>https://egyptbymosta.pages.dev/travel</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/travel"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/travel"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/travel"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/travel"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/travel"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/fr/travel"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/travel"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/travel"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/pt/travel"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/it/travel"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/travel"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/travel"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/travel"/>
@@ -921,6 +921,26 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://egyptbymosta.pages.dev/ar/travel</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/travel"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/travel"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/fr/travel"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/pt/travel"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/it/travel"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/travel"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://egyptbymosta.pages.dev/es/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/"/>
@@ -1201,6 +1221,26 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://egyptbymosta.pages.dev/es/travel</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/travel"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/travel"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/fr/travel"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/pt/travel"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/it/travel"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/travel"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://egyptbymosta.pages.dev/fr/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/"/>
@@ -1477,6 +1517,26 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/nl/hidden-gems"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/he/hidden-gems"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://egyptbymosta.pages.dev/fr/travel</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/travel"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/travel"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/fr/travel"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/pt/travel"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/it/travel"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/travel"/>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2041,6 +2101,26 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://egyptbymosta.pages.dev/pt/travel</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/travel"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/travel"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/fr/travel"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/pt/travel"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/it/travel"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/travel"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://egyptbymosta.pages.dev/it/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/"/>
@@ -2317,6 +2397,26 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/nl/hidden-gems"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/he/hidden-gems"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/hidden-gems"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://egyptbymosta.pages.dev/it/travel</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/travel"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/travel"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/fr/travel"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/pt/travel"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/it/travel"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/travel"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/travel"/>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
