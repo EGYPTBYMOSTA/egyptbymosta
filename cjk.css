@@ -1,0 +1,92 @@
+/* ============================================================
+   Egypt By Mosta — Chinese and Japanese editions
+   ------------------------------------------------------------
+   Loaded only by the pages under /zh/ and /ja/. The display face has no CJK
+   glyphs, so a Noto Serif takes over for headings and a Noto Sans for text,
+   with Cairo and Playfair kept behind them for the Latin runs (the brand
+   lockup stays Playfair on every language). CJK needs more leading and less
+   tracking than Latin.
+   ============================================================ */
+
+html[lang="zh-Hans"] {
+  --display: 'Noto Serif SC', 'Playfair Display', Georgia, serif;
+  --body: 'Noto Sans SC', 'Cairo', system-ui, sans-serif;
+}
+
+html[lang="ja"] {
+  --display: 'Noto Serif JP', 'Playfair Display', Georgia, serif;
+  --body: 'Noto Sans JP', 'Cairo', system-ui, sans-serif;
+}
+
+html[lang="zh-Hans"] body,
+html[lang="ja"] body {
+  line-height: 1.95;
+  letter-spacing: 0.01em;
+}
+
+html[lang="zh-Hans"] h1,
+html[lang="zh-Hans"] h2,
+html[lang="zh-Hans"] h3,
+html[lang="ja"] h1,
+html[lang="ja"] h2,
+html[lang="ja"] h3 {
+  line-height: 1.45;
+  letter-spacing: 0.02em;
+}
+
+html[lang="zh-Hans"] .hero h1,
+html[lang="ja"] .hero h1 {
+  line-height: 1.3;
+  letter-spacing: 0.01em;
+}
+
+/* The brand lockup stays in Latin type on every language. */
+html[lang="zh-Hans"] .logo,
+html[lang="zh-Hans"] .footer-logo,
+html[lang="ja"] .logo,
+html[lang="ja"] .footer-logo {
+  font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  letter-spacing: 0.11em;
+}
+
+html[lang="zh-Hans"] .eyebrow,
+html[lang="ja"] .eyebrow {
+  letter-spacing: 0.16em;
+  line-height: 1.6;
+}
+
+html[lang="zh-Hans"] .gold-button,
+html[lang="zh-Hans"] .place-more,
+html[lang="zh-Hans"] .blog-more,
+html[lang="zh-Hans"] .cta-follow,
+html[lang="ja"] .gold-button,
+html[lang="ja"] .place-more,
+html[lang="ja"] .blog-more,
+html[lang="ja"] .cta-follow {
+  letter-spacing: 0.12em;
+}
+
+html[lang="zh-Hans"] .intro,
+html[lang="zh-Hans"] .section > p:not(.eyebrow):not(.intro):not(.pillars-intro):not(.place-good):not(.post-meta):not(.start-here-line):not(.feed-status):not(.form-note),
+html[lang="ja"] .intro,
+html[lang="ja"] .section > p:not(.eyebrow):not(.intro):not(.pillars-intro):not(.place-good):not(.post-meta):not(.start-here-line):not(.feed-status):not(.form-note) {
+  line-height: 2.05;
+}
+
+html[lang="zh-Hans"] .place-good,
+html[lang="ja"] .place-good {
+  letter-spacing: 0.08em;
+  line-height: 2.1;
+}
+
+@media (max-width: 700px) {
+  html[lang="zh-Hans"] h1,
+  html[lang="ja"] h1 {
+    font-size: clamp(28px, 7.6vw, 38px);
+  }
+
+  html[lang="zh-Hans"] h2,
+  html[lang="ja"] h2 {
+    font-size: clamp(23px, 6vw, 30px);
+  }
+}

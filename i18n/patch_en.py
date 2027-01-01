@@ -47,30 +47,37 @@ def patch(rel):
     en_path = EN_PATH[rel]
     changed = []
 
-    if 'hreflang="ar"' not in html:
-        m = re.search(r'(\s*<link rel="canonical" href="[^"]+">)', html)
-        if not m:
-            raise SystemExit(f"no canonical in {rel}")
-        html = html.replace(m.group(1), m.group(1) + "\n" + build.alternates(en_path), 1)
+    # Rebuild the hreflang block from scratch so a new language reaches pages
+    # that were patched by an earlier run.
+    old_alt = re.compile(r'\n[ \t]*<link rel="alternate" hreflang="[^"]+"[^>]*>')
+    before = html
+    html = old_alt.sub("", html)
+    m = re.search(r'(\s*<link rel="canonical" href="[^"]+">)', html)
+    if not m:
+        raise SystemExit(f"no canonical in {rel}")
+    html = html.replace(m.group(1), m.group(1) + "\n" + build.alternates(en_path), 1)
+    if html != before:
         changed.append("hreflang")
 
-    if 'class="lang-menu' not in html:
-        html = html.replace(
-            "</header>",
-            "  " + build.lang_menu("en", en_path) + "\n</header>",
-            1,
-        )
-        changed.append("header switch")
+    # Same for the two switchers: drop the old menu, insert the current one.
+    old_menu = re.compile(r'[ \t]*<details class="lang-menu[^"]*">.*?</details>\n?', re.S)
+    html = old_menu.sub("", html)
+    html = html.replace(
+        "</header>",
+        "  " + build.lang_menu("en", en_path) + "\n</header>",
+        1,
+    )
+    changed.append("header switch")
 
-        m = FOOTER_NAV.search(html)
-        if not m:
-            raise SystemExit(f"no footer links in {rel}")
-        html = html.replace(
-            m.group(1),
-            m.group(1) + "\n      " + build.lang_menu("en", en_path, "lang-menu footer-lang"),
-            1,
-        )
-        changed.append("footer switch")
+    m = FOOTER_NAV.search(html)
+    if not m:
+        raise SystemExit(f"no footer links in {rel}")
+    html = html.replace(
+        m.group(1),
+        m.group(1) + "\n      " + build.lang_menu("en", en_path, "lang-menu footer-lang"),
+        1,
+    )
+    changed.append("footer switch")
 
     if changed:
         path.write_text(html, encoding="utf-8")

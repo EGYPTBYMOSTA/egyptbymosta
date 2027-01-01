@@ -25,8 +25,8 @@ NS = 'xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://ww
 
 def alternates(en_path, indent="    "):
     out = []
-    for code in build.LANGS:
-        out.append(f'{indent}<xhtml:link rel="alternate" hreflang="{code}" href="{build.canonical(code, en_path)}"/>')
+    for entry_ in build.LANGS:
+        out.append(f'{indent}<xhtml:link rel="alternate" hreflang="{entry_["code"]}" href="{build.canonical(entry_["dir"], en_path)}"/>')
     out.append(f'{indent}<xhtml:link rel="alternate" hreflang="x-default" href="{build.canonical("en", en_path)}"/>')
     return "\n".join(out)
 
@@ -72,7 +72,7 @@ def main():
                 "  </url>"
             )
 
-    for code in ("ar", "es", "fr"):
+    for code in build.TRANSLATED:
         for key, en_path, _ in build.PAGES:
             priority = "0.9" if key == "home" else "0.7"
             blocks.append(entry(build.canonical(code, en_path), en_path, priority))

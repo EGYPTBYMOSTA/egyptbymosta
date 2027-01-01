@@ -19,7 +19,19 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "i18n" / "content"
 SITE = "https://egyptbymosta.pages.dev"
 
-LANGS = ["en", "ar", "es", "fr"]
+LANGS = [
+    {"dir": "",   "code": "en",      "lang": "en",      "name": "English",   "locale": "en_US", "dir_attr": ""},
+    {"dir": "ar", "code": "ar",      "lang": "ar",      "name": "العربية",   "locale": "ar_EG", "dir_attr": "rtl"},
+    {"dir": "es", "code": "es",      "lang": "es",      "name": "Español",   "locale": "es_ES", "dir_attr": ""},
+    {"dir": "fr", "code": "fr",      "lang": "fr",      "name": "Français",  "locale": "fr_FR", "dir_attr": ""},
+    {"dir": "pl", "code": "pl",      "lang": "pl",      "name": "Polski",    "locale": "pl_PL", "dir_attr": ""},
+    {"dir": "pt", "code": "pt-BR",   "lang": "pt-BR",   "name": "Português", "locale": "pt_BR", "dir_attr": ""},
+    {"dir": "it", "code": "it",      "lang": "it",      "name": "Italiano",  "locale": "it_IT", "dir_attr": ""},
+    {"dir": "zh", "code": "zh-Hans", "lang": "zh-Hans", "name": "中文",       "locale": "zh_CN", "dir_attr": ""},
+    {"dir": "ja", "code": "ja",      "lang": "ja",      "name": "日本語",     "locale": "ja_JP", "dir_attr": ""},
+]
+BY_DIR = {entry["dir"]: entry for entry in LANGS}
+TRANSLATED = [entry["dir"] for entry in LANGS if entry["dir"]]
 
 # key, English url, output path relative to the language root
 PAGES = [
@@ -79,6 +91,14 @@ EYE_ICON = (
 
 FONTS_LATIN = ("family=Cairo:wght@400;500;600;700;800"
                "&family=Playfair+Display:wght@500;600;700")
+FONTS_ZH = ("family=Noto+Sans+SC:wght@400;500;700"
+            "&family=Noto+Serif+SC:wght@500;600;700"
+            "&family=Cairo:wght@400;500;600;700;800"
+            "&family=Playfair+Display:wght@500;600;700")
+FONTS_JA = ("family=Noto+Sans+JP:wght@400;500;700"
+            "&family=Noto+Serif+JP:wght@500;600;700"
+            "&family=Cairo:wght@400;500;600;700;800"
+            "&family=Playfair+Display:wght@500;600;700")
 FONTS_ARABIC = ("family=Amiri:wght@400;700"
                 "&family=Cairo:wght@400;500;600;700;800"
                 "&family=Playfair+Display:wght@500;600;700")
@@ -90,49 +110,48 @@ def load(lang):
 
 
 def localized_href(lang, en_path):
-    """Address of an English path in `lang`, or the English one if not built yet."""
-    if lang == "en":
+    """Address of an English path in the language `lang` (a directory code)."""
+    if lang == "":
         return en_path
     if en_path == "/":
         return f"/{lang}/"
     if en_path in BUILT:
-        return f"/{lang}{en_path}" + ("/" if en_path in ("/destinations",) else "")
+        return f"/{lang}{en_path}" + ("/" if en_path == "/destinations" else "")
     return en_path
 
 
 def canonical(lang, en_path):
-    if lang == "en":
-        return SITE + en_path + ("/" if en_path == "/destinations" else "")
     return SITE + localized_href(lang, en_path)
 
 
 def alternates(en_path):
     out = []
-    for code in LANGS:
-        out.append(f'  <link rel="alternate" hreflang="{code}" href="{canonical(code, en_path)}">')
-    out.append(f'  <link rel="alternate" hreflang="x-default" href="{canonical("en", en_path)}">')
+    for entry in LANGS:
+        out.append(f'  <link rel="alternate" hreflang="{entry["code"]}" href="{canonical(entry["dir"], en_path)}">')
+    out.append(f'  <link rel="alternate" hreflang="x-default" href="{canonical("", en_path)}">')
     return "\n".join(out)
 
 
 def lang_menu(lang, en_path, cls="lang-menu"):
-    """Globe + current language, opening the four. Native <details>: it works
-    without JavaScript, opens with Enter or Space and is tabbable throughout."""
-    names = {"en": "English", "ar": "العربية", "es": "Español", "fr": "Français"}
+    """Globe + current language, opening every language. Native <details>: it
+    works without JavaScript, opens with Enter or Space and is tabbable."""
+    current_entry = BY_DIR.get(lang, BY_DIR[""])
     items = []
-    for code in LANGS:
+    for entry in LANGS:
+        code = entry["dir"]
         if en_path in BUILT:
             href = localized_href(code, en_path)
         else:
-            href = en_path if code == "en" else f"/{code}/"
+            href = en_path if code == "" else f"/{code}/"
         current = ' aria-current="true"' if code == lang else ""
         items.append(
-            f'      <li><a href="{href}" hreflang="{code}" lang="{code}"{current}>{names[code]}</a></li>'
+            f'      <li><a href="{href}" hreflang="{entry["code"]}" lang="{entry["lang"]}"{current}>{entry["name"]}</a></li>'
         )
     return f"""<details class="{cls}">
-  <summary aria-label="{names[lang]}">
+  <summary aria-label="{current_entry["name"]}">
     <svg class="icon lang-menu-globe" viewBox="0 0 24 24" width="1em" height="1em" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.8 3.4 2.8 14.6 0 18"/><path d="M12 3c-2.8 3.4-2.8 14.6 0 18"/></svg>
-    <span class="lang-menu-current">{names[lang]}</span>
-    <span class="lang-menu-code">{lang.upper()}</span>
+    <span class="lang-menu-current">{current_entry["name"]}</span>
+    <span class="lang-menu-code">{entry["code"].split("-")[0].upper() if False else current_entry["code"].split("-")[0].upper()}</span>
   </summary>
   <ul class="lang-menu-list">
 {chr(10).join(items)}
@@ -142,14 +161,19 @@ def lang_menu(lang, en_path, cls="lang-menu"):
 
 def head(lang, data, page_key, en_path, body_class=""):
     p = data["pages"][page_key]
-    fonts = FONTS_ARABIC if lang == "ar" else FONTS_LATIN
+    entry = BY_DIR[lang]
+    fonts = {"ar": FONTS_ARABIC, "zh": FONTS_ZH, "ja": FONTS_JA}.get(lang, FONTS_LATIN)
     font_url = f"https://fonts.googleapis.com/css2?{fonts}&display=swap"
-    html_lang = lang
-    dir_attr = ' dir="rtl"' if data["dir"] == "rtl" else ""
-    ar_css = '\n  <link rel="stylesheet" href="/ar.css">' if lang == "ar" else ""
+    html_lang = entry["lang"]
+    dir_attr = ' dir="rtl"' if entry["dir_attr"] == "rtl" else ""
+    extra = ""
+    if lang == "ar":
+        extra = '\n  <link rel="stylesheet" href="/ar.css">'
+    elif lang in ("zh", "ja"):
+        extra = '\n  <link rel="stylesheet" href="/cjk.css">' 
     og_alts = "\n".join(
-        f'  <meta property="og:locale:alternate" content="{d["og_locale"]}">'
-        for code, d in ALL_DATA.items() if code != lang
+        f'  <meta property="og:locale:alternate" content="{BY_DIR[code]["locale"]}">'
+        for code in TRANSLATED if code != lang
     )
     preloads = ""
     if page_key in ("home", "destinations"):
@@ -191,12 +215,12 @@ def head(lang, data, page_key, en_path, body_class=""):
   <link rel="preload" as="style" href="{font_url}" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="{font_url}"></noscript>
 
-  <link rel="stylesheet" href="/styles.css">{ar_css}
+  <link rel="stylesheet" href="/styles.css">{extra}
 
   <!-- Facebook, WhatsApp and X link previews -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Egypt By Mosta">
-  <meta property="og:locale" content="{data["og_locale"]}">
+  <meta property="og:locale" content="{entry["locale"]}">
 {og_alts}
   <meta property="og:title" content="{p["og_title"]}">
   <meta property="og:description" content="{p["og_desc"]}">
@@ -586,7 +610,7 @@ def footer(lang, data, en_path):
   </footer>"""
 
 
-ALL_DATA = {code: load(code) for code in ("ar", "es", "fr")}
+ALL_DATA = {code: load(code) for code in TRANSLATED}
 
 
 def main_build():
