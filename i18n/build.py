@@ -355,6 +355,22 @@ def main(lang, data, page_key, en_path):
     return f"  <main>\n{body}\n\n{cta_panel(data)}\n  </main>"
 
 
+def story_card(lang, c, target):
+    """A story card is a link when its page exists in this language, and a
+    plain card with no hover lift when it does not, so it never looks clickable
+    and does nothing."""
+    inner = f"""      <div class="fallback-story-image">
+        <img src="{c["img"]}"
+             alt="{c["alt"]}" width="{c["w"]}" height="{c["h"]}" loading="lazy" decoding="async">
+      </div>
+      <p class="eyebrow">{c["eyebrow"]}</p>
+      <h3>{c["title"]}</h3>
+      <p>{c["text"]}</p>"""
+    if has_page(lang, target):
+        return f'    <a class="fallback-story" href="{localized_href(lang, target)}">\n{inner}\n    </a>'
+    return f'    <div class="fallback-story is-static">\n{inner}\n    </div>'
+
+
 def home_main(lang, data):
     p = data["pages"]["home"]
     hero, about, pillars = p["hero"], p["about"], p["pillars"]
@@ -371,15 +387,8 @@ def home_main(lang, data):
     )
 
     story_cards = "\n".join(
-        f"""    <article class="fallback-story">
-      <div class="fallback-story-image">
-        <img src="{c["img"]}"
-             alt="{c["alt"]}" width="{c["w"]}" height="{c["h"]}" loading="lazy" decoding="async">
-      </div>
-      <p class="eyebrow">{c["eyebrow"]}</p>
-      <h3>{c["title"]}</h3>
-      <p>{c["text"]}</p>
-    </article>""" for c in stories["cards"]
+        story_card(lang, c, target)
+        for c, target in zip(stories["cards"], ["/culture", "/culture", "/hidden-gems"])
     )
 
     blog_cards = "\n".join(

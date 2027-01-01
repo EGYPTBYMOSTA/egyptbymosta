@@ -2181,3 +2181,21 @@ footer > p:last-of-type {
     max-height: 60vh;
   }
 }
+
+/* A card that does not go anywhere must not lift like a link. */
+.fallback-story.is-static:hover,
+article.pillar-card:hover,
+article.pillar-card:focus-visible {
+  transform: none;
+  border-color: var(--line);
+}
+
+.fallback-story.is-static:hover .fallback-story-image img {
+  transform: none;
+}
+
+/* Gallery photos open full size: the tile zoom already promised a click. */
+.gallery-tile > a {
+  display: block;
+  height: 100%;
+}
