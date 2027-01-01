@@ -65,7 +65,7 @@ def main():
         for key, en_path, _ in build.PAGES:
             blocks.append(entry(build.canonical(code, en_path), en_path, "0.9" if key == "home" else "0.7"))
         for key, rel, url in stage2.PAGES:
-            if (build.ROOT / code / (url.strip("/") + ".html")).exists():
+            if build.page_file(code, url) is not None:
                 blocks.append(entry(build.canonical(code, url), url, "0.6"))
 
     out = (

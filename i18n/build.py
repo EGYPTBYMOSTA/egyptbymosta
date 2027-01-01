@@ -126,13 +126,30 @@ def load(lang):
         return json.load(fh)
 
 
+def page_file(lang, en_path):
+    """The file behind an English path in this language, or None.
+
+    A page can be a flat file (ar/about.html) or a directory index
+    (ar/blog/index.html), and both count as the page existing."""
+    rel = en_path.strip("/")
+    if not rel:
+        return None
+    flat = ROOT / lang / (rel + ".html")
+    if flat.exists():
+        return flat
+    index = ROOT / lang / rel / "index.html"
+    if index.exists():
+        return index
+    return None
+
+
 def has_page(lang, en_path):
     """True when this language actually has that page. English has them all."""
     if lang == "":
         return True
     if en_path in BUILT:
         return True
-    return (ROOT / lang / (en_path.strip("/") + ".html")).exists()
+    return page_file(lang, en_path) is not None
 
 
 def localized_href(lang, en_path):
@@ -144,9 +161,12 @@ def localized_href(lang, en_path):
     if en_path in BUILT:
         return f"/{lang}{en_path}" + ("/" if en_path == "/destinations" else "")
     # stage two: the localized page exists as soon as its translation is built
-    if (ROOT / lang / (en_path.strip("/") + ".html")).exists():
-        return f"/{lang}{en_path}"
-    return en_path
+    found = page_file(lang, en_path)
+    if found is None:
+        return en_path
+    if found.name == "index.html":
+        return f"/{lang}/{en_path.strip('/')}/"
+    return f"/{lang}{en_path}"
 
 
 def contact_href(lang):

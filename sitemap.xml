@@ -323,8 +323,8 @@
   <url>
     <loc>https://egyptbymosta.pages.dev/blog</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/blog"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/blog"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/blog"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/blog/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/blog"/>
     <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/blog"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/blog"/>
@@ -961,6 +961,26 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://egyptbymosta.pages.dev/ar/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/blog"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/blog"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/blog"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/blog"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/blog"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/blog"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/blog"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/blog"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/blog"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://egyptbymosta.pages.dev/blog"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/blog"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/blog"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/blog"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://egyptbymosta.pages.dev/es/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/"/>
@@ -1277,6 +1297,26 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/nl/podcast"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/he/podcast"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/podcast"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://egyptbymosta.pages.dev/es/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/blog"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/blog"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/blog"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/blog"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/blog"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/blog"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/blog"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/blog"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/blog"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://egyptbymosta.pages.dev/blog"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/blog"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/blog"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/blog"/>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
