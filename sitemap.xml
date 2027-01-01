@@ -163,19 +163,19 @@
   <url>
     <loc>https://egyptbymosta.pages.dev/gallery</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/gallery"/>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/gallery"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/gallery"/>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/gallery"/>
-    <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/gallery"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/gallery"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/gallery"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/gallery"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/gallery"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/gallery"/>
-    <xhtml:link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/gallery"/>
-    <xhtml:link rel="alternate" hreflang="ko" href="https://egyptbymosta.pages.dev/gallery"/>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/gallery"/>
-    <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/gallery"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/gallery"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/fr/gallery"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/pl/gallery"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/pt/gallery"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/it/gallery"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/zh/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/ja/gallery"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/de/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/ru/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://egyptbymosta.pages.dev/ko/gallery"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/nl/gallery"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/he/gallery"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/gallery"/>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -801,6 +801,26 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://egyptbymosta.pages.dev/ar/gallery</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/gallery"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/gallery"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/fr/gallery"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/pl/gallery"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/pt/gallery"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/it/gallery"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/zh/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/ja/gallery"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/de/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/ru/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://egyptbymosta.pages.dev/ko/gallery"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/nl/gallery"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/he/gallery"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/gallery"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://egyptbymosta.pages.dev/ar/culture</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/culture"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/culture"/>
@@ -997,6 +1017,26 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/nl/about"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/he/about"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/about"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://egyptbymosta.pages.dev/es/gallery</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/gallery"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/gallery"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/fr/gallery"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/pl/gallery"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/pt/gallery"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/it/gallery"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/zh/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/ja/gallery"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/de/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/ru/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://egyptbymosta.pages.dev/ko/gallery"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/nl/gallery"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/he/gallery"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/gallery"/>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1201,6 +1241,26 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://egyptbymosta.pages.dev/fr/gallery</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/gallery"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/gallery"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/fr/gallery"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/pl/gallery"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/pt/gallery"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/it/gallery"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/zh/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/ja/gallery"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/de/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/ru/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://egyptbymosta.pages.dev/ko/gallery"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/nl/gallery"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/he/gallery"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/gallery"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://egyptbymosta.pages.dev/fr/culture</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/culture"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/culture"/>
@@ -1397,6 +1457,26 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/nl/about"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/he/about"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/about"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://egyptbymosta.pages.dev/pl/gallery</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/gallery"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/gallery"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/fr/gallery"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/pl/gallery"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/pt/gallery"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/it/gallery"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/zh/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/ja/gallery"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/de/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/ru/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://egyptbymosta.pages.dev/ko/gallery"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/nl/gallery"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/he/gallery"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/gallery"/>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -1601,6 +1681,26 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://egyptbymosta.pages.dev/pt/gallery</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/gallery"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/gallery"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/fr/gallery"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/pl/gallery"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/pt/gallery"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/it/gallery"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/zh/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/ja/gallery"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/de/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/ru/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://egyptbymosta.pages.dev/ko/gallery"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/nl/gallery"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/he/gallery"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/gallery"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://egyptbymosta.pages.dev/pt/culture</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/culture"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/culture"/>
@@ -1797,6 +1897,26 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/nl/about"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/he/about"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/about"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://egyptbymosta.pages.dev/it/gallery</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/gallery"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/gallery"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/fr/gallery"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/pl/gallery"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/pt/gallery"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/it/gallery"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/zh/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/ja/gallery"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/de/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/ru/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://egyptbymosta.pages.dev/ko/gallery"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/nl/gallery"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/he/gallery"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/gallery"/>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2001,6 +2121,26 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://egyptbymosta.pages.dev/zh/gallery</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/gallery"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/gallery"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/fr/gallery"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/pl/gallery"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/pt/gallery"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/it/gallery"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/zh/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/ja/gallery"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/de/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/ru/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://egyptbymosta.pages.dev/ko/gallery"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/nl/gallery"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/he/gallery"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/gallery"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://egyptbymosta.pages.dev/zh/culture</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/culture"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/culture"/>
@@ -2197,6 +2337,26 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/nl/about"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/he/about"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/about"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://egyptbymosta.pages.dev/ja/gallery</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/gallery"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/gallery"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/fr/gallery"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/pl/gallery"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/pt/gallery"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/it/gallery"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/zh/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/ja/gallery"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/de/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/ru/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://egyptbymosta.pages.dev/ko/gallery"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/nl/gallery"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/he/gallery"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/gallery"/>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2401,6 +2561,26 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://egyptbymosta.pages.dev/de/gallery</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/gallery"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/gallery"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/fr/gallery"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/pl/gallery"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/pt/gallery"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/it/gallery"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/zh/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/ja/gallery"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/de/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/ru/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://egyptbymosta.pages.dev/ko/gallery"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/nl/gallery"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/he/gallery"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/gallery"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://egyptbymosta.pages.dev/de/culture</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/culture"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/culture"/>
@@ -2597,6 +2777,26 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/nl/about"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/he/about"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/about"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://egyptbymosta.pages.dev/ru/gallery</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/gallery"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/gallery"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/fr/gallery"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/pl/gallery"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/pt/gallery"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/it/gallery"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/zh/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/ja/gallery"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/de/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/ru/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://egyptbymosta.pages.dev/ko/gallery"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/nl/gallery"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/he/gallery"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/gallery"/>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -2801,6 +3001,26 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://egyptbymosta.pages.dev/ko/gallery</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/gallery"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/gallery"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/fr/gallery"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/pl/gallery"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/pt/gallery"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/it/gallery"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/zh/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/ja/gallery"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/de/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/ru/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://egyptbymosta.pages.dev/ko/gallery"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/nl/gallery"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/he/gallery"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/gallery"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://egyptbymosta.pages.dev/ko/culture</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/culture"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/culture"/>
@@ -3001,6 +3221,26 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://egyptbymosta.pages.dev/nl/gallery</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/gallery"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/gallery"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/fr/gallery"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/pl/gallery"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/pt/gallery"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/it/gallery"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/zh/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/ja/gallery"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/de/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/ru/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://egyptbymosta.pages.dev/ko/gallery"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/nl/gallery"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/he/gallery"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/gallery"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://egyptbymosta.pages.dev/nl/culture</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/culture"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/culture"/>
@@ -3197,6 +3437,26 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/nl/about"/>
     <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/he/about"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/about"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://egyptbymosta.pages.dev/he/gallery</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://egyptbymosta.pages.dev/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://egyptbymosta.pages.dev/ar/gallery"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://egyptbymosta.pages.dev/es/gallery"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://egyptbymosta.pages.dev/fr/gallery"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://egyptbymosta.pages.dev/pl/gallery"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://egyptbymosta.pages.dev/pt/gallery"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://egyptbymosta.pages.dev/it/gallery"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://egyptbymosta.pages.dev/zh/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://egyptbymosta.pages.dev/ja/gallery"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://egyptbymosta.pages.dev/de/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://egyptbymosta.pages.dev/ru/gallery"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://egyptbymosta.pages.dev/ko/gallery"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://egyptbymosta.pages.dev/nl/gallery"/>
+    <xhtml:link rel="alternate" hreflang="he" href="https://egyptbymosta.pages.dev/he/gallery"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://egyptbymosta.pages.dev/gallery"/>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
