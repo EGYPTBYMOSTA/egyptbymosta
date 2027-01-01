@@ -126,6 +126,15 @@ def load(lang):
         return json.load(fh)
 
 
+def has_page(lang, en_path):
+    """True when this language actually has that page. English has them all."""
+    if lang == "":
+        return True
+    if en_path in BUILT:
+        return True
+    return (ROOT / lang / (en_path.strip("/") + ".html")).exists()
+
+
 def localized_href(lang, en_path):
     """Address of an English path in the language `lang` (a directory code)."""
     if lang == "":
@@ -285,9 +294,11 @@ def head(lang, data, page_key, en_path, body_class=""):
 
 def header(lang, data, en_path):
     ui = data["ui"]
+    # A translated menu only offers pages that exist in that language: switching
+    # language must not drop the visitor back into English.
     nav = "\n".join(
         f'  <a href="{localized_href(lang, en)}">{ui["nav"][key]}</a>'
-        for key, en, _ in NAV
+        for key, en, _ in NAV if has_page(lang, en)
     )
     nav += (
         f'\n  <a href="{WHATSAPP}" target="_blank" rel="noopener noreferrer">'
@@ -599,6 +610,18 @@ def destination_main(lang, data, key):
     </section>"""
 
 
+def footer_links(lang, ui):
+    items = [
+        ("/blog", ui["footer"]["blog"]),
+        ("/work-with-me", ui["footer"]["work"]),
+        ("/faq", ui["footer"]["faq"]),
+    ]
+    return "\n".join(
+        f'        <a href="{localized_href(lang, en)}">{label}</a>'
+        for en, label in items if has_page(lang, en)
+    )
+
+
 def footer(lang, data, en_path):
     ui = data["ui"]
     socials = "\n".join(
@@ -617,9 +640,7 @@ def footer(lang, data, en_path):
       <div class="footer-brand">
       <a class="logo footer-logo" href="{localized_href(lang, "/")}"><span class="brand-eye"></span> <bdi>EGYPT <span>BY MOSTA</span></bdi></a>
       <nav class="footer-links" aria-label="{ui["menu_label"]}">
-        <a href="{localized_href(lang, "/blog")}">{ui["footer"]["blog"]}</a>
-        <a href="{localized_href(lang, "/work-with-me")}">{ui["footer"]["work"]}</a>
-        <a href="{localized_href(lang, "/faq")}">{ui["footer"]["faq"]}</a>
+{footer_links(lang, ui)}
       </nav>
       {lang_menu(lang, en_path, "lang-menu footer-lang")}
     </div>

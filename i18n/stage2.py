@@ -174,6 +174,7 @@ def apply(lang, en_html, url_path, tr):
     out = re.sub(r"\x00(\d+)\x00", lambda m: parked[int(m.group(1))], out)
 
     if lang:
+        out = drop_untranslated(lang, out)
         out = with_menu(lang, out, url_path)
 
     for pat, wrap in (
@@ -210,6 +211,30 @@ def load_dict(lang, key):
 
 
 FOOTER_NAV = re.compile(r'(<nav class="footer-links"[^>]*>.*?</nav>)', re.S)
+
+
+HEADER_BLOCK = re.compile(r"<header\b.*?</header>", re.S)
+FOOTER_LINKS = re.compile(r'<nav class="footer-links"[^>]*>.*?</nav>', re.S)
+SITE_LINK = re.compile(r'\s*<a\b[^>]*href="(/[^"]*)"[^>]*>.*?</a>', re.S)
+
+
+def drop_untranslated(lang, out):
+    """A translated page must not send the reader to an English page from its
+    own menu: an item appears only once that page exists in this language."""
+    if lang == "":
+        return out
+
+    def clean(block):
+        def repl(m):
+            anchor, path = m.group(0), m.group(1)
+            if not build.has_page(lang, path):
+                return ""
+            return anchor.replace(f'href="{path}"', f'href="{build.localized_href(lang, path)}"', 1)
+        return SITE_LINK.sub(repl, block)
+
+    out = HEADER_BLOCK.sub(lambda m: clean(m.group(0)), out, count=1)
+    out = FOOTER_LINKS.sub(lambda m: clean(m.group(0)), out, count=1)
+    return out
 
 
 def with_menu(lang, out, url_path):
