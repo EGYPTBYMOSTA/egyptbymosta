@@ -430,15 +430,12 @@ def home_main(lang, data):
     </a>""" for c in start["cards"]
     )
 
+    ig_posts = json.loads((pathlib.Path(__file__).resolve().parent / "ig_posts.json").read_text(encoding="utf-8"))
     instagram_cards = "\n".join(
-        f"""    <a class="instagram-card" href="{INSTAGRAM}/" target="_blank" rel="noopener noreferrer">
-      <img src="{img}" alt="{alt}" width="{w}" height="{h}" loading="lazy" decoding="async">
-      <span class="instagram-caption">{cap}</span>
-    </a>""" for img, alt, w, h, cap in [
-            ("/Cairo.webp", "The Giza pyramids at sunrise", 900, 502, data["pages"]["destinations"]["cards"][0]["title"]),
-            ("/luxor.webp", "Temple columns along the Nile at Luxor", 1000, 554, data["pages"]["destinations"]["cards"][1]["title"]),
-            ("/red-sea.webp", "Clear water over coral in the Red Sea", 900, 600, data["pages"]["destinations"]["cards"][3]["title"]),
-        ]
+        f"""    <a class="instagram-card" href="{c['link']}" target="_blank" rel="noopener noreferrer">
+      <img src="{c['src']}" alt="" width="{c['w']}" height="{c['h']}" loading="lazy" decoding="async">
+      {c["badge"]}<span class="instagram-caption">{c['cap']}</span>
+    </a>""" for c in ig_posts
     )
 
     return f"""    <section class="hero hero-photo">
